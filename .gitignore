@@ -1,0 +1,14 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local tooling (the site needs none of this to run)
+node_modules/
+package-lock.json

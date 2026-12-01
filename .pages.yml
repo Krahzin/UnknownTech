@@ -1,0 +1,170 @@
+# Pages CMS configuration — https://app.pagescms.org
+# Everything the shop owner edits lives here. Do not rename `path` values
+# unless you also update the fetch() calls in assets/js/store.js.
+
+media:
+  input: assets/img/products
+  output: /assets/img/products
+
+content:
+  # ---------------------------------------------------------------- products
+  - name: products
+    label: Products
+    type: file
+    path: data/products.json
+    fields:
+      - name: items
+        label: Products
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Unique ID
+            type: string
+            required: true
+            description: Lowercase, no spaces (e.g. rtx-4070-super). Never change an existing ID — the cart uses it.
+          - name: name
+            label: Name (English)
+            type: string
+            required: true
+          - name: name_ar
+            label: Name (Arabic)
+            type: string
+          - name: brand
+            label: Brand
+            type: string
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - { value: gpu, label: Graphics Cards }
+                - { value: cpu, label: Processors }
+                - { value: motherboard, label: Motherboards }
+                - { value: ram, label: Memory }
+                - { value: storage, label: Storage }
+                - { value: psu, label: Power Supplies }
+                - { value: case, label: Cases }
+                - { value: cooling, label: Cooling }
+                - { value: monitor, label: Monitors }
+                - { value: keyboard, label: Keyboards }
+                - { value: mouse, label: Mice }
+                - { value: headset, label: Headsets }
+                - { value: prebuilt, label: Prebuilt PCs }
+          - name: price
+            label: Price (USD)
+            type: number
+            required: true
+            description: Whole dollars, no currency symbol.
+          - name: old_price
+            label: Was price (USD)
+            type: number
+            description: Optional. Only fill if the item is discounted — shows a crossed-out price and a % badge.
+          - name: availability
+            label: Availability
+            type: select
+            required: true
+            options:
+              values:
+                - { value: in_stock, label: In stock }
+                - { value: preorder, label: Pre-order }
+                - { value: sold_out, label: Sold out }
+          - name: badge
+            label: Badge (English)
+            type: string
+            description: Optional short tag, e.g. Popular, New. Leave blank for none.
+          - name: badge_ar
+            label: Badge (Arabic)
+            type: string
+          - name: featured
+            label: Show on homepage
+            type: boolean
+            default: false
+          - name: images
+            label: Photos
+            type: image
+            list: true
+            description: First photo is used on cards. Uploads land in assets/img/products.
+          - name: short
+            label: Short description (English)
+            type: text
+            description: One line shown under the name. Keep it under ~80 characters.
+          - name: short_ar
+            label: Short description (Arabic)
+            type: text
+          - name: specs
+            label: Specifications
+            type: object
+            list: true
+            description: Label / value rows shown in quick view and on prebuilt cards.
+            fields:
+              - { name: label, label: Label (English), type: string }
+              - { name: label_ar, label: Label (Arabic), type: string }
+              - { name: value, label: Value, type: string }
+
+  # -------------------------------------------------------------- categories
+  - name: categories
+    label: Categories
+    type: file
+    path: data/categories.json
+    fields:
+      - name: items
+        label: Categories
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: string
+            required: true
+            description: Must match the product category values. Do not rename existing IDs.
+          - { name: label, label: Name (English), type: string, required: true }
+          - { name: label_ar, label: Name (Arabic), type: string }
+          - name: icon
+            label: Icon
+            type: select
+            options:
+              values:
+                - { value: gpu, label: Graphics card }
+                - { value: cpu, label: Processor }
+                - { value: motherboard, label: Motherboard }
+                - { value: ram, label: Memory }
+                - { value: storage, label: Storage }
+                - { value: psu, label: Power supply }
+                - { value: case, label: Case }
+                - { value: cooling, label: Cooling }
+                - { value: monitor, label: Monitor }
+                - { value: keyboard, label: Keyboard }
+                - { value: mouse, label: Mouse }
+                - { value: headset, label: Headset }
+                - { value: prebuilt, label: Prebuilt PC }
+          - name: home
+            label: Show on homepage
+            type: boolean
+            default: true
+          - name: order
+            label: Sort order
+            type: number
+            default: 99
+
+  # -------------------------------------------------------------------- site
+  - name: site
+    label: Shop details
+    type: file
+    path: data/site.json
+    fields:
+      - { name: brand, label: Brand name, type: string }
+      - name: whatsapp
+        label: WhatsApp number
+        type: string
+        description: Digits only, with country code and no plus sign. Example 96181234110.
+      - { name: phone_display, label: Phone (display), type: string }
+      - { name: email, label: Email, type: string }
+      - { name: instagram, label: Instagram URL, type: string }
+      - { name: location, label: Location (English), type: string }
+      - { name: location_ar, label: Location (Arabic), type: string }
+      - { name: hours, label: Opening hours (English), type: string }
+      - { name: hours_ar, label: Opening hours (Arabic), type: string }
+      - { name: delivery_note, label: Delivery note (English), type: string }
+      - { name: delivery_note_ar, label: Delivery note (Arabic), type: string }
