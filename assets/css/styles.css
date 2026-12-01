@@ -405,7 +405,7 @@ body.menu-open .mobile-menu { display: block; }
 }
 .cat-ico svg { width: 20px; height: 20px; }
 .cat-name { font-weight: 600; font-size: 0.92rem; }
-.cat-meta { font-size: 0.76rem; color: var(--muted); }
+.cat-meta { font-size: 0.76rem; color: var(--muted); margin-inline-start: 6px; }
 
 .usps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .usp {

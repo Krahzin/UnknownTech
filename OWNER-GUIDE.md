@@ -100,6 +100,22 @@ opening hours that appear across the site and in the footer.
   sent to, so double-check it after editing.
 - Phone display is what customers see; it can keep the `+` and spaces.
 
+### Homepage headline
+
+The same **Shop details** entry also holds the three big text blocks at the top
+of the homepage:
+
+| Field | Where it appears |
+| --- | --- |
+| **Hero headline — line 1** | First line of the large heading (`Serious hardware.`) |
+| **Hero headline — line 2** | Second line of the large heading (`Straight answers.`) |
+| **Hero paragraph** | The paragraph underneath, about what you stock and where you deliver. |
+
+Change these whenever you want to announce a sale, an event or a new shipment —
+no coding needed. Fill in both the English and Arabic versions. If you leave a
+field **blank**, the site falls back to the original wording, so you can safely
+clear one line without breaking the page.
+
 ---
 
 ## 5. Categories

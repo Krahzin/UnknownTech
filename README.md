@@ -28,7 +28,7 @@ assets/img/unknowntech_light_logo.png  Logo shown in light theme
 
 data/products.json    Product catalog
 data/categories.json  Category list, labels and icons
-data/site.json        Phone, WhatsApp, email, hours, location
+data/site.json        Phone, WhatsApp, email, hours, location, hero copy
 
 .pages.yml            Pages CMS admin configuration
 OWNER-GUIDE.md        Step-by-step guide for whoever edits the shop

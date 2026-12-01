@@ -413,6 +413,25 @@
     wrap.innerHTML = list.map(function (p) { return buildCard(p, d); }).join("");
   }
 
+  /* Hero copy is editable in Pages CMS (data/site.json). Empty fields fall
+     back to the dictionary text already rendered by data-i18n. */
+  function applyHeroCopy() {
+    var site = state.data && state.data.site;
+    if (!site) return;
+    var fields = {
+      "hero.title1": "hero_title1",
+      "hero.title2": "hero_title2",
+      "hero.body": "hero_body"
+    };
+    Object.keys(fields).forEach(function (key) {
+      var el = document.querySelector('[data-i18n="' + key + '"]');
+      if (!el) return;
+      var name = fields[key];
+      var value = pick(site[name], site[name + "_ar"]);
+      if (value && String(value).trim()) el.textContent = value;
+    });
+  }
+
   function renderPage() {
     if (!state.data) return;
     var page = document.body.getAttribute("data-page");
@@ -420,6 +439,7 @@
     else if (page === "shop") { paintChips(); paintShop(); }
     else if (page === "prebuilts") renderPrebuilts();
     else if (page === "contact" || page === "notfound") syncWa();
+    applyHeroCopy();
   }
 
   function syncWa() {

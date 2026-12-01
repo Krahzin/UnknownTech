@@ -189,3 +189,18 @@ content:
       - { name: hours_ar, label: Opening hours (Arabic), type: string }
       - { name: delivery_note, label: Delivery note (English), type: string }
       - { name: delivery_note_ar, label: Delivery note (Arabic), type: string }
+      - name: hero_title1
+        label: Hero headline — line 1 (English)
+        type: string
+        description: First line of the large text on the homepage. Change it for sales, events or new stock. Leave blank to use the default.
+      - { name: hero_title1_ar, label: Hero headline — line 1 (Arabic), type: string }
+      - name: hero_title2
+        label: Hero headline — line 2 (English)
+        type: string
+        description: Second line of the large text on the homepage. Leave blank to use the default.
+      - { name: hero_title2_ar, label: Hero headline — line 2 (Arabic), type: string }
+      - name: hero_body
+        label: Hero paragraph (English)
+        type: text
+        description: The short paragraph under the headline on the homepage. Leave blank to use the default.
+      - { name: hero_body_ar, label: Hero paragraph (Arabic), type: text }
