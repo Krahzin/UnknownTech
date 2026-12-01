@@ -13,6 +13,7 @@
       "badge_ar": "الأكثر طلباً",
       "featured": true,
       "images": ["/assets/img/products/gpu.svg"],
+      "colors": [],
       "short": "12GB GDDR6X · DLSS 3 · 1440p high refresh",
       "short_ar": "12 جيجا GDDR6X · DLSS 3 · دقة 1440p بمعدل تحديث عالٍ",
       "specs": [
@@ -35,6 +36,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/gpu.svg"],
+      "colors": [],
       "short": "8GB GDDR6 · DLSS 3 · 1080p ray tracing",
       "short_ar": "8 جيجا GDDR6 · DLSS 3 · تتبع أشعة بدقة 1080p",
       "specs": [
@@ -57,6 +59,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/gpu.svg"],
+      "colors": [],
       "short": "16GB GDDR6 · 1440p / 4K gaming",
       "short_ar": "16 جيجا GDDR6 · ألعاب بدقة 1440p و4K",
       "specs": [
@@ -79,6 +82,7 @@
       "badge_ar": "الأكثر مبيعاً",
       "featured": true,
       "images": ["/assets/img/products/cpu.svg"],
+      "colors": [],
       "short": "8 cores · 96MB 3D V-Cache · AM5",
       "short_ar": "8 أنوية · 96 ميجا ذاكرة 3D V-Cache · مقبس AM5",
       "specs": [
@@ -101,6 +105,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/cpu.svg"],
+      "colors": [],
       "short": "14 cores · 5.3 GHz · LGA1700",
       "short_ar": "14 نواة · 5.3 جيجاهرتز · مقبس LGA1700",
       "specs": [
@@ -123,6 +128,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/motherboard.svg"],
+      "colors": [],
       "short": "AM5 · ATX · Wi-Fi 6 · DDR5",
       "short_ar": "AM5 · ATX · واي فاي 6 · DDR5",
       "specs": [
@@ -145,6 +151,7 @@
       "badge_ar": "أفضل قيمة",
       "featured": true,
       "images": ["/assets/img/products/ram.svg"],
+      "colors": [],
       "short": "32GB · 6000 MT/s · CL30 · EXPO",
       "short_ar": "32 جيجا · 6000 MT/s · CL30 · EXPO",
       "specs": [
@@ -167,6 +174,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/storage.svg"],
+      "colors": [],
       "short": "2TB · 7450 MB/s · PCIe 4.0",
       "short_ar": "2 تيرا · 7450 ميجابايت/ث · PCIe 4.0",
       "specs": [
@@ -189,6 +197,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/storage.svg"],
+      "colors": [],
       "short": "1TB · 6000 MB/s · PCIe 4.0",
       "short_ar": "1 تيرا · 6000 ميجابايت/ث · PCIe 4.0",
       "specs": [
@@ -211,6 +220,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/psu.svg"],
+      "colors": [],
       "short": "850W · 80+ Gold · Fully modular · ATX 3.0",
       "short_ar": "850 واط · 80+ Gold · كابلات منفصلة · ATX 3.0",
       "specs": [
@@ -233,6 +243,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/case.svg"],
+      "colors": [],
       "short": "Mid-tower · mesh front · 2×160mm ARGB",
       "short_ar": "برج متوسط · واجهة شبكية · مروحتان 160 ملم ARGB",
       "specs": [
@@ -255,6 +266,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/cooling.svg"],
+      "colors": [],
       "short": "Dual tower · 6 heatpipes · 260W TDP",
       "short_ar": "برجان · 6 أنابيب حرارية · 260 واط",
       "specs": [
@@ -277,6 +289,7 @@
       "badge_ar": "",
       "featured": true,
       "images": ["/assets/img/products/monitor.svg"],
+      "colors": [],
       "short": "27\" Nano IPS · 1440p · 165Hz · 1ms",
       "short_ar": "27 بوصة Nano IPS · 1440p · 165 هرتز · 1 مللي ثانية",
       "specs": [
@@ -299,6 +312,7 @@
       "badge_ar": "الأكثر طلباً",
       "featured": false,
       "images": ["/assets/img/products/mouse.svg"],
+      "colors": [ { "id": "black", "name": "Black", "name_ar": "أسود", "hex": "#1b1e28", "image": "/assets/img/products/mouse-black.svg" }, { "id": "white", "name": "White", "name_ar": "أبيض", "hex": "#e9ecf5", "image": "/assets/img/products/mouse-white.svg" } ],
       "short": "60g · HERO 2 sensor · 2000Hz",
       "short_ar": "60 غرام · مستشعر HERO 2 · 2000 هرتز",
       "specs": [
@@ -321,6 +335,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/keyboard.svg"],
+      "colors": [ { "id": "black", "name": "Black", "name_ar": "أسود", "hex": "#1b1e28", "image": "/assets/img/products/keyboard-black.svg" }, { "id": "white", "name": "White", "name_ar": "أبيض", "hex": "#e9ecf5", "image": "/assets/img/products/keyboard-white.svg" } ],
       "short": "75% · hot-swap · QMK/VIA · wired",
       "short_ar": "75% · تبديل فوري · QMK/VIA · سلكي",
       "specs": [
@@ -343,6 +358,7 @@
       "badge_ar": "",
       "featured": false,
       "images": ["/assets/img/products/headset.svg"],
+      "colors": [ { "id": "black", "name": "Black", "name_ar": "أسود", "hex": "#1b1e28", "image": "/assets/img/products/headset-black.svg" }, { "id": "white", "name": "White", "name_ar": "أبيض", "hex": "#e9ecf5", "image": "/assets/img/products/headset-white.svg" } ],
       "short": "2.4GHz + Bluetooth · 38h battery",
       "short_ar": "2.4 جيجاهرتز + بلوتوث · بطارية 38 ساعة",
       "specs": [
@@ -365,6 +381,7 @@
       "badge_ar": "جاهز للتسليم",
       "featured": true,
       "images": ["/assets/img/products/prebuilt.svg"],
+      "colors": [],
       "short": "1080p high refresh · built, tested and ready",
       "short_ar": "دقة 1080p بمعدل تحديث عالٍ · مجمّع ومُختبر وجاهز",
       "specs": [
@@ -388,6 +405,7 @@
       "badge_ar": "الأقوى",
       "featured": true,
       "images": ["/assets/img/products/prebuilt.svg"],
+      "colors": [],
       "short": "1440p ultra · tuned and stress-tested",
       "short_ar": "دقة 1440p بإعدادات قصوى · مضبوط ومُختبر تحت الحمل",
       "specs": [

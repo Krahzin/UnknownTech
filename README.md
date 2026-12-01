@@ -23,7 +23,8 @@ assets/js/i18n.js     EN/AR dictionary + language switching
 assets/js/store.js    Catalog loading, cart state, WhatsApp message builder
 assets/js/ui.js       Rendering, cart drawer, quick view, theme
 assets/img/products/  Placeholder SVGs (replace with real photos via the CMS)
-assets/img/favicon.svg
+assets/img/unknowntech_dark_logo.png   Logo shown in dark theme + favicon
+assets/img/unknowntech_light_logo.png  Logo shown in light theme
 
 data/products.json    Product catalog
 data/categories.json  Category list, labels and icons
@@ -57,10 +58,15 @@ repository root so `data/*.json` and `assets/*` resolve.
 
 ## How the cart works
 
-- Cart contents live in `localStorage` under `ut.cart.v1` as `{ id, qty }` pairs only.
+- Cart contents live in `localStorage` under `ut.cart.v1` as `{ id, color, qty }`
+  pairs only. `color` is the colour ID from `data/products.json`, so the same
+  product in two colours is two separate cart lines.
 - On every render and at checkout the IDs are resolved against `data/products.json`.
   Prices always come from the catalog, never from storage or the DOM. Unknown IDs
   are dropped, quantities are clamped to 1–10, and sold-out items cannot be added.
+- Products can define `colors` (`id`, `name`, `name_ar`, `hex`, `image`). Clicking a
+  swatch in quick view swaps the photo, and the chosen colour is included in the
+  WhatsApp order text.
 - "Order on WhatsApp" formats the cart as a message and opens `wa.me/<number>`
   in a new tab. "Copy order" puts the same text on the clipboard as a fallback.
 - Customer name, city and note are remembered locally in `ut.details` — they never

@@ -82,6 +82,8 @@
     "product.ask": "Ask about this",
     "product.specs": "Specifications",
     "product.soldOut": "Out of stock — ask us",
+    "product.colour": "Colour",
+    "product.chooseColour": "Choose a colour",
 
     "cart.title": "Your cart",
     "cart.items": "items",
@@ -232,6 +234,8 @@
     "product.ask": "استفسر عن المنتج",
     "product.specs": "المواصفات",
     "product.soldOut": "غير متوفر — اسألنا",
+    "product.colour": "اللون",
+    "product.chooseColour": "اختر اللون",
 
     "cart.title": "سلتك",
     "cart.items": "عناصر",

@@ -206,6 +206,7 @@ html[dir="rtl"] .eyebrow { letter-spacing: 0; text-transform: none; font-size: 0
   transition: transform 0.15s ease, background-color 0.15s ease,
               border-color 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
 }
+.btn svg { width: 16px; height: 16px; flex: none; }
 .btn:hover { transform: translateY(-1px); }
 .btn:active { transform: translateY(0); }
 .btn:disabled,
@@ -274,13 +275,16 @@ html[dir="rtl"] .announce { letter-spacing: 0; }
 }
 
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; margin-inline-end: auto; }
-.brand-mark {
-  width: 32px; height: 32px; border-radius: 9px;
-  display: grid; place-items: center;
-  background: var(--text); color: var(--bg);
+.brand-logo {
+  width: 34px; height: 34px; flex: none;
+  display: grid; grid-template-areas: "logo";
 }
-html[data-theme="dark"] .brand-mark { background: var(--accent); color: #07080b; }
-.brand-mark svg { width: 17px; height: 17px; }
+.brand-img {
+  grid-area: logo; width: 34px; height: 34px; object-fit: contain;
+}
+.brand-img-dark { visibility: hidden; }
+html[data-theme="dark"] .brand-img-light { visibility: hidden; }
+html[data-theme="dark"] .brand-img-dark { visibility: visible; }
 .brand-text {
   font-family: var(--font-display);
   font-size: 1.18rem; font-weight: 500; letter-spacing: -0.03em;
@@ -544,10 +548,8 @@ body.menu-open .mobile-menu { display: block; }
 }
 
 .chips {
-  display: flex; gap: 8px; overflow-x: auto; padding-block: 12px 2px;
-  scrollbar-width: none; -ms-overflow-style: none;
+  display: flex; flex-wrap: wrap; gap: 8px; padding-block: 12px 2px;
 }
-.chips::-webkit-scrollbar { display: none; }
 .chip {
   flex: none; padding: 7px 13px; border-radius: var(--r-pill);
   border: 1px solid var(--line); background: var(--surface);
@@ -737,6 +739,28 @@ html[dir="rtl"] .drawer { transform: translateX(-102%); }
 .modal-actions { display: flex; gap: 8px; margin-top: auto; padding-top: 10px; flex-wrap: wrap; }
 .modal-actions .btn { flex: 1 1 150px; }
 
+/* ---------- 12b. Colour variants ---------- */
+.variant-block { display: grid; gap: 6px; padding-block: 2px; }
+.variant-label { font-size: 0.74rem; font-weight: 600; color: var(--muted); }
+.swatch-row { display: flex; flex-wrap: wrap; gap: 9px; }
+.swatch {
+  width: 26px; height: 26px; padding: 0; border-radius: 50%;
+  border: 2px solid var(--surface); background: var(--swatch, #8892a4);
+  box-shadow: 0 0 0 1px var(--line-strong); cursor: pointer;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+.swatch:hover { transform: scale(1.08); }
+.swatch[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--accent); }
+.variant-name { font-size: 0.8rem; color: var(--text-2); }
+.card-swatches { display: flex; gap: 5px; margin-top: 7px; }
+.card-swatch {
+  width: 14px; height: 14px; padding: 0; border-radius: 50%;
+  border: 1px solid var(--surface); background: var(--swatch, #8892a4);
+  box-shadow: 0 0 0 1px var(--line-strong); cursor: pointer;
+}
+.card-swatch:hover { box-shadow: 0 0 0 2px var(--accent); }
+.cart-line-variant { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
+
 /* ---------- 13. Toast ---------- */
 .toast-wrap {
   position: fixed; inset-inline: 0; bottom: 20px; z-index: 130;
@@ -810,6 +834,13 @@ html[dir="rtl"] .brand { margin-inline-end: auto; margin-inline-start: 0; }
   .menu-toggle { display: inline-grid; }
   .header-inner { height: 60px; }
   .shop-bar { top: 60px; }
+  .chips {
+    flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain;
+    padding-bottom: 8px;
+    scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent;
+  }
+  .chips::-webkit-scrollbar { display: block; height: 4px; }
+  .chips::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 4px; }
   .build-card { grid-template-columns: 1fr; }
   .build-media { min-height: 200px; aspect-ratio: 16 / 9; }
   .modal-card { grid-template-columns: 1fr; }

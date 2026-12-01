@@ -38,6 +38,7 @@ Open **Products → Products → Add item**.
 | **Badge** | Optional one-word tag such as `Popular` or `New`. Leave blank for none. |
 | **Show on homepage** | Tick to include it in the “Picked for performance” row. |
 | **Photos** | Upload one or more. The first is used on cards and in the cart. |
+| **Colours** | Optional. Only for items that come in more than one colour — see below. |
 | **Short description (English)** | One line, shown under the name. Example: `12GB GDDR6X · DLSS 3 · 1440p high refresh`. |
 | **Short description (Arabic)** | Same line in Arabic. |
 | **Specifications** | Add rows of Label / Value, e.g. `Memory` → `12 GB GDDR6X`. Shown in quick view; for prebuilts they also show on the card. |
@@ -50,6 +51,27 @@ Open **Products → Products → Add item**.
   category — the shop still looks intentional, so it is fine to add items first
   and photos later.
 - Uploaded files are stored in `assets/img/products/`.
+
+### Colours (mice, keyboards, headsets, cases…)
+
+Add a **Colours** row for every colour the item comes in. Each row has:
+
+| Field | What to put |
+| --- | --- |
+| **Colour ID** | Short lowercase code: `black`, `white`, `red`. Never change an ID once the item is live — carts refer to it. |
+| **Name (English / Arabic)** | What the customer reads, e.g. `Black` / `أسود`. |
+| **Swatch colour** | The hex code for the round colour dot, e.g. `#1b1e28`. |
+| **Photo for this colour** | Optional, but recommended. Selecting that colour swaps the product picture to this photo. |
+
+On the site, the available colours appear as small dots on the product card and
+as larger swatches in **Quick view**. Clicking one changes the picture and the
+chosen colour is included in the WhatsApp order, e.g.
+`1× Logitech G Pro X Superlight 2 · Black — $149`. The same product in two
+colours becomes two separate lines in the cart, each with its own quantity.
+
+Leave **Colours** empty for products that have no colour choice (CPUs, GPUs,
+storage, prebuilts). Add the colours first and the per-colour photos later —
+the swatches still work without them.
 
 ### Prebuilts
 

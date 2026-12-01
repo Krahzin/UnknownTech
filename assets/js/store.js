@@ -28,6 +28,28 @@
     return [];
   }
 
+  function slug(v) {
+    return String(v || "").toLowerCase().replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "default";
+  }
+
+  function colorsOf(list) {
+    if (!Array.isArray(list)) return [];
+    return list.filter(function (c) {
+      return c && typeof c.name === "string" && c.name.trim();
+    }).map(function (c) {
+      var hex = String(c.hex || "").trim();
+      if (!/^#[0-9a-f]{3,8}$/i.test(hex)) hex = "#8892a4";
+      return {
+        id: slug(c.id || c.name),
+        name: c.name.trim(),
+        name_ar: c.name_ar || "",
+        hex: hex,
+        image: typeof c.image === "string" ? c.image : ""
+      };
+    });
+  }
+
   function catalog() {
     if (cache) return Promise.resolve(cache);
     return Promise.all([
@@ -49,6 +71,7 @@
           badge_ar: p.badge_ar || "",
           featured: !!p.featured,
           images: Array.isArray(p.images) ? p.images.filter(Boolean) : [],
+          colors: colorsOf(p.colors),
           short: p.short || "",
           short_ar: p.short_ar || "",
           specs: Array.isArray(p.specs) ? p.specs : []
@@ -85,7 +108,11 @@
           return line && typeof line.id === "string" && isFinite(Number(line.qty)) && Number(line.qty) > 0;
         })
         .map(function (line) {
-          return { id: line.id, qty: Math.min(MAX_QTY, Math.max(1, Math.floor(Number(line.qty)))) };
+          return {
+            id: line.id,
+            color: typeof line.color === "string" ? line.color : "",
+            qty: Math.min(MAX_QTY, Math.max(1, Math.floor(Number(line.qty))))
+          };
         });
     } catch (e) {
       return [];
@@ -103,39 +130,46 @@
     return cart.reduce(function (n, line) { return n + line.qty; }, 0);
   }
 
-  function findLine(id) {
-    for (var i = 0; i < cart.length; i++) if (cart[i].id === id) return cart[i];
+  function findLine(id, color) {
+    color = color || "";
+    for (var i = 0; i < cart.length; i++) {
+      if (cart[i].id === id && (cart[i].color || "") === color) return cart[i];
+    }
     return null;
   }
 
-  function add(id, qty) {
+  function add(id, qty, color) {
     qty = Math.max(1, Math.floor(Number(qty) || 1));
-    var line = findLine(id);
+    color = color || "";
+    var line = findLine(id, color);
     if (line) {
       if (line.qty >= MAX_QTY) return "max";
       line.qty = Math.min(MAX_QTY, line.qty + qty);
     } else {
       if (cart.length >= 40) return "max";
-      cart.push({ id: id, qty: Math.min(MAX_QTY, qty) });
+      cart.push({ id: id, color: color, qty: Math.min(MAX_QTY, qty) });
     }
     persist();
     return "ok";
   }
 
-  function setQty(id, qty) {
-    var line = findLine(id);
+  function setQty(id, qty, color) {
+    var line = findLine(id, color);
     if (!line) return;
     qty = Math.floor(Number(qty) || 0);
     if (qty <= 0) {
-      remove(id);
+      remove(id, color);
       return;
     }
     line.qty = Math.min(MAX_QTY, qty);
     persist();
   }
 
-  function remove(id) {
-    cart = cart.filter(function (line) { return line.id !== id; });
+  function remove(id, color) {
+    color = color || "";
+    cart = cart.filter(function (line) {
+      return !(line.id === id && (line.color || "") === color);
+    });
     persist();
   }
 
@@ -152,7 +186,15 @@
       var p = null;
       for (var i = 0; i < products.length; i++) if (products[i].id === line.id) { p = products[i]; break; }
       if (!p) return null;
-      return { product: p, qty: line.qty, total: p.price * line.qty };
+      var color = "";
+      if (p.colors && p.colors.length) {
+        var chosen = null;
+        for (var j = 0; j < p.colors.length; j++) {
+          if (p.colors[j].id === line.color) { chosen = p.colors[j]; break; }
+        }
+        color = (chosen || p.colors[0]).id;
+      }
+      return { product: p, color: color, qty: line.qty, total: p.price * line.qty };
     }).filter(Boolean);
   }
 
@@ -166,7 +208,14 @@
     var isAr = lang === "ar";
     var rows = lines.map(function (line) {
       var name = isAr && line.product.name_ar ? line.product.name_ar : line.product.name;
-      return line.qty + "× " + name + " — " + UT.money(line.total);
+      var chosen = null;
+      if (line.color && line.product.colors) {
+        for (var i = 0; i < line.product.colors.length; i++) {
+          if (line.product.colors[i].id === line.color) { chosen = line.product.colors[i]; break; }
+        }
+      }
+      var cname = chosen ? (isAr && chosen.name_ar ? chosen.name_ar : chosen.name) : "";
+      return line.qty + "× " + name + (cname ? " · " + cname : "") + " — " + UT.money(line.total);
     });
 
     var out = [];

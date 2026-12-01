@@ -86,6 +86,27 @@ content:
             type: image
             list: true
             description: First photo is used on cards. Uploads land in assets/img/products.
+          - name: colors
+            label: Colours
+            type: object
+            list: true
+            description: Optional. One row per colour option. Leave empty if the item has no colour choice.
+            fields:
+              - name: id
+                label: Colour ID
+                type: string
+                required: true
+                description: Short lowercase code, e.g. black, white. Never change an existing ID once the item is live.
+              - { name: name, label: Name (English), type: string, required: true }
+              - { name: name_ar, label: Name (Arabic), type: string }
+              - name: hex
+                label: Swatch colour
+                type: string
+                description: Hex code for the round swatch, e.g. #1b1e28.
+              - name: image
+                label: Photo for this colour
+                type: image
+                description: Optional. Selecting the colour swaps the product photo to this image.
           - name: short
             label: Short description (English)
             type: text

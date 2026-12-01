@@ -9,6 +9,8 @@
   var state = { data: null, cat: "all", q: "", sort: "featured" };
   var shopBound = false;
   var lastFocus = null;
+  var quickColor = "";
+  var quickProduct = null;
 
   /* ---------- icons ---------- */
 
@@ -80,6 +82,18 @@
     return String(src).replace(/^\/+/, "");
   }
 
+  function colorOf(p, id) {
+    if (!p || !p.colors) return null;
+    for (var i = 0; i < p.colors.length; i++) if (p.colors[i].id === id) return p.colors[i];
+    return null;
+  }
+
+  function colorName(c) { return c ? pick(c.name, c.name_ar) : ""; }
+
+  function colorImg(p, c, d) {
+    return (c && c.image) ? String(c.image).replace(/^\/+/, "") : imgOf(p, d);
+  }
+
   function availLabel(a) {
     if (a === "preorder") return t("availability.preorder");
     if (a === "sold_out") return t("availability.sold_out");
@@ -116,6 +130,14 @@
     var out = p.availability === "sold_out";
     var save = savePct(p);
     var badge = pick(p.badge, p.badge_ar);
+    var dots = (p.colors || []).length
+      ? '<div class="card-swatches" role="group" aria-label="' + esc(t("product.chooseColour")) + '">' +
+          p.colors.map(function (c) {
+            var title = esc(colorName(c));
+            return '<button class="card-swatch" type="button" data-quick-color="' + esc(p.id) + "|" + esc(c.id) + '" ' +
+              'style="--swatch:' + esc(c.hex) + '" aria-label="' + title + '" title="' + title + '"></button>';
+          }).join("") + "</div>"
+      : "";
 
     var rightFlag = save
       ? '<span class="flag flag-save">−' + save + "%</span>"
@@ -139,6 +161,7 @@
           '<p class="pcard-brand">' + esc(p.brand) + "</p>" +
           '<h3 class="pcard-name"><button type="button" data-quick="' + esc(p.id) + '">' + esc(pName(p)) + "</button></h3>" +
           '<p class="pcard-meta">' + esc(pShort(p)) + "</p>" +
+          dots +
           '<div class="pcard-foot">' +
             '<span class="price"><span class="price-now">' + money(p.price) + "</span>" + oldPrice + "</span>" +
             (out
@@ -331,6 +354,16 @@
     }
 
     if (chips) {
+      /* On narrow screens the row scrolls sideways; a vertical wheel over it
+         should move the row instead of the page. */
+      chips.addEventListener("wheel", function (e) {
+        if (chips.scrollWidth <= chips.clientWidth) return;
+        if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+        var before = chips.scrollLeft;
+        chips.scrollLeft += e.deltaY;
+        if (chips.scrollLeft !== before) e.preventDefault();
+      }, { passive: false });
+
       chips.addEventListener("click", function (e) {
         var b = e.target.closest("[data-cat]");
         if (!b) return;
@@ -438,7 +471,7 @@
           "</div>" +
           '<div class="field"><label for="cartNote">' + esc(t("cart.note")) + "</label>" +
             '<textarea id="cartNote" name="note" rows="2" placeholder="' + esc(t("cart.notePh")) + '"></textarea></div>' +
-          '<button class="btn btn-wa btn-block" type="submit" id="checkoutBtn">' + icon("wa") +
+          '<button class="btn btn-wa btn-block btn-sm" type="submit" id="checkoutBtn">' + icon("wa") +
             "<span>" + esc(t("cart.checkout")) + "</span></button>" +
           '<button class="btn btn-ghost btn-block btn-sm" type="button" id="copyBtn">' + esc(t("cart.copy")) + "</button>" +
           '<p class="drawer-note">' + esc(t("cart.legal")) + "</p>" +
@@ -515,14 +548,17 @@
     var step = e.target.closest("[data-step]");
     if (step) {
       var id = step.getAttribute("data-step");
+      var color = step.getAttribute("data-color") || "";
       var dir = Number(step.getAttribute("data-dir"));
-      var line = UT.cart.lines().filter(function (l) { return l.id === id; })[0];
-      if (line) UT.cart.setQty(id, line.qty + dir);
+      var line = UT.cart.lines().filter(function (l) {
+        return l.id === id && (l.color || "") === color;
+      })[0];
+      if (line) UT.cart.setQty(id, line.qty + dir, color);
       return;
     }
     var rm = e.target.closest("[data-remove]");
     if (rm) {
-      UT.cart.remove(rm.getAttribute("data-remove"));
+      UT.cart.remove(rm.getAttribute("data-remove"), rm.getAttribute("data-color") || "");
       toast(t("cart.removedToast"));
       return;
     }
@@ -557,20 +593,24 @@
 
     body.innerHTML = lines.map(function (line) {
       var p = line.product;
+      var c = colorOf(p, line.color);
+      var cname = colorName(c);
+      var key = esc(p.id) + '" data-color="' + esc(line.color);
       return (
         '<div class="cart-line">' +
-          '<div class="cart-thumb"><img src="' + esc(imgOf(p, d)) + '" alt="" width="132" height="112" loading="lazy" decoding="async"></div>' +
+          '<div class="cart-thumb"><img src="' + esc(colorImg(p, c, d)) + '" alt="" width="132" height="112" loading="lazy" decoding="async"></div>' +
           "<div>" +
             '<div class="cart-line-name">' + esc(pName(p)) + "</div>" +
+            (cname ? '<div class="cart-line-variant">' + esc(cname) + "</div>" : "") +
             '<div class="cart-line-meta">' + money(p.price) + " × " + line.qty + "</div>" +
             '<div class="cart-line-actions">' +
               '<div class="stepper">' +
-                '<button type="button" data-step="' + esc(p.id) + '" data-dir="-1" aria-label="' + esc(t("cart.qty")) + ' −">' + icon("minus") + "</button>" +
+                '<button type="button" data-step="' + key + '" data-dir="-1" aria-label="' + esc(t("cart.qty")) + ' −">' + icon("minus") + "</button>" +
                 "<span>" + line.qty + "</span>" +
-                '<button type="button" data-step="' + esc(p.id) + '" data-dir="1" aria-label="' + esc(t("cart.qty")) + ' +" ' +
+                '<button type="button" data-step="' + key + '" data-dir="1" aria-label="' + esc(t("cart.qty")) + ' +" ' +
                   (line.qty >= UT.cart.MAX_QTY ? "disabled" : "") + ">" + icon("plus") + "</button>" +
               "</div>" +
-              '<button type="button" class="cart-remove" data-remove="' + esc(p.id) + '">' + esc(t("cart.remove")) + "</button>" +
+              '<button type="button" class="cart-remove" data-remove="' + key + '">' + esc(t("cart.remove")) + "</button>" +
             "</div>" +
           "</div>" +
           '<div class="cart-line-price">' + money(line.total) + "</div>" +
@@ -662,18 +702,40 @@
 
   /* ---------- quick view ---------- */
 
-  function openQuick(id) {
+  function openQuick(id, colorId) {
     var d = state.data;
     if (!d) return;
     var p = d.byId[id];
     if (!p) return;
 
     lastFocus = document.activeElement;
+    quickProduct = p;
+    quickColor = colorOf(p, colorId) ? colorId : ((p.colors && p.colors[0]) ? p.colors[0].id : "");
+
     var out = p.availability === "sold_out";
     var oldPrice = p.old_price && p.old_price > p.price ? '<s class="price-old">' + money(p.old_price) + "</s>" : "";
     var specs = (p.specs || []).map(function (s) {
       return "<li><span>" + esc(pick(s.label, s.label_ar)) + "</span><b>" + esc(s.value) + "</b></li>";
     }).join("");
+
+    function quickAskText() {
+      var c = colorOf(p, quickColor);
+      return (isAr() ? "استفسار عن: " : "Question about: ") + pName(p) + (c ? " — " + colorName(c) : "");
+    }
+
+    var colors = p.colors || [];
+    var variants = colors.length
+      ? '<div class="variant-block" role="group" aria-label="' + esc(t("product.chooseColour")) + '">' +
+          '<span class="variant-label">' + esc(t("product.colour")) + "</span>" +
+          '<div class="swatch-row">' + colors.map(function (c) {
+            var title = esc(colorName(c));
+            return '<button class="swatch" type="button" data-color="' + esc(c.id) + '" aria-pressed="' +
+              (quickColor === c.id ? "true" : "false") + '" style="--swatch:' + esc(c.hex) + '" ' +
+              'aria-label="' + title + '" title="' + title + '"></button>';
+          }).join("") + "</div>" +
+          '<span class="variant-name" id="quickColourName">' + esc(colorName(colorOf(p, quickColor))) + "</span>" +
+        "</div>"
+      : "";
 
     var root = document.getElementById("modalRoot");
     root.innerHTML =
@@ -681,7 +743,7 @@
         '<div class="modal-backdrop" data-close-modal></div>' +
         '<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="quickTitle">' +
           '<button class="modal-close" type="button" data-close-modal aria-label="' + esc(t("a11y.close")) + '">' + icon("close") + "</button>" +
-          '<div class="modal-media"><img src="' + esc(imgOf(p, d)) + '" alt="' + esc(pName(p)) + '" width="640" height="480" decoding="async"></div>' +
+          '<div class="modal-media"><img id="quickImage" src="' + esc(colorImg(p, colorOf(p, quickColor), d)) + '" alt="' + esc(pName(p)) + '" width="640" height="480" decoding="async"></div>' +
           '<div class="modal-body">' +
             '<span class="modal-brand">' + esc(p.brand) + " · " + esc(catLabel(d.catMap[p.category])) + "</span>" +
             '<h2 class="modal-title" id="quickTitle">' + esc(pName(p)) + "</h2>" +
@@ -689,11 +751,12 @@
               '<span class="flag ' + availClass(p.availability) + '" style="margin-inline-start:auto">' + esc(availLabel(p.availability)) + "</span></div>" +
             '<p class="pcard-meta" style="display:block;-webkit-line-clamp:unset">' + esc(pShort(p)) + "</p>" +
             '<ul class="spec-list">' + specs + "</ul>" +
+            variants +
             '<div class="modal-actions">' +
               (out
                 ? '<button class="btn btn-primary" type="button" disabled>' + esc(t("product.soldOut")) + "</button>"
                 : '<button class="btn btn-primary" type="button" data-add="' + esc(p.id) + '">' + esc(t("product.add")) + "</button>") +
-              '<a class="btn btn-ghost" href="' + esc(UT.cart.waLink(d.site.whatsapp, (isAr() ? "استفسار عن: " : "Question about: ") + pName(p))) + '" ' +
+              '<a class="btn btn-ghost" id="quickAsk" href="' + esc(UT.cart.waLink(d.site.whatsapp, quickAskText())) + '" ' +
                 'target="_blank" rel="noopener">' + esc(t("product.ask")) + "</a>" +
             "</div>" +
           "</div>" +
@@ -707,6 +770,21 @@
 
     root.querySelectorAll("[data-close-modal]").forEach(function (el) {
       el.addEventListener("click", closeQuick);
+    });
+    root.querySelectorAll(".swatch").forEach(function (b) {
+      b.addEventListener("click", function () {
+        quickColor = b.getAttribute("data-color");
+        root.querySelectorAll(".swatch").forEach(function (s) {
+          s.setAttribute("aria-pressed", s === b ? "true" : "false");
+        });
+        var c = colorOf(p, quickColor);
+        var nameEl = document.getElementById("quickColourName");
+        if (nameEl) nameEl.textContent = colorName(c);
+        var imgEl = document.getElementById("quickImage");
+        if (imgEl) imgEl.src = colorImg(p, c, d);
+        var ask = document.getElementById("quickAsk");
+        if (ask) ask.href = UT.cart.waLink(d.site.whatsapp, quickAskText());
+      });
     });
     var closeBtn = modal.querySelector(".modal-close");
     if (closeBtn) setTimeout(function () { closeBtn.focus(); }, 30);
@@ -726,14 +804,14 @@
 
   /* ---------- add to cart ---------- */
 
-  function addToCart(id) {
+  function addToCart(id, color) {
     var d = state.data;
     if (!d) return;
     var p = d.byId[id];
     if (!p) return;
     if (p.availability === "sold_out") { toast(t("product.soldOut")); return; }
 
-    var result = UT.cart.add(id, 1);
+    var result = UT.cart.add(id, 1, color || "");
     if (result === "max") { toast(t("cart.maxToast")); return; }
     toast(t("cart.addedToast"));
     if (document.querySelector(".modal.is-open")) closeQuick();
@@ -801,7 +879,15 @@
       var add = e.target.closest("[data-add]");
       if (add) {
         e.preventDefault();
-        addToCart(add.getAttribute("data-add"));
+        var inModal = !!add.closest("#quickModal");
+        addToCart(add.getAttribute("data-add"), inModal ? quickColor : "");
+        return;
+      }
+      var dot = e.target.closest("[data-quick-color]");
+      if (dot) {
+        e.preventDefault();
+        var parts = dot.getAttribute("data-quick-color").split("|");
+        openQuick(parts[0], parts[1]);
         return;
       }
       var quick = e.target.closest("[data-quick]");
