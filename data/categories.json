@@ -1,17 +1,116 @@
 {
   "items": [
-    { "id": "gpu", "label": "Graphics Cards", "label_ar": "كروت الشاشة", "icon": "gpu", "home": true, "order": 1 },
-    { "id": "cpu", "label": "Processors", "label_ar": "المعالجات", "icon": "cpu", "home": true, "order": 2 },
-    { "id": "motherboard", "label": "Motherboards", "label_ar": "اللوحات الأم", "icon": "motherboard", "home": false, "order": 3 },
-    { "id": "ram", "label": "Memory", "label_ar": "الذاكرة", "icon": "ram", "home": false, "order": 4 },
-    { "id": "storage", "label": "Storage", "label_ar": "التخزين", "icon": "storage", "home": true, "order": 5 },
-    { "id": "psu", "label": "Power Supplies", "label_ar": "مزودات الطاقة", "icon": "psu", "home": false, "order": 6 },
-    { "id": "case", "label": "Cases", "label_ar": "الصناديق", "icon": "case", "home": false, "order": 7 },
-    { "id": "cooling", "label": "Cooling", "label_ar": "التبريد", "icon": "cooling", "home": false, "order": 8 },
-    { "id": "monitor", "label": "Monitors", "label_ar": "الشاشات", "icon": "monitor", "home": true, "order": 9 },
-    { "id": "keyboard", "label": "Keyboards", "label_ar": "لوحات المفاتيح", "icon": "keyboard", "home": true, "order": 10 },
-    { "id": "mouse", "label": "Mice", "label_ar": "الفئران", "icon": "mouse", "home": true, "order": 11 },
-    { "id": "headset", "label": "Headsets", "label_ar": "السماعات", "icon": "headset", "home": true, "order": 12 },
-    { "id": "prebuilt", "label": "Prebuilt PCs", "label_ar": "أجهزة جاهزة", "icon": "prebuilt", "home": true, "order": 13 }
+    {
+      "id": "gpu",
+      "label": "Graphics Cards",
+      "label_ar": "كروت الشاشة",
+      "icon": "gpu",
+      "home": true,
+      "order": 1
+    },
+    {
+      "id": "cpu",
+      "label": "Processors",
+      "label_ar": "المعالجات",
+      "icon": "cpu",
+      "home": true,
+      "order": 2
+    },
+    {
+      "id": "motherboard",
+      "label": "Motherboards",
+      "label_ar": "اللوحات الأم",
+      "icon": "motherboard",
+      "home": false,
+      "order": 3
+    },
+    {
+      "id": "ram",
+      "label": "Memory",
+      "label_ar": "الذاكرة",
+      "icon": "ram",
+      "home": false,
+      "order": 4
+    },
+    {
+      "id": "storage",
+      "label": "Storage",
+      "label_ar": "التخزين",
+      "icon": "storage",
+      "home": true,
+      "order": 5
+    },
+    {
+      "id": "psu",
+      "label": "Power Supplies",
+      "label_ar": "مزودات الطاقة",
+      "icon": "psu",
+      "home": false,
+      "order": 6
+    },
+    {
+      "id": "case",
+      "label": "Cases",
+      "label_ar": "الصناديق",
+      "icon": "case",
+      "home": false,
+      "order": 7
+    },
+    {
+      "id": "cooling",
+      "label": "Cooling",
+      "label_ar": "التبريد",
+      "icon": "cooling",
+      "home": false,
+      "order": 8
+    },
+    {
+      "id": "monitor",
+      "label": "Monitors",
+      "label_ar": "الشاشات",
+      "icon": "monitor",
+      "home": true,
+      "order": 9
+    },
+    {
+      "id": "keyboard",
+      "label": "Keyboards",
+      "label_ar": "لوحات المفاتيح",
+      "icon": "keyboard",
+      "home": true,
+      "order": 10
+    },
+    {
+      "id": "mouse",
+      "label": "Mice",
+      "label_ar": "الفئران",
+      "icon": "mouse",
+      "home": true,
+      "order": 11
+    },
+    {
+      "id": "headset",
+      "label": "Headsets",
+      "label_ar": "السماعات",
+      "icon": "headset",
+      "home": true,
+      "order": 12
+    },
+    {
+      "id": "prebuilt",
+      "label": "Prebuilt PCs",
+      "label_ar": "أجهزة جاهزة",
+      "icon": "prebuilt",
+      "home": true,
+      "order": 13
+    },
+    {
+      "id": "openbox-used",
+      "label": "OpenBox / Used",
+      "label_ar": "علبة مفتوحة / مستخدم",
+      "icon": "psu",
+      "home": true,
+      "order": 14
+    }
   ]
 }
