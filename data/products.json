@@ -1,1 +1,19 @@
-{}
+{
+  "items": [
+    {
+      "id": "rx-6800xt",
+      "name": "RX 6800 XT",
+      "name_ar": "RX 6800 XT",
+      "brand": "RADEON",
+      "category": "gpu",
+      "price": 450,
+      "old_price": 500,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/images (1).jpg"
+      ],
+      "short": "This is the rx 6800 xt red devil edition extra oc"
+    }
+  ]
+}
