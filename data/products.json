@@ -53,6 +53,19 @@
         "/assets/img/products/file_00000000b1ac8210a96e957fa63bb94a.png"
       ],
       "short": "PNY GeForce RTX 5060 8GB ARGB EPIC-X RGB OC Triple Fan features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and a 2580 MHz boost clock with DLSS 4 support. Its 280mm triple-fan cooler includes customizable EPIC-X ARGB lighting, runs on one 8-pin power connector (145W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5060-asus",
+      "name": "Rtx 5060 prime",
+      "brand": "Asus",
+      "category": "gpu",
+      "price": 582,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/file_0000000005f88210b30aa700cadc8a74.png"
+      ],
+      "short": "ASUS Prime GeForce RTX 5060 8GB GDDR7 features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and up to a 2527 MHz boost clock with DLSS 4 support. Its SFF-ready 268.3mm triple Axial-tech fan cooler includes a Dual BIOS switch, runs on one 8-pin power connector (145W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
     }
   ]
 }
