@@ -56,7 +56,7 @@
     },
     {
       "id": "rtx-5060-asus",
-      "name": "Rtx 5060 prime",
+      "name": "Rtx 5060 prime 8gb",
       "brand": "Asus",
       "category": "gpu",
       "price": 582,
@@ -66,6 +66,20 @@
         "/assets/img/products/file_0000000005f88210b30aa700cadc8a74.png"
       ],
       "short": "ASUS Prime GeForce RTX 5060 8GB GDDR7 features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and up to a 2527 MHz boost clock with DLSS 4 support. Its SFF-ready 268.3mm triple Axial-tech fan cooler includes a Dual BIOS switch, runs on one 8-pin power connector (145W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
+    },
+    {
+      "id": "rtx-5060ti-oc-plus",
+      "name": "RTX 5060 ti 16gb oc plus",
+      "brand": "Msi",
+      "category": "gpu",
+      "price": 840,
+      "old_price": 850,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/file_00000000a6f882109953fd01f61c2116.png"
+      ],
+      "short": "MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS features NVIDIA Blackwell architecture, 4,608 CUDA cores, 16GB GDDR7 memory, and up to a 2602 MHz boost clock (2617 MHz via MSI Center) with DLSS 4 support. Its compact 226mm dual-STORMFORCE fan cooler includes a vented metal backplate, runs on one 8-pin power connector (180W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
     }
   ]
 }
