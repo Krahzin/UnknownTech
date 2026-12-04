@@ -30,12 +30,16 @@
     },
     {
       "id": "pny-rtx-5060-oc",
-      "name": "RTX 5060 OC PNY",
+      "name": "GeForce RTX 5060 OC ",
       "brand": "PNY",
       "category": "gpu",
       "price": 560,
       "availability": "in_stock",
-      "featured": false
+      "featured": false,
+      "images": [
+        "/assets/img/products/file_000000009a848210b8160de55d7bca8e.png"
+      ],
+      "short": "PNY GeForce RTX 5060 8GB OC Dual Fan features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and a 2535 MHz boost clock with DLSS 4 support. Its compact 200mm dual-fan design uses one 8-pin power connector (145W) and offers three DisplayPort 2.1b and one HDMI 2.1b output."
     }
   ]
 }
