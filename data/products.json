@@ -13,7 +13,17 @@
       "images": [
         "/assets/img/products/images (1).jpg"
       ],
-      "short": "-High performance 1440p and 4k gaming\n-AMD's RDNA2 architecture \n-16GB GDDR6 memory and s triple slot cooler"
+      "short": "-High performance 1440p and 4k gaming\n-AMD's RDNA2 architecture \n-16GB GDDR6 memory and a triple slot cooler"
+    },
+    {
+      "id": "rtx-5060-zotac",
+      "name": "GEFORCE RTX 5060 ",
+      "brand": "ZOTAC GAMING",
+      "category": "gpu",
+      "price": 500,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Zotac gaminf Geforce RTX 5060 SOLO,built for smooth 1080p gaming and compact PC builds.DLSS 4 and 8GB of uktra fast GDDR7 memory."
     }
   ]
 }
