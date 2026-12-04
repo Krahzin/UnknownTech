@@ -40,6 +40,19 @@
         "/assets/img/products/file_000000009a848210b8160de55d7bca8e.png"
       ],
       "short": "PNY GeForce RTX 5060 8GB OC Dual Fan features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and a 2535 MHz boost clock with DLSS 4 support. Its compact 200mm dual-fan design uses one 8-pin power connector (145W) and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5060-pny-argbepic",
+      "name": "Gefore RTX 5060 EPIC-X",
+      "brand": "PNY",
+      "category": "gpu",
+      "price": 565,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/file_00000000b1ac8210a96e957fa63bb94a.png"
+      ],
+      "short": "PNY GeForce RTX 5060 8GB ARGB EPIC-X RGB OC Triple Fan features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and a 2580 MHz boost clock with DLSS 4 support. Its 280mm triple-fan cooler includes customizable EPIC-X ARGB lighting, runs on one 8-pin power connector (145W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
     }
   ]
 }
