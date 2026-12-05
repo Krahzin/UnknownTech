@@ -91,6 +91,20 @@
         "/assets/img/products/PNY GeForce RTX 5060 Ti Product Shot.png"
       ],
       "short": "PNY GeForce RTX™ 5060 Ti 16GB Overclocked Dual Fan\nPowered by the NVIDIA Blackwell architecture, the PNY GeForce RTX 5060 Ti 16GB Overclocked Dual Fan delivers factory-overclocked performance and next-gen AI acceleration in a sleek, SFF-ready 2-slot form factor. Outfitted with 16GB of high-speed GDDR7 memory, DLSS 4 with Multi Frame Generation, and a dual-fan thermal solution with a vented metal backplate, it is built for high-refresh 1440p gaming and demanding creative workflows without taking up extra case space."
+    },
+    {
+      "id": "rtx-5060-ti-16gb-ventus",
+      "name": "GeForce RTX 5060TI VENTUS",
+      "brand": "MSI",
+      "category": "gpu",
+      "price": 852,
+      "old_price": 860,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MSI Ventus 2X RTX 5060 Ti Showcase.png"
+      ],
+      "short": "MSI GeForce RTX™ 5060 Ti 16G VENTUS 2X OC PLUS\nPowered by the NVIDIA Blackwell architecture, the MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS combines factory-overclocked performance with a sleek, neutral aesthetic that fits seamlessly into any build. Equipped with 16GB of high-speed GDDR7 memory, DLSS Multi Frame Generation, and dual STORMFORCE fans with Zero Frozr silent technology and a vented metal backplate, it delivers cool, quiet, and reliable performance for high-refresh 1080p and 1440p gaming."
     }
   ]
 }
