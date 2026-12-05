@@ -1,21 +1,6 @@
 {
   "items": [
     {
-      "id": "rx-6800xt",
-      "name": "RX 6800 XT",
-      "name_ar": "RX 6800 XT",
-      "brand": "RADEON",
-      "category": "gpu",
-      "price": 450,
-      "old_price": 500,
-      "availability": "in_stock",
-      "featured": true,
-      "images": [
-        "/assets/img/products/images (1).jpg"
-      ],
-      "short": "-High performance 1440p and 4k gaming\n-AMD's RDNA2 architecture \n-16GB GDDR6 memory and a triple slot cooler"
-    },
-    {
       "id": "rtx-5060-zotac",
       "name": "GEFORCE RTX 5060 ",
       "brand": "ZOTAC GAMING",
@@ -80,6 +65,19 @@
         "/assets/img/products/file_00000000a6f882109953fd01f61c2116.png"
       ],
       "short": "MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS features NVIDIA Blackwell architecture, 4,608 CUDA cores, 16GB GDDR7 memory, and up to a 2602 MHz boost clock (2617 MHz via MSI Center) with DLSS 4 support. Its compact 226mm dual-STORMFORCE fan cooler includes a vented metal backplate, runs on one 8-pin power connector (180W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5060-ti-asus-dual",
+      "name": "RTX 5060TI DUAL OC",
+      "brand": "ASUS",
+      "category": "gpu",
+      "price": 852,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/ASUS Dual RTX 5060 Ti Showcase.png"
+      ],
+      "short": "ASUS Dual GeForce RTX™ 5060 Ti 16GB GDDR7 OC Edition\nBuilt on the NVIDIA Blackwell architecture, the ASUS Dual RTX 5060 Ti 16GB OC Edition delivers next-generation gaming and AI performance in a compact, 2.5-slot design. Equipped with 16GB of ultra-fast GDDR7 memory, DLSS 4 with Multi Frame Generation, and dual Axial-tech fans with 0dB silent technology, it is engineered for smooth high-refresh 1080p and 1440p gaming in both standard and small-form-factor builds"
     }
   ]
 }
