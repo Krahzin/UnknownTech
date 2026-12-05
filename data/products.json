@@ -28,7 +28,7 @@
     },
     {
       "id": "rtx-5060-pny-argbepic",
-      "name": "Gefore RTX 5060 EPIC-X",
+      "name": "GeForce RTX 5060 EPIC-X",
       "brand": "PNY",
       "category": "gpu",
       "price": 565,
@@ -41,7 +41,7 @@
     },
     {
       "id": "rtx-5060-asus",
-      "name": "Rtx 5060 prime 8gb",
+      "name": "GeForce Rtx 5060 prime 8gb",
       "brand": "Asus",
       "category": "gpu",
       "price": 582,
@@ -54,7 +54,7 @@
     },
     {
       "id": "rtx-5060ti-oc-plus",
-      "name": "RTX 5060 ti 16gb oc plus",
+      "name": "GeForce RTX 5060 ti 16gb oc plus",
       "brand": "Msi",
       "category": "gpu",
       "price": 840,
@@ -68,7 +68,7 @@
     },
     {
       "id": "rtx-5060-ti-asus-dual",
-      "name": "RTX 5060TI DUAL OC",
+      "name": "GeForce RTX 5060TI DUAL OC",
       "brand": "ASUS",
       "category": "gpu",
       "price": 852,
@@ -78,6 +78,19 @@
         "/assets/img/products/ASUS Dual RTX 5060 Ti Showcase.png"
       ],
       "short": "ASUS Dual GeForce RTX™ 5060 Ti 16GB GDDR7 OC Edition\nBuilt on the NVIDIA Blackwell architecture, the ASUS Dual RTX 5060 Ti 16GB OC Edition delivers next-generation gaming and AI performance in a compact, 2.5-slot design. Equipped with 16GB of ultra-fast GDDR7 memory, DLSS 4 with Multi Frame Generation, and dual Axial-tech fans with 0dB silent technology, it is engineered for smooth high-refresh 1080p and 1440p gaming in both standard and small-form-factor builds"
+    },
+    {
+      "id": "pny-rtx-5060-ti",
+      "name": "GeForce RTX 5060TI",
+      "brand": "PNY",
+      "category": "gpu",
+      "price": 856,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/PNY GeForce RTX 5060 Ti Product Shot.png"
+      ],
+      "short": "PNY GeForce RTX™ 5060 Ti 16GB Overclocked Dual Fan\nPowered by the NVIDIA Blackwell architecture, the PNY GeForce RTX 5060 Ti 16GB Overclocked Dual Fan delivers factory-overclocked performance and next-gen AI acceleration in a sleek, SFF-ready 2-slot form factor. Outfitted with 16GB of high-speed GDDR7 memory, DLSS 4 with Multi Frame Generation, and a dual-fan thermal solution with a vented metal backplate, it is built for high-refresh 1440p gaming and demanding creative workflows without taking up extra case space."
     }
   ]
 }
