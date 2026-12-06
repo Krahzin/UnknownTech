@@ -280,6 +280,57 @@
         "/assets/img/products/sapphire-pulse-rx-9070-gre-oc-12gb.webp"
       ],
       "short": "SAPPHIRE PULSE AMD Radeon RX 9070 GRE OC 12GB features AMD RDNA 4 architecture, 3,072 Stream Processors, 12GB GDDR6 memory, and up to a 2920 MHz boost clock with FSR 4 support. Its 280mm Dual-X dual-fan cooler includes a metal backplate and Honeywell PTM7950 thermal pad, uses two 8-pin power connectors (240W), and offers two DisplayPort 2.1a and two HDMI 2.1b"
+    },
+    {
+      "id": "cpu-tray-version-pull -out",
+      "name": "CORE i3-14100~Tray Version`Pull Out",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 110,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i3-14100-graphite.webp"
+      ],
+      "short": "Intel Core i3-14100 14th Gen Desktop Processor features 4 Performance-cores (8 threads), a 3.5 GHz base clock, up to a 4.7 GHz Max Turbo frequency, and 12MB of Intel Smart Cache. Designed for LGA1700 motherboards with a 60W base power rating, it includes integrated Intel UHD Graphics 730 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "cpu-i3100-tray-pullout",
+      "name": "CORE i3-13100~Tray Version`Pull Out",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 130,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i3-13100-graphite.webp"
+      ],
+      "short": "Intel Core i3-13100 13th Gen Desktop Processor features 4 Performance-cores (8 threads), a 3.4 GHz base clock, up to a 4.5 GHz Max Turbo frequency, and 12MB of Intel Smart Cache. Designed for LGA1700 motherboards with a 60W base power rating, it includes integrated Intel UHD Graphics 730 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "CORE-I3-12100",
+      "name": "CORE i3-12100",
+      "category": "cpu",
+      "price": 3,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i3-12100-graphite.webp"
+      ],
+      "short": "ntel Core i3-12100 12th Gen Desktop Processor features 4 Performance-cores (8 threads), a 3.3 GHz base clock, up to a 4.3 GHz Max Turbo frequency, and 12MB of Intel Smart Cache. Designed for LGA1700 motherboards with a 60W base power rating, it includes integrated Intel UHD Graphics 730 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "i5-14400f-nobox-tray",
+      "name": "CORE i5-14400F NO BOX~1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "prebuilt",
+      "price": 140,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i5-14400f-graphite.webp"
+      ],
+      "short": "Intel Core i5-14400F 14th Gen Desktop Processor features 10 cores (6 Performance-cores and 4 Efficient-cores, 16 threads), a 2.5 GHz base clock, up to a 4.7 GHz Max Turbo frequency, and 20MB of Intel Smart Cache. Designed for LGA1700 motherboards with a 65W base power rating, it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
     }
   ]
 }
