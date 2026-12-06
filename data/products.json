@@ -22,7 +22,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/file_000000009a848210b8160de55d7bca8e.png"
+        "/assets/img/products/pny-rtx-5060-dual.webp"
       ],
       "short": "PNY GeForce RTX 5060 8GB OC Dual Fan features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and a 2535 MHz boost clock with DLSS 4 support. Its compact 200mm dual-fan design uses one 8-pin power connector (145W) and offers three DisplayPort 2.1b and one HDMI 2.1b output."
     },
@@ -35,7 +35,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/file_00000000b1ac8210a96e957fa63bb94a.png"
+        "/assets/img/products/pny-rtx-5060-triple.webp"
       ],
       "short": "PNY GeForce RTX 5060 8GB ARGB EPIC-X RGB OC Triple Fan features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and a 2580 MHz boost clock with DLSS 4 support. Its 280mm triple-fan cooler includes customizable EPIC-X ARGB lighting, runs on one 8-pin power connector (145W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
     },
@@ -48,7 +48,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/file_0000000005f88210b30aa700cadc8a74.png"
+        "/assets/img/products/asus-prime-rtx-5060.webp"
       ],
       "short": "ASUS Prime GeForce RTX 5060 8GB GDDR7 features NVIDIA Blackwell architecture, 3,840 CUDA cores, 8GB GDDR7 memory, and up to a 2527 MHz boost clock with DLSS 4 support. Its SFF-ready 268.3mm triple Axial-tech fan cooler includes a Dual BIOS switch, runs on one 8-pin power connector (145W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
     },
@@ -62,7 +62,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/file_00000000a6f882109953fd01f61c2116.png"
+        "/assets/img/products/msi-shadow-rtx-5060-ti.webp"
       ],
       "short": "MSI GeForce RTX 5060 Ti 16G SHADOW 2X OC PLUS features NVIDIA Blackwell architecture, 4,608 CUDA cores, 16GB GDDR7 memory, and up to a 2602 MHz boost clock (2617 MHz via MSI Center) with DLSS 4 support. Its compact 226mm dual-STORMFORCE fan cooler includes a vented metal backplate, runs on one 8-pin power connector (180W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
     },
@@ -75,7 +75,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/ASUS Dual RTX 5060 Ti Showcase.png"
+        "/assets/img/products/asus-dual-rtx-5060-ti.webp"
       ],
       "short": "ASUS Dual GeForce RTX™ 5060 Ti 16GB GDDR7 OC Edition\nBuilt on the NVIDIA Blackwell architecture, the ASUS Dual RTX 5060 Ti 16GB OC Edition delivers next-generation gaming and AI performance in a compact, 2.5-slot design. Equipped with 16GB of ultra-fast GDDR7 memory, DLSS 4 with Multi Frame Generation, and dual Axial-tech fans with 0dB silent technology, it is engineered for smooth high-refresh 1080p and 1440p gaming in both standard and small-form-factor builds"
     },
@@ -88,7 +88,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/PNY GeForce RTX 5060 Ti Product Shot.png"
+        "/assets/img/products/pny-rtx-5060-ti-dual.webp"
       ],
       "short": "PNY GeForce RTX™ 5060 Ti 16GB Overclocked Dual Fan\nPowered by the NVIDIA Blackwell architecture, the PNY GeForce RTX 5060 Ti 16GB Overclocked Dual Fan delivers factory-overclocked performance and next-gen AI acceleration in a sleek, SFF-ready 2-slot form factor. Outfitted with 16GB of high-speed GDDR7 memory, DLSS 4 with Multi Frame Generation, and a dual-fan thermal solution with a vented metal backplate, it is built for high-refresh 1440p gaming and demanding creative workflows without taking up extra case space."
     },
@@ -102,7 +102,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/MSI Ventus 2X RTX 5060 Ti Showcase.png"
+        "/assets/img/products/msi-ventus-rtx-5060-ti.webp"
       ],
       "short": "MSI GeForce RTX™ 5060 Ti 16G VENTUS 2X OC PLUS\nPowered by the NVIDIA Blackwell architecture, the MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS combines factory-overclocked performance with a sleek, neutral aesthetic that fits seamlessly into any build. Equipped with 16GB of high-speed GDDR7 memory, DLSS Multi Frame Generation, and dual STORMFORCE fans with Zero Frozr silent technology and a vented metal backplate, it delivers cool, quiet, and reliable performance for high-refresh 1080p and 1440p gaming."
     }
