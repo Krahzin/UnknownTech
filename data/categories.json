@@ -10,7 +10,7 @@
     },
     {
       "id": "cpu",
-      "label": "Processors",
+      "label": "CPU Processors",
       "label_ar": "المعالجات",
       "icon": "cpu",
       "home": true,
