@@ -310,6 +310,7 @@
     {
       "id": "CORE-I3-12100",
       "name": "CORE i3-12100",
+      "brand": "INTEL",
       "category": "cpu",
       "price": 3,
       "availability": "in_stock",
@@ -449,6 +450,32 @@
         "/assets/img/products/intel-core-i9-14900k-graphite (2).webp"
       ],
       "short": "Intel Core i9-14900K 14th Gen Desktop Processor features 24 cores (8 Performance-cores and 16 Efficient-cores, 32 threads), a 3.2 GHz P-core base clock, up to a 6.0 GHz Max Turbo frequency, and 36MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it includes integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "core-ultra-7-270k",
+      "name": "CORE ULTRA 7 270K~ No Box` 1 YEAR  WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 335,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-ultra-7-270k-plus-graphite.webp"
+      ],
+      "short": "Intel Core Ultra 7 270K Plus Desktop Processor features 24 cores (8 Performance-cores and 16 Efficient-cores, 24 threads), a 3.7 GHz P-core base clock, up to a 5.5 GHz Max Turbo frequency, and 36MB of Intel Smart Cache. Built unlocked for LGA1851 motherboards with a 125W base power rating (250W max turbo), it includes integrated Intel Graphics, a built-in AI NPU, and support for DDR5-7200 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "intel-core-ultra-5-250k",
+      "name": "CORE ULTRA 5 250K PLUS",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 244,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-ultra-5-250k-plus-graphite.webp"
+      ],
+      "short": "Intel Core Ultra 5 250K Plus Desktop Processor features 18 cores (6 Performance-cores and 12 Efficient-cores, 18 threads), a 4.2 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 30MB of Intel Smart Cache. Built unlocked for LGA1851 motherboards with a 125W base power rating (159W max turbo), it includes integrated Intel Graphics, a built-in AI NPU, and support for DDR5-7200 memory alongside PCIe 5.0."
     }
   ]
 }
