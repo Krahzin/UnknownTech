@@ -476,6 +476,19 @@
         "/assets/img/products/intel-core-ultra-5-250k-plus-graphite.webp"
       ],
       "short": "Intel Core Ultra 5 250K Plus Desktop Processor features 18 cores (6 Performance-cores and 12 Efficient-cores, 18 threads), a 4.2 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 30MB of Intel Smart Cache. Built unlocked for LGA1851 motherboards with a 125W base power rating (159W max turbo), it includes integrated Intel Graphics, a built-in AI NPU, and support for DDR5-7200 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "name": "EYZEN 7 7800X3D USED ",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 280,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/amd-ryzen-7-7800x3d-graphite.webp"
+      ],
+      "short": "AMD Ryzen 7 7800X3D Desktop Processor features Zen 4 architecture with 8 cores (16 threads), a 4.2 GHz base clock, up to a 5.0 GHz boost clock, and 96MB of L3 cache powered by AMD 3D V-Cache technology. Built for Socket AM5 motherboards with a 120W TDP and no stock cooler included, it features integrated AMD Radeon Graphics and supports DDR5 memory alongside PCIe 5.0"
     }
   ]
 }
