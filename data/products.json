@@ -344,6 +344,46 @@
         "/assets/img/products/intel-core-i5-14600kf-graphite.webp"
       ],
       "short": "Intel Core i5-14600KF 14th Gen Desktop Processor features 14 cores (6 Performance-cores and 8 Efficient-cores, 20 threads), a 3.5 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 24MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (181W max turbo), it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "I5-14600K",
+      "name": "CORE I5-14600K`1 YEAR Warranty",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 285,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i5-14600k-graphite.webp"
+      ],
+      "short": "Intel Core i5-14600K 14th Gen Desktop Processor features 14 cores (6 Performance-cores and 8 Efficient-cores, 20 threads), a 3.5 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 24MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (181W max turbo), it includes integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "I7-14700KF-RAPTOR",
+      "name": "CORE i7-14700KF RAPTOR`1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 320,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i7-14700kf-graphite.webp"
+      ],
+      "short": "Intel Core i7-14700KF 14th Gen Desktop Processor features 20 cores (8 Performance-cores and 12 Efficient-cores, 28 threads), a 3.4 GHz P-core base clock, up to a 5.6 GHz Max Turbo frequency, and 33MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "I9-14900K",
+      "name": "CORE I9-14900K` 1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 445,
+      "old_price": 450,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i9-14900k-graphite.webp"
+      ],
+      "short": "Intel Core i9-14900K 14th Gen Desktop Processor features 24 cores (8 Performance-cores and 16 Efficient-cores, 32 threads), a 3.2 GHz P-core base clock, up to a 6.0 GHz Max Turbo frequency, and 36MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it includes integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0"
     }
   ]
 }
