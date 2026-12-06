@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "gpu",
-      "label": "Graphics Cards",
+      "label": "Graphics Cards (NVIDIA)",
       "label_ar": "كروت الشاشة",
       "icon": "gpu",
       "home": true,
