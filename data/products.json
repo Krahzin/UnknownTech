@@ -133,6 +133,34 @@
         "/assets/img/products/pny-rtx-5070-oc-12gb-triple-fan.webp"
       ],
       "short": "PNY GeForce RTX 5070 12GB Overclocked Triple Fan features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and a 2587 MHz boost clock with DLSS 4 support. Its 300mm triple-fan cooler includes a metal backplate, uses one 16-pin power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
+    },
+    {
+      "id": "rtx-5070-12gb-asus-dual",
+      "name": "GeForce RTX 5070 12GB DUAL",
+      "brand": "ASUS",
+      "category": "gpu",
+      "price": 999,
+      "old_price": 1015,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-dual-rtx-5070-oc-12gb.webp"
+      ],
+      "short": "ASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and up to a 2572 MHz boost clock with DLSS 4 support. Its compact 249mm dual Axial-tech fan cooler includes a Dual BIOS switch and vented backplate, uses one 16-pin power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5070-msi-12gb-enth",
+      "name": "GeForce RTX 5070 12GB SHADOW ",
+      "brand": "MSI",
+      "category": "gpu",
+      "price": 1015,
+      "old_price": 1024,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/msi-rtx-5070-shadow-2x-oc-12gb.webp"
+      ],
+      "short": "MSI GeForce RTX 5070 12G SHADOW 2X OC features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and up to a 2542 MHz boost clock (2557 MHz via MSI Center) with DLSS 4 support. Its compact 231mm SFF-ready dual TORX Fan 5.0 cooler includes a vented backplate, uses one 16-pin power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
     }
   ]
 }
