@@ -489,6 +489,72 @@
         "/assets/img/products/amd-ryzen-7-7800x3d-graphite.webp"
       ],
       "short": "AMD Ryzen 7 7800X3D Desktop Processor features Zen 4 architecture with 8 cores (16 threads), a 4.2 GHz base clock, up to a 5.0 GHz boost clock, and 96MB of L3 cache powered by AMD 3D V-Cache technology. Built for Socket AM5 motherboards with a 120W TDP and no stock cooler included, it features integrated AMD Radeon Graphics and supports DDR5 memory alongside PCIe 5.0"
+    },
+    {
+      "id": "amd-ryzen-7-7700x",
+      "name": "RYZEN 7 7700X",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 229,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/amd-ryzen-7-7700x-graphite.webp"
+      ],
+      "short": "AMD Ryzen 7 7700X Desktop Processor features Zen 4 architecture with 8 cores (16 threads), a 4.5 GHz base clock, up to a 5.4 GHz boost clock, and 32MB of L3 cache. Built unlocked for Socket AM5 motherboards with a 105W TDP and no stock cooler included, it features integrated AMD Radeon Graphics and supports DDR5 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "amd-ryzen-7-9850x3d",
+      "name": "RYZEN 7 9850X3D",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 440,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/amd-ryzen-7-9850x3d-graphite.webp"
+      ],
+      "short": "AMD Ryzen 7 9850X3D Desktop Processor features Zen 5 architecture with 8 cores (16 threads), a 4.7 GHz base clock, up to a 5.6 GHz boost clock, and 96MB of L3 cache powered by 2nd-gen AMD 3D V-Cache technology. Built unlocked for Socket AM5 motherboards with a 120W TDP and no stock cooler included, it features integrated AMD Radeon Graphics and supports DDR5 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "amd-ryzen-5-8400f",
+      "name": "RYZEN 5 8400F",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 140,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/amd-ryzen-5-8400f-graphite.webp"
+      ],
+      "short": "AMD Ryzen 5 8400F Desktop Processor features Zen 4 architecture with 6 cores (12 threads), a 4.2 GHz base clock, up to a 4.7 GHz boost clock, and 16MB of L3 cache (22MB total cache). Built unlocked for Socket AM5 motherboards with a 65W TDP, it requires a discrete graphics card and supports DDR5 memory alongside PCIe 4.0"
+    },
+    {
+      "id": "amd-ryzen-9-9950x3d",
+      "name": "RYZEN 9 9950X3D",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 625,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/amd-ryzen-9-9950x3d-graphite.webp"
+      ],
+      "short": "AMD Ryzen 9 9950X3D Desktop Processor features Zen 5 architecture with 16 cores (32 threads), a 4.3 GHz base clock, up to a 5.7 GHz boost clock, and 128MB of L3 cache powered by 2nd-gen AMD 3D V-Cache technology. Built unlocked for Socket AM5 motherboards with a 170W TDP and no stock cooler included, it features integrated AMD Radeon Graphics and supports DDR5 memory alongside PCIe 5.0"
+    },
+    {
+      "id": "amd-ryzen-7-5800x3d",
+      "name": "RYZEN 7 5800X3D",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 378,
+      "old_price": 0,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/amd-ryzen-7-5800x3d-graphite.webp"
+      ],
+      "short": "AMD Ryzen 7 5800X3D Desktop Processor features Zen 3 architecture with 8 cores (16 threads), a 3.4 GHz base clock, up to a 4.5 GHz boost clock, and 96MB of L3 cache powered by AMD 3D V-Cache technology. Built for Socket AM4 motherboards with a 105W TDP and no stock cooler included, it requires a discrete graphics card and supports DDR4 memory alongside PCIe 4.0."
     }
   ]
 }
