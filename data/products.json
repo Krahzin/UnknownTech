@@ -241,6 +241,45 @@
         "/assets/img/products/asus-proart-rtx-5090-oc-32gb.webp"
       ],
       "short": "ASUS ProArt GeForce RTX 5090 32GB GDDR7 OC Edition features NVIDIA Blackwell architecture, 21,760 CUDA cores, 32GB GDDR7 memory, and up to a 2512 MHz boost clock with DLSS 4 support. Its SFF-ready 304mm dual 115mm Axial-tech fan vapor chamber cooler includes liquid-metal thermal compound and a vented backplate, uses one 16-pin power connector (575W), and offers two DisplayPort 2.1b, one HDMI 2.1b, and one USB Type-C output."
+    },
+    {
+      "id": "amd-reaper-powercolor-9060xt",
+      "name": "AMD RADEON 9060XT 16GB POWERCOLOR REAPER",
+      "brand": "POWERCOLOR ",
+      "category": "gpu",
+      "price": 650,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/powercolor-reaper-rx-9060-xt-16gb.webp"
+      ],
+      "short": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6 features AMD RDNA 4 architecture, 2,048 Stream Processors, 16GB GDDR6 memory, and up to a 3230 MHz boost clock with FSR 4 support. Its ultra-compact 200mm dual-fan cooler includes a Honeywell PTM7950 thermal pad, uses one 8-pin power connector (160W), and offers two DisplayPort 2.1a and one HDMI 2.1b output."
+    },
+    {
+      "id": "amd-radeon-9060xt-sapphire",
+      "name": "AMD RADEON 9060XT 16GB PULSE",
+      "brand": "SAPPHIRE",
+      "category": "gpu",
+      "price": 499,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/sapphire-pulse-rx-9060-xt-oc-8gb.webp"
+      ],
+      "short": "SAPPHIRE PULSE AMD Radeon RX 9060 XT OC 8GB GDDR6 features AMD RDNA 4 architecture, 2,048 Stream Processors, 8GB GDDR6 memory, and up to a 3290 MHz boost clock with FSR 4 support. Its 244mm Dual-X dual-fan cooler includes a metal backplate and Honeywell PTM7950 thermal pad, uses one 8-pin power connector (170W), and offers two HDMI 2.1b and one DisplayPort 2.1a output"
+    },
+    {
+      "id": "amd-radeon-9070-pulse",
+      "name": "AMD RADEON 9070 12GB PULSE",
+      "brand": "SAPPHIRE",
+      "category": "gpu",
+      "price": 744,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/sapphire-pulse-rx-9070-gre-oc-12gb.webp"
+      ],
+      "short": "SAPPHIRE PULSE AMD Radeon RX 9070 GRE OC 12GB features AMD RDNA 4 architecture, 3,072 Stream Processors, 12GB GDDR6 memory, and up to a 2920 MHz boost clock with FSR 4 support. Its 280mm Dual-X dual-fan cooler includes a metal backplate and Honeywell PTM7950 thermal pad, uses two 8-pin power connectors (240W), and offers two DisplayPort 2.1a and two HDMI 2.1b"
     }
   ]
 }
