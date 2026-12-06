@@ -384,6 +384,71 @@
         "/assets/img/products/intel-core-i9-14900k-graphite.webp"
       ],
       "short": "Intel Core i9-14900K 14th Gen Desktop Processor features 24 cores (8 Performance-cores and 16 Efficient-cores, 32 threads), a 3.2 GHz P-core base clock, up to a 6.0 GHz Max Turbo frequency, and 36MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it includes integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0"
+    },
+    {
+      "id": "i7-12700kf",
+      "name": "CORE i7-12700KF` 1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 250,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i7-12700kf-graphite.webp"
+      ],
+      "short": "Intel Core i7-12700KF 12th Gen Desktop Processor features 12 cores (8 Performance-cores and 4 Efficient-cores, 20 threads), a 3.6 GHz P-core base clock, up to a 5.0 GHz Max Turbo frequency, and 25MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (190W max turbo), it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "i9-12900k-boxed",
+      "name": "CORE I9-12900K~BOXED`1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 300,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i9-12900k-graphite.webp"
+      ],
+      "short": "Intel Core i9-12900K 12th Gen Desktop Processor features 16 cores (8 Performance-cores and 8 Efficient-cores, 24 threads), a 3.2 GHz P-core base clock, up to a 5.2 GHz Max Turbo frequency, and 30MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (241W max turbo) and no stock cooler included, it features integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0"
+    },
+    {
+      "id": "intel-ultra-9-desktop-285k",
+      "name": "CORE ULTRA 9 285k~BOXED`1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 499,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-ultra-9-285k-graphite.webp"
+      ],
+      "short": "Intel Core Ultra 9 285K Desktop Processor features 24 cores (8 Performance-cores and 16 Efficient-cores, 24 threads), a 3.7 GHz P-core base clock, up to a 5.7 GHz Max Turbo frequency, and 36MB of Intel Smart Cache. Built unlocked for LGA1851 motherboards with a 125W base power rating (250W max turbo), it includes integrated Intel Graphics, a built-in AI NPU, and support for DDR5 memory alongside PCIe 5.0"
+    },
+    {
+      "id": "core-7-ultra-265kf",
+      "name": "CORE ULTRA 7 267KF (SERIES 2)  `1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 285,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-ultra-7-265kf-graphite.webp"
+      ],
+      "short": "Intel Core Ultra 7 265KF Desktop Processor features 20 cores (8 Performance-cores and 12 Efficient-cores, 20 threads), a 3.9 GHz P-core base clock, up to a 5.5 GHz Max Turbo frequency, and 30MB of Intel Smart Cache. Built unlocked for LGA1851 motherboards with a 125W base power rating (250W max turbo), it requires a discrete graphics card, includes a built-in AI NPU, and supports DDR5 memory alongside PCIe 5.0"
+    },
+    {
+      "id": "core-i9-14900k-boxed",
+      "name": "CORE i9-14900K`1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 449,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/intel-core-i9-14900k-graphite (2).webp"
+      ],
+      "short": "Intel Core i9-14900K 14th Gen Desktop Processor features 24 cores (8 Performance-cores and 16 Efficient-cores, 32 threads), a 3.2 GHz P-core base clock, up to a 6.0 GHz Max Turbo frequency, and 36MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it includes integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
     }
   ]
 }
