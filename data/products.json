@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "rtx-5060-zotac",
-      "name": "GEFORCE RTX 5060 ",
+      "name": "GeForce RTX 5060 8GB",
       "brand": "ZOTAC GAMING",
       "category": "gpu",
       "price": 500,
@@ -15,7 +15,7 @@
     },
     {
       "id": "pny-rtx-5060-oc",
-      "name": "GeForce RTX 5060 OC ",
+      "name": "GeForce RTX 5060 8GB OC ",
       "brand": "PNY",
       "category": "gpu",
       "price": 560,
@@ -28,7 +28,7 @@
     },
     {
       "id": "rtx-5060-pny-argbepic",
-      "name": "GeForce RTX 5060 EPIC-X",
+      "name": "GeForce RTX 5060 8GB EPIC-X",
       "brand": "PNY",
       "category": "gpu",
       "price": 565,
@@ -41,7 +41,7 @@
     },
     {
       "id": "rtx-5060-asus",
-      "name": "GeForce Rtx 5060 prime 8gb",
+      "name": "GeForce Rtx 5060 8GB PRIME",
       "brand": "Asus",
       "category": "gpu",
       "price": 582,
@@ -68,7 +68,7 @@
     },
     {
       "id": "rtx-5060-ti-asus-dual",
-      "name": "GeForce RTX 5060TI DUAL OC",
+      "name": "GeForce RTX 5060TI 16GB DUAL OC",
       "brand": "ASUS",
       "category": "gpu",
       "price": 852,
@@ -81,7 +81,7 @@
     },
     {
       "id": "pny-rtx-5060-ti",
-      "name": "GeForce RTX 5060TI",
+      "name": "GeForce RTX 5060TI 16GB",
       "brand": "PNY",
       "category": "gpu",
       "price": 856,
@@ -94,7 +94,7 @@
     },
     {
       "id": "rtx-5060-ti-16gb-ventus",
-      "name": "GeForce RTX 5060TI VENTUS",
+      "name": "GeForce RTX 5060TI 16GB VENTUS",
       "brand": "MSI",
       "category": "gpu",
       "price": 852,
@@ -105,6 +105,34 @@
         "/assets/img/products/msi-ventus-rtx-5060-ti.webp"
       ],
       "short": "MSI GeForce RTX™ 5060 Ti 16G VENTUS 2X OC PLUS\nPowered by the NVIDIA Blackwell architecture, the MSI GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS combines factory-overclocked performance with a sleek, neutral aesthetic that fits seamlessly into any build. Equipped with 16GB of high-speed GDDR7 memory, DLSS Multi Frame Generation, and dual STORMFORCE fans with Zero Frozr silent technology and a vented metal backplate, it delivers cool, quiet, and reliable performance for high-refresh 1080p and 1440p gaming."
+    },
+    {
+      "id": "rtx-5070-zotac-12gb",
+      "name": "GeForce RTX 5070 12gb TWIN EDGE OC",
+      "brand": "ZOTAC GAMING",
+      "category": "gpu",
+      "price": 995,
+      "old_price": 1010,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/zotac-rtx-5070-twin-edge-oc-12gb-v3.webp"
+      ],
+      "short": "ZOTAC GAMING GeForce RTX 5070 Twin Edge OC features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and a 2542 MHz boost clock with DLSS 4 support. Its compact 241.5mm IceStorm 2.0 dual-fan cooler includes a metal backplate, uses one 16-pin (12V-2x6) power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5070-pny-12gb",
+      "name": "GeForce RTX 5070 12GB",
+      "brand": "PNY",
+      "category": "gpu",
+      "price": 995,
+      "old_price": 1020,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/pny-rtx-5070-oc-12gb-triple-fan.webp"
+      ],
+      "short": "PNY GeForce RTX 5070 12GB Overclocked Triple Fan features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and a 2587 MHz boost clock with DLSS 4 support. Its 300mm triple-fan cooler includes a metal backplate, uses one 16-pin power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
     }
   ]
 }
