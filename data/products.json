@@ -161,6 +161,86 @@
         "/assets/img/products/msi-rtx-5070-shadow-2x-oc-12gb.webp"
       ],
       "short": "MSI GeForce RTX 5070 12G SHADOW 2X OC features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and up to a 2542 MHz boost clock (2557 MHz via MSI Center) with DLSS 4 support. Its compact 231mm SFF-ready dual TORX Fan 5.0 cooler includes a vented backplate, uses one 16-pin power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
+    },
+    {
+      "id": "rtx-5070-inno3d",
+      "name": "GeForce RTX 5070 12GB WHITE",
+      "brand": "INNO3D",
+      "category": "gpu",
+      "price": 1015,
+      "old_price": 1045,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/inno3d-rtx-5070-twin-x2-oc-white-12gb.webp"
+      ],
+      "short": "INNO3D GeForce RTX 5070 TWIN X2 OC WHITE features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and a 2542 MHz boost clock with DLSS 4 support. Its compact 250mm white dual-fan SFF cooler includes a metal backplate, uses one 16-pin power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5070-triple-asus",
+      "name": "GeForce RTX 5070 12GB PRIME",
+      "brand": "ASUS",
+      "category": "gpu",
+      "price": 1035,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-prime-rtx-5070-oc-12gb.webp"
+      ],
+      "short": "ASUS Prime GeForce RTX 5070 12GB GDDR7 OC Edition features NVIDIA Blackwell architecture, 6,144 CUDA cores, 12GB GDDR7 memory, and up to a 2587 MHz boost clock with DLSS 4 support. Its SFF-ready 304mm triple Axial-tech fan cooler includes a Dual BIOS switch and vented backplate, uses one 16-pin power connector (250W), and offers three DisplayPort 2.1b and one HDMI 2.1b output"
+    },
+    {
+      "id": "rtx-5070ti-16gb-pny",
+      "name": "GeForce RTX 5070TI 16GB OC",
+      "brand": "PNY",
+      "category": "gpu",
+      "price": 1460,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/pny-rtx-5070-ti-oc-triple-fan-16gb.webp"
+      ],
+      "short": "PNY GeForce RTX 5070 Ti 16GB Overclocked Triple Fan features NVIDIA Blackwell architecture, 8,960 CUDA cores, 16GB GDDR7 memory, and a 2572 MHz boost clock with DLSS 4 support. Its 300mm triple-fan cooler includes a metal backplate, uses one 16-pin power connector (300W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5090-zotac",
+      "name": "GeForce RTX 5090 32GB",
+      "brand": "ZOTAC GAMING",
+      "category": "gpu",
+      "price": 7519,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/zotac-rtx-5090-solid-oc-32gb.webp"
+      ],
+      "short": "ZOTAC GAMING GeForce RTX 5090 SOLID OC features NVIDIA Blackwell architecture, 21,760 CUDA cores, 32GB GDDR7 memory, and a 2422 MHz boost clock with DLSS 4 support. Its 330mm IceStorm 3.0 triple-fan vapor chamber cooler includes a metal backplate and SPECTRA 2.0 ARGB lighting, uses one 16-pin (12V-2x6) power connector (575W), and offers three DisplayPort 2.1b and one HDMI 2.1b output."
+    },
+    {
+      "id": "rtx-5090-asus-tuf",
+      "name": "GeForce RTX 5090 32GB TUF",
+      "brand": "ASUS",
+      "category": "gpu",
+      "price": 7529,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-tuf-rtx-5090-oc-32gb.webp"
+      ],
+      "short": "ASUS TUF Gaming GeForce RTX 5090 32GB GDDR7 OC Edition features NVIDIA Blackwell architecture, 21,760 CUDA cores, 32GB GDDR7 memory, and up to a 2580 MHz boost clock with DLSS 4 support. Its 348mm triple Axial-tech fan vapor chamber cooler includes a vented metal exoskeleton and Dual BIOS switch, uses one 16-pin power connector (575W), and offers three DisplayPort 2.1b and two HDMI 2.1b outputs."
+    },
+    {
+      "id": "rtx-5090-proart",
+      "name": "GeForce RTX 5090 32GB ProArt",
+      "brand": "ASUS",
+      "category": "gpu",
+      "price": 7680,
+      "old_price": 7700,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-proart-rtx-5090-oc-32gb.webp"
+      ],
+      "short": "ASUS ProArt GeForce RTX 5090 32GB GDDR7 OC Edition features NVIDIA Blackwell architecture, 21,760 CUDA cores, 32GB GDDR7 memory, and up to a 2512 MHz boost clock with DLSS 4 support. Its SFF-ready 304mm dual 115mm Axial-tech fan vapor chamber cooler includes liquid-metal thermal compound and a vented backplate, uses one 16-pin power connector (575W), and offers two DisplayPort 2.1b, one HDMI 2.1b, and one USB Type-C output."
     }
   ]
 }
