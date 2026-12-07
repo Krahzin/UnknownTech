@@ -867,6 +867,32 @@
         "/assets/img/products/MSI-B840M-GAMING-PLUS-WIFI6E.webp"
       ],
       "short": "MSI B840M GAMING PLUS WIFI6E DDR5 Micro-ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 8000+ MT/s (OC). Built on the AMD B840 chipset with a 7+2+1 phase direct power design and extended heatsinks, it features one PCIe 4.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, Wi-Fi 6E with Bluetooth 5.3, and an HDMI 2.1 display output."
+    },
+    {
+      "id": "tuf-x870e-plus",
+      "name": "TUF GAMING X870E-PLUS WIFI7 AM5",
+      "brand": "ASUS",
+      "category": "motherboard",
+      "price": 320,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-tuf-gaming-x870e-plus-wifi7-ddr5-atx-midnight-blue.webp"
+      ],
+      "short": "ASUS TUF GAMING X870E-PLUS WIFI7 DDR5 ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 8000+ MT/s (OC). Built on the AMD X870E chipset with 16+2+1+1 power stages (80A each) and enlarged VRM heatsinks, it features one PCIe 5.0 x16 SafeSlot, four M.2 slots (two PCIe 5.0 x4 and two PCIe 4.0 x4), four SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, Wi-Fi 7 with Bluetooth 5.4, dual USB4 (40Gbps) Type-C ports, and an HDMI 2.1 output"
+    },
+    {
+      "id": "b650m-am5",
+      "name": "B650M GAMING WIFI AM5",
+      "brand": "GIGABYTE",
+      "category": "motherboard",
+      "price": 157,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/gigabyte-b650m-gaming-wifi-am5-ddr5-midnight-blue.webp"
+      ],
+      "short": "ASUS TUF GAMING X870E-PLUS WIFI7 DDR5 ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 8000+ MT/s (OC). Built on the AMD X870E chipset with 16+2+1+1 power stages (80A each) and enlarged VRM heatsinks, it features one PCIe 5.0 x16 SafeSlot, four M.2 slots (two PCIe 5.0 x4 and two PCIe 4.0 x4), four SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, Wi-Fi 7 with Bluetooth 5.4, dual USB4 (40Gbps) Type-C ports, and an HDMI 2.1 output."
     }
   ]
 }
