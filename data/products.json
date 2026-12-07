@@ -971,6 +971,19 @@
         "/assets/img/products/Patriot-Viper-Steel-16GB-DDR4-3200-CL16-PVS416G320C6.webp"
       ],
       "short": "Patriot Viper Steel 16GB (1x16GB) DDR4 3200MHz CL16 Desktop RAM features a single 16GB 288-pin UDIMM module running at 3200MHz with CL16 timings (16-18-18-36) at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Built with a gunmetal-grey aluminum heat spreader (44.45mm tall), it offers non-RGB thermal dissipation for reliable single-stick gaming and workstation upgrades."
+    },
+    {
+      "id": "pny-8gb-3600cl18-ddr4-2sticks",
+      "name": "XLR8 16GB(2*8)DDR4 3600MHZ CL18 2 STICKS BLACK",
+      "brand": "PNY",
+      "category": "ram",
+      "price": 154,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/PNY-XLR8-Low-Profile-16GB-DDR4-3600-MD16GK2D4360018LPW.webp"
+      ],
+      "short": "PNY XLR8 Gaming Low Profile 16GB (2x8GB) DDR4-3600 CL18 Desktop RAM Kit features two 8GB 288-pin UDIMM modules running in dual channel at 3600MHz (PC4-28800) with CL18 latency at 1.35V and Intel XMP 2.0 support. Built with a compact 32mm-tall matte-black aluminum heat spreader, it offers non-RGB thermal dissipation with extra clearance for large CPU air coolers and small-form-factor builds."
     }
   ]
 }
