@@ -841,6 +841,32 @@
         "/assets/img/products/ASUS-B450M-DRAGON(1).webp"
       ],
       "short": "ASUS B450M-DRAGON DDR4 Micro-ATX Motherboard supports AMD Ryzen 1000 through 5000 Series processors on the AM4 socket with two DDR4 DIMM slots supporting up to 64GB at 4400 MHz (OC). Built on the AMD B450 chipset with LED-illuminated audio shielding and DIGI+ VRM, it features one PCIe 3.0 x16 SafeSlot Core, one M.2 PCIe 3.0 x4 slot, four SATA 6Gb/s ports, Realtek Gigabit LAN, and HDMI 2.0b plus DVI-D display outputs"
+    },
+    {
+      "id": "b850m-gw-am5",
+      "name": "B850M GAMING WIFI AM5",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 182,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MSI-B850M-GAMING-WIFI.webp"
+      ],
+      "short": "MSI B850M GAMING WIFI DDR5 Micro-ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with two DDR5 DIMM slots supporting up to 128GB at 8200+ MT/s (OC). Built on the AMD B850 chipset with a 7+2+1 phase direct power design, it features one PCIe 5.0 x16 slot with Steel Armor, two M.2 slots (one PCIe 5.0 x4 and one PCIe 4.0 x4), four SATA 6Gb/s ports, Realtek 5Gbps LAN, Wi-Fi 7 with Bluetooth 5.4, and HDMI 2.1 plus DisplayPort 1.4 outputs."
+    },
+    {
+      "id": "msi-b840m-ddr5",
+      "name": "B840M GAMING PLUS WIFI6E AM5",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 160,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MSI-B840M-GAMING-PLUS-WIFI6E.webp"
+      ],
+      "short": "MSI B840M GAMING PLUS WIFI6E DDR5 Micro-ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 8000+ MT/s (OC). Built on the AMD B840 chipset with a 7+2+1 phase direct power design and extended heatsinks, it features one PCIe 4.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, Wi-Fi 6E with Bluetooth 5.3, and an HDMI 2.1 display output."
     }
   ]
 }
