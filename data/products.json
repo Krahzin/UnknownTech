@@ -825,9 +825,22 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/ASUS-TUF-A620M-PLUS.webp"
+        "/assets/img/products/ASUS-TUF-A620M-PLUS-under-150KB.webp"
       ],
       "short": "ASUS TUF GAMING A620M-PLUS DDR5 Micro-ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 7600+ MT/s (OC). Built on the AMD A620 chipset with TUF military-grade components, it features one PCIe 4.0 x16 SafeSlot Core+, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, BIOS FlashBack, and dual DisplayPort 1.4 plus HDMI 2.1 outputs."
+    },
+    {
+      "id": "b450m-dragon-am4",
+      "name": "B450M-DRAGON AM4",
+      "brand": "ASUS",
+      "category": "openbox-used",
+      "price": 78,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/ASUS-B450M-DRAGON(1).webp"
+      ],
+      "short": "ASUS B450M-DRAGON DDR4 Micro-ATX Motherboard supports AMD Ryzen 1000 through 5000 Series processors on the AM4 socket with two DDR4 DIMM slots supporting up to 64GB at 4400 MHz (OC). Built on the AMD B450 chipset with LED-illuminated audio shielding and DIGI+ VRM, it features one PCIe 3.0 x16 SafeSlot Core, one M.2 PCIe 3.0 x4 slot, four SATA 6Gb/s ports, Realtek Gigabit LAN, and HDMI 2.0b plus DVI-D display outputs"
     }
   ]
 }
