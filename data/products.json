@@ -672,6 +672,19 @@
         "/assets/img/products/msi-b760m-bomber-ddr5-midnight-blue.webp"
       ],
       "short": "MSI B760M BOMBER DDR5 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 128GB at 6400+ MHz (OC). Built on the Intel B760 chipset, it features one PCIe 4.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, and HDMI 2.1, DisplayPort 1.4, plus VGA display outputs."
+    },
+    {
+      "id": "msi-b760m-gamingwifi-ddr5",
+      "name": "B760M GAMING WIFI DDR5",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 150,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/msi-b760m-gaming-wifi-ddr5-midnight-blue.webp"
+      ],
+      "short": "MSI B760M GAMING WIFI DDR5 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 128GB at 8000+ MHz (OC). Built on the Intel B760 chipset, it features one PCIe 4.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, Intel Wi-Fi 6E with Bluetooth 5.3, and HDMI 2.1, DisplayPort 1.4, plus VGA display outputs."
     }
   ]
 }
