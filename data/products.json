@@ -763,6 +763,19 @@
         "/assets/img/products/asus-tuf-gaming-b760m-plus-wifi-ii-ddr5-midnight-blue.webp"
       ],
       "short": "ASUS TUF GAMING B760M-PLUS WIFI II DDR5 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 192GB at 7800+ MHz (OC). Built on the Intel B760 chipset with 12+1 DrMOS power stages and enlarged VRM heatsinks, it features one PCIe 5.0 x16 slot, three M.2 PCIe 4.0 slots, four SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, Wi-Fi 6E, rear USB 20Gbps Type-C, and HDMI 2.1 plus DisplayPort 1.4 outputs."
+    },
+    {
+      "id": "msi-z790-gaming-plus-wifi-ddr5",
+      "name": "Z790 GAMING PLUS WIFI ATX DDR5",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 210,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/msi-z790-gaming-plus-wifi-atx-ddr5-midnight-blue.webp"
+      ],
+      "short": "MSI Z790 GAMING PLUS WIFI DDR5 ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 256GB at 7200+ MHz (OC). Built on the Intel Z790 chipset with a 14+1+1 Duet Rail Power System (55A DrMOS) and extended heatsinks, it features one PCIe 5.0 x16 slot with Steel Armor, four M.2 PCIe 4.0 x4 slots, six SATA 6Gb/s ports, Intel 2.5Gbps LAN, Wi-Fi 6E with Bluetooth 5.3, rear USB 20Gbps Type-C, and HDMI 2.1 plus DisplayPort 1.4 outputs."
     }
   ]
 }
