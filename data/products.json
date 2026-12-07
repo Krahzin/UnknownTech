@@ -555,6 +555,21 @@
         "/assets/img/products/amd-ryzen-7-5800x3d-graphite.webp"
       ],
       "short": "AMD Ryzen 7 5800X3D Desktop Processor features Zen 3 architecture with 8 cores (16 threads), a 3.4 GHz base clock, up to a 4.5 GHz boost clock, and 96MB of L3 cache powered by AMD 3D V-Cache technology. Built for Socket AM4 motherboards with a 105W TDP and no stock cooler included, it requires a discrete graphics card and supports DDR4 memory alongside PCIe 4.0."
+    },
+    {
+      "id": "test",
+      "name": "Test item",
+      "brand": "testificate",
+      "category": "openbox-used",
+      "price": 10,
+      "old_price": 20,
+      "availability": "sold_out",
+      "badge": "Rare",
+      "featured": true,
+      "images": [
+        "/assets/img/products/Screenshot 2026-11-26 125226.png"
+      ],
+      "short": "Test item"
     }
   ]
 }
