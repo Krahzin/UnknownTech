@@ -789,6 +789,19 @@
         "/assets/img/products/asus-rog-strix-z890-a-gaming-wifi-ddr5-midnight-blue.webp"
       ],
       "short": "ASUS ROG STRIX Z890-A GAMING WIFI DDR5 ATX Motherboard supports Intel Core Ultra Processors (Series 2) on the LGA1851 socket with four DDR5 DIMM slots supporting up to 256GB at 9066+ MT/s (OC). Built on the Intel Z890 chipset with 16+1+2+2 power stages (up to 90A) and white-and-silver heatsinks, it features one PCIe 5.0 x16 SafeSlot, five M.2 slots (one PCIe 5.0 and four PCIe 4.0), four SATA 6Gb/s ports, Intel 2.5Gb Ethernet, Wi-Fi 7 with Bluetooth 5.4, dual Thunderbolt 4 ports, and HDMI 2.1 plus DisplayPort 1.4 outputs."
+    },
+    {
+      "id": "asus-rog-strix-z790i-ddr5",
+      "name": "ROG STRIX Z790-I GAMING WIFI MINI-ITX DDR5",
+      "brand": "ASUS",
+      "category": "openbox-used",
+      "price": 318,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-rog-strix-z790-i-gaming-wifi-mini-itx-ddr5-midnight-blue.webp"
+      ],
+      "short": "ASUS ROG STRIX Z790-I GAMING WIFI DDR5 Mini-ITX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 96GB at 7600+ MT/s (OC). Built on the Intel Z790 chipset with 10+1+1 power stages (105A each) and an external ROG Strix Hive control module, it features one PCIe 5.0 x16 SafeSlot, two M.2 slots (one PCIe 5.0 and one PCIe 4.0), two SATA 6Gb/s ports via the ROG FPS-II card, Intel 2.5Gb Ethernet, Wi-Fi 6E with Bluetooth 5.3, dual Thunderbolt 4 ports, and an HDMI 2.1 output"
     }
   ]
 }
