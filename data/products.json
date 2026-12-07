@@ -932,6 +932,19 @@
         "/assets/img/products/KINGBANK-KJXB-16GB-DDR4-3200-CL16-Black.webp"
       ],
       "short": "KingBank KJXB 16GB DDR4-3200 CL16 Desktop RAM features a single 16GB 288-pin UDIMM module running at 3200MHz with CL16 timings (16-18-18-38) at 1.35V and Intel XMP 2.0 support for Intel DDR4 desktop platforms. Built with a low-profile 40mm-tall black anodized aluminum heatsink, it offers non-RGB thermal dissipation for reliable single-stick upgrades."
+    },
+    {
+      "id": "kingbank-16gb-ddr4-3200cl16-1stick",
+      "name": "DDR4 16GB 3200MHZ CL16 ONE STICK DARK GREY",
+      "brand": "KINGBANK",
+      "category": "cpu",
+      "price": 121,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KINGBANK-16GB-DDR4-3200-Dark-Soarblade-RGB.webp"
+      ],
+      "short": "KINGBANK Dark Soarblade RGB 16GB DDR4 3200MHz Desktop RAM features a single 16GB 288-pin UDIMM module built with SK Hynix CJR memory chips running at 3200MHz with CL16 timings at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Housed in a 2mm black aluminum alloy heatsink, it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
     }
   ]
 }
