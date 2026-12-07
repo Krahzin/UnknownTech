@@ -685,6 +685,45 @@
         "/assets/img/products/msi-b760m-gaming-wifi-ddr5-midnight-blue.webp"
       ],
       "short": "MSI B760M GAMING WIFI DDR5 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 128GB at 8000+ MHz (OC). Built on the Intel B760 chipset, it features one PCIe 4.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, Intel Wi-Fi 6E with Bluetooth 5.3, and HDMI 2.1, DisplayPort 1.4, plus VGA display outputs."
+    },
+    {
+      "id": "asus-b760m-ayw-pro-ddr5",
+      "name": "B760M-AYW PRO WIFI DDR5",
+      "brand": "ASUS",
+      "category": "motherboard",
+      "price": 165,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-b760m-ayw-pro-wifi-ddr5-midnight-blue.webp"
+      ],
+      "short": "ASUS B760M-AYW PRO WIFI DDR5 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 96GB at 8000+ MHz (OC). Built on the Intel B760 chipset with VRM and M.2 heatsinks, it features one PCIe 4.0 x16 slot, dual M.2 PCIe 4.0 x4 slots, two SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, Wi-Fi 6 with Bluetooth 5.3, and HDMI 2.1 plus DisplayPort 1.4 outputs."
+    },
+    {
+      "id": "msi-mah-b760m-mortar2-ddr5",
+      "name": "MSI MAG B760M MORTAR II DDR5",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 172,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/msi-mag-b760m-mortar-ii-ddr5-midnight-blue.webp"
+      ],
+      "short": "MSI MAG B760M MORTAR II DDR5 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 256GB at 7800+ MHz (OC). Built on the Intel B760 chipset with a 12+1+1 Duet Rail Power System and extended heatsinks, it features one PCIe 5.0 x16 slot, three M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, USB 3.2 Gen 2x2 Type-C (20Gbps), and HDMI 2.1 plus DisplayPort 1.4 outputs."
+    },
+    {
+      "id": "asus-prime-b760plus-atxddr5",
+      "name": "PRIME B760-PLUS ATX DDR5",
+      "brand": "ASUS",
+      "category": "motherboard",
+      "price": 178,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-prime-b760-plus-atx-ddr5-midnight-blue.webp"
+      ],
+      "short": "ASUS PRIME B760-PLUS ATX DDR5 Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 192GB at 7200+ MHz (OC). Built on the Intel B760 chipset with VRM, M.2, and PCH heatsinks, it features one PCIe 5.0 x16 slot, three M.2 PCIe 4.0 slots, four SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, USB 3.2 Gen 2x2 Type-C (20Gbps), and HDMI 2.1, DisplayPort 1.4, plus VGA display outputs."
     }
   ]
 }
