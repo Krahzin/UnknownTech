@@ -109,7 +109,7 @@
       "label": "OpenBox / Used",
       "label_ar": "علبة مفتوحة / مستخدم",
       "icon": "psu",
-      "home": false,
+      "home": true,
       "order": 14
     }
   ]
