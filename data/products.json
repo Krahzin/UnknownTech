@@ -958,6 +958,19 @@
         "/assets/img/products/DATO-ARES-ARMOR-16GB-2x8-DDR4-3600-RGB-Black.webp"
       ],
       "short": "DATO ARES ARMOR RGB 16GB (2x8GB) DDR4 3600MHz Desktop RAM Kit features two 8GB 288-pin UDIMM modules running in dual channel at 3600MHz with CL18 latency at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Built with a black diamond-glazed aluminum heatsink, it includes customizable V-cut RGB lighting compatible with major motherboard sync software."
+    },
+    {
+      "id": "viper-ddr4-16gb-320016-graphite",
+      "name": "PATRIOT DDR4 16GB 3200MHZ CL16 1 STICK GRAPHITE ORE",
+      "brand": "VIPER STEEL",
+      "category": "ram",
+      "price": 135,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Patriot-Viper-Steel-16GB-DDR4-3200-CL16-PVS416G320C6.webp"
+      ],
+      "short": "Patriot Viper Steel 16GB (1x16GB) DDR4 3200MHz CL16 Desktop RAM features a single 16GB 288-pin UDIMM module running at 3200MHz with CL16 timings (16-18-18-36) at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Built with a gunmetal-grey aluminum heat spreader (44.45mm tall), it offers non-RGB thermal dissipation for reliable single-stick gaming and workstation upgrades."
     }
   ]
 }
