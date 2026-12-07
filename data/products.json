@@ -568,6 +568,19 @@
         "/assets/img/products/msi-pro-h610m-s-ddr4-midnight-blue.webp"
       ],
       "short": "MSI PRO H610M-S DDR4 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR4 DIMM slots supporting up to 64GB at 3200 MHz. Built on the Intel H610 chipset, it features one PCIe 4.0 x16 slot, one M.2 PCIe 3.0 x4 slot, two SATA 6Gb/s ports, Gigabit LAN, and an HDMI 1.4 display output."
+    },
+    {
+      "id": "msi-pro-h601-m-e",
+      "name": "PRO H610M-E MICRO ATX",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 82,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/msi-pro-h610m-e-ddr4-midnight-blue.webp"
+      ],
+      "short": "MSI PRO H610M-E Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 96GB at 5600 MHz. Built on the Intel H610 chipset, it features one PCIe 4.0 x16 slot, one PCIe 3.0 x1 slot, one M.2 PCIe 3.0 x4 slot, four SATA 6Gb/s ports, Gigabit LAN, and HDMI 1.4 plus VGA display outputs."
     }
   ]
 }
