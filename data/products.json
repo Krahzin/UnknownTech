@@ -945,6 +945,19 @@
         "/assets/img/products/KINGBANK-16GB-DDR4-3200-Dark-Soarblade-RGB.webp"
       ],
       "short": "KINGBANK Dark Soarblade RGB 16GB DDR4 3200MHz Desktop RAM features a single 16GB 288-pin UDIMM module built with SK Hynix CJR memory chips running at 3200MHz with CL16 timings at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Housed in a 2mm black aluminum alloy heatsink, it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
+    },
+    {
+      "id": "dato-ares-16-3600cl18-2stcik",
+      "name": "ARES ARMOR 16GB (2*8GB) DDR4 2 STICKS BLACK",
+      "brand": "DATO",
+      "category": "ram",
+      "price": 125,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/DATO-ARES-ARMOR-16GB-2x8-DDR4-3600-RGB-Black.webp"
+      ],
+      "short": "DATO ARES ARMOR RGB 16GB (2x8GB) DDR4 3600MHz Desktop RAM Kit features two 8GB 288-pin UDIMM modules running in dual channel at 3600MHz with CL18 latency at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Built with a black diamond-glazed aluminum heatsink, it includes customizable V-cut RGB lighting compatible with major motherboard sync software."
     }
   ]
 }
