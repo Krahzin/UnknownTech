@@ -573,7 +573,7 @@
       "id": "msi-pro-h601-m-e",
       "name": "PRO H610M-E MICRO ATX",
       "brand": "MSI",
-      "category": "prebuilt",
+      "category": "motherboard",
       "price": 82,
       "availability": "in_stock",
       "featured": false,
@@ -607,6 +607,19 @@
         "/assets/img/products/gigabyte-b760m-d2h-ddr4-midnight-blue.webp"
       ],
       "short": "GIGABYTE B760M D2H DDR4 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR4 DIMM slots supporting up to 64GB at 5333 MHz (OC). Built on the Intel B760 chipset with a 6+2+1 phase hybrid digital VRM, it features one PCIe 4.0 x16 slot with EZ-Latch, two M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, 2.5GbE LAN, and HDMI plus VGA display outputs."
+    },
+    {
+      "id": "asus-prime-h610ma-ddr4",
+      "name": "PRIME H610M-A MIC-ATX DDR4",
+      "brand": "ASUS",
+      "category": "motherboard",
+      "price": 109,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-prime-h610m-a-d4-midnight-blue.webp"
+      ],
+      "short": "ASUS PRIME H610M-A D4 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR4 DIMM slots supporting up to 64GB at 3200 MHz. Built on the Intel H610 chipset with VRM and PCH heatsinks, it features one PCIe 4.0 x16 slot, dual M.2 PCIe 3.0 slots, four SATA 6Gb/s ports, Intel 1Gb Ethernet, and HDMI 2.1, DisplayPort 1.4, plus VGA display outputs."
     }
   ]
 }
