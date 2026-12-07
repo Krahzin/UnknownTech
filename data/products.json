@@ -997,6 +997,58 @@
         "/assets/img/products/TeamGroup-TForce-Delta-RGB-32GB-DDR5-5200-FF3D532G5200HC40CDC01.webp"
       ],
       "short": "TEAMGROUP T-Force Delta RGB 32GB (2x16GB) DDR5-5200 CL40 Desktop RAM Kit features two 16GB 288-pin UDIMM modules running in dual channel at 5200MHz (PC5-41600) with CL40 timings (40-40-40-76) at 1.25V, on-die ECC, onboard PMIC, and Intel XMP 3.0 plus AMD EXPO support. Built with a black aluminum heat spreader (46.1mm tall) and reinforced PMIC cooling, it includes 120° ultra-wide RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome"
+    },
+    {
+      "id": "tforce-vulcan-ddr5-6400-cl38silver-2sti",
+      "name": "TEAMGROUP VULCAN ECO DDR5 32GB(2*16GB) 6400MHZ CL38 SILVER",
+      "brand": "T-FORCE",
+      "category": "ram",
+      "price": 485,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TeamGroup-TForce-Vulcan-ECO-32GB-DDR5-6400-FLESD532G6400HC38JDC01.webp"
+      ],
+      "short": "TEAMGROUP T-FORCE VULCAN ECO 32GB (2x16GB) DDR5-6400 CL38 Desktop RAM Kit features two 16GB 288-pin UDIMM modules running in dual channel at 6400MHz (PC5-51200) with CL38 timings (38-46-46-84) at 1.35V, on-die ECC, onboard PMIC, and Intel XMP 3.0 plus AMD EXPO support. Built with a compact 32.7mm-tall silver heat spreader made from 80% recycled aluminum and reinforced PMIC cooling, it offers non-RGB thermal dissipation with extra clearance for large CPU air coolers"
+    },
+    {
+      "id": "trident-z5-rgb-32-2sti-ddr5600036",
+      "name": "TRIDENT Z5 RGB 32GB (2*16GB) 6000MHZ CL36 BLACK",
+      "brand": "G.SKILL",
+      "category": "ram",
+      "price": 500,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GSkill-Trident-Z5-RGB-32GB-DDR5-6000-F5-6000J3636F16GX2-TZ5RK.webp"
+      ],
+      "short": "G.SKILL Trident Z5 RGB 32GB (2x16GB) DDR5-6000 CL36 Desktop RAM Kit features two 16GB 288-pin UDIMM modules running in dual channel at 6000 MT/s (PC5-48000) with CL36 timings (36-36-36-96) at 1.35V, on-die ECC, onboard PMIC, and Intel XMP 3.0 support. Built with a dual-textured aluminum heat spreader (44mm tall), it includes a streamlined translucent RGB light bar customizable via G.SKILL software, ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome"
+    },
+    {
+      "id": "kingbank-32gb-ddr5-6000cl36-2sti-black",
+      "name": "SOARBLADE RGB 32GB(2*16GB) DDR5 6000MHZ CL36 BLACK",
+      "brand": "KINGBANK",
+      "category": "ram",
+      "price": 510,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KingBank-Soarblade-RGB-32GB-DDR5-6000-K5.01.FL05ED9401.webp"
+      ],
+      "short": "KINGBANK Soarblade RGB 32GB (2x16GB) DDR5-6000 CL36 Desktop RAM Kit features two 16GB 288-pin UDIMM modules built with SK Hynix memory chips running in dual channel at 6000 MT/s with CL36 timings (36-38-38-86) at 1.35V, on-die ECC, onboard PMIC, and Intel XMP 3.0 plus AMD EXPO support. Housed in a 2mm black aluminum alloy heatsink (42.6mm tall), it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
+    },
+    {
+      "id": "kingbank-rgb-white-32gb-2sti-640032",
+      "name": "SOARBLADE RGB 32GB(2*16GB) 6400MHZ CL32 WHITE",
+      "brand": "KINGBANK",
+      "category": "ram",
+      "price": 520,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KingBank-Soarblade-RGB-32GB-DDR5-6400-White-K5.01.FLM5FD9301.webp"
+      ],
+      "short": "KINGBANK White Soarblade RGB 32GB (2x16GB) DDR5-6400 CL32 Desktop RAM Kit features two 16GB 288-pin UDIMM modules built with SK Hynix memory chips running in dual channel at 6400 MT/s (PC5-51200) with CL32 timings (32-39-39-80) at 1.4V, on-die ECC, onboard PMIC, and Intel XMP 3.0 plus AMD EXPO support. Housed in a 2mm white aluminum alloy heatsink (41.8mm tall), it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
     }
   ]
 }
