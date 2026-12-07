@@ -620,6 +620,19 @@
         "/assets/img/products/asus-prime-h610m-a-d4-midnight-blue.webp"
       ],
       "short": "ASUS PRIME H610M-A D4 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR4 DIMM slots supporting up to 64GB at 3200 MHz. Built on the Intel H610 chipset with VRM and PCH heatsinks, it features one PCIe 4.0 x16 slot, dual M.2 PCIe 3.0 slots, four SATA 6Gb/s ports, Intel 1Gb Ethernet, and HDMI 2.1, DisplayPort 1.4, plus VGA display outputs."
+    },
+    {
+      "id": "asus-b760m-v5plus-expddr5",
+      "name": "EXPEDITION EX-B760M V5 PLUS DDR5",
+      "brand": "ASUS",
+      "category": "motherboard",
+      "price": 117,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/asus-expedition-ex-b760m-v5-plus-ddr5-midnight-blue.webp"
+      ],
+      "short": "ASUS Expedition EX-B760M-V5 PLUS DDR5 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 96GB at 8000+ MHz (OC). Built on the Intel B760 chipset with 8 power stages and anti-moisture coating, it features a PCIe 4.0 x16 SafeSlot Core+, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, and HDMI plus VGA display outputs."
     }
   ]
 }
