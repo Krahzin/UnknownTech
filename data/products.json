@@ -478,6 +478,19 @@
       "short": "Intel Core Ultra 5 250K Plus Desktop Processor features 18 cores (6 Performance-cores and 12 Efficient-cores, 18 threads), a 4.2 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 30MB of Intel Smart Cache. Built unlocked for LGA1851 motherboards with a 125W base power rating (159W max turbo), it includes integrated Intel Graphics, a built-in AI NPU, and support for DDR5-7200 memory alongside PCIe 5.0."
     },
     {
+      "id": "amd-ryzen-5-8400f",
+      "name": "RYZEN 5 8400F",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 140,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/amd-ryzen-5-8400f-graphite.webp"
+      ],
+      "short": "AMD Ryzen 5 8400F Desktop Processor features Zen 4 architecture with 6 cores (12 threads), a 4.2 GHz base clock, up to a 4.7 GHz boost clock, and 16MB of L3 cache (22MB total cache). Built unlocked for Socket AM5 motherboards with a 65W TDP, it requires a discrete graphics card and supports DDR5 memory alongside PCIe 4.0"
+    },
+    {
       "id": "amd-ryzen-7-7800x3d",
       "name": "EYZEN 7 7800X3D USED ",
       "brand": "AMD",
@@ -515,19 +528,6 @@
         "/assets/img/products/amd-ryzen-7-9850x3d-graphite.webp"
       ],
       "short": "AMD Ryzen 7 9850X3D Desktop Processor features Zen 5 architecture with 8 cores (16 threads), a 4.7 GHz base clock, up to a 5.6 GHz boost clock, and 96MB of L3 cache powered by 2nd-gen AMD 3D V-Cache technology. Built unlocked for Socket AM5 motherboards with a 120W TDP and no stock cooler included, it features integrated AMD Radeon Graphics and supports DDR5 memory alongside PCIe 5.0."
-    },
-    {
-      "id": "amd-ryzen-5-8400f",
-      "name": "RYZEN 5 8400F",
-      "brand": "AMD",
-      "category": "cpu",
-      "price": 140,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/amd-ryzen-5-8400f-graphite.webp"
-      ],
-      "short": "AMD Ryzen 5 8400F Desktop Processor features Zen 4 architecture with 6 cores (12 threads), a 4.2 GHz base clock, up to a 4.7 GHz boost clock, and 16MB of L3 cache (22MB total cache). Built unlocked for Socket AM5 motherboards with a 65W TDP, it requires a discrete graphics card and supports DDR5 memory alongside PCIe 4.0"
     },
     {
       "id": "amd-ryzen-9-9950x3d",
@@ -573,7 +573,7 @@
       "id": "msi-pro-h601-m-e",
       "name": "PRO H610M-E MICRO ATX",
       "brand": "MSI",
-      "category": "motherboard",
+      "category": "prebuilt",
       "price": 82,
       "availability": "in_stock",
       "featured": false,
