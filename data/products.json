@@ -893,6 +893,32 @@
         "/assets/img/products/gigabyte-b650m-gaming-wifi-am5-ddr5-midnight-blue.webp"
       ],
       "short": "ASUS TUF GAMING X870E-PLUS WIFI7 DDR5 ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 8000+ MT/s (OC). Built on the AMD X870E chipset with 16+2+1+1 power stages (80A each) and enlarged VRM heatsinks, it features one PCIe 5.0 x16 SafeSlot, four M.2 slots (two PCIe 5.0 x4 and two PCIe 4.0 x4), four SATA 6Gb/s ports, Realtek 2.5Gb Ethernet, Wi-Fi 7 with Bluetooth 5.4, dual USB4 (40Gbps) Type-C ports, and an HDMI 2.1 output."
+    },
+    {
+      "id": "kingbank-8gb-3200-black",
+      "name": "DDR4 8GB 3200MHZ CL16 SINGLE STICK DARK GREY",
+      "brand": "KINGBANK",
+      "category": "ram",
+      "price": 75,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KINGBANK-8GB-DDR4-3200-Dark-Soarblade-RGB.webp"
+      ],
+      "short": "KINGBANK Dark Soarblade RGB 8GB DDR4 3200MHz Desktop RAM features a single 8GB 288-pin UDIMM module running at 3200MHz with CL16 latency at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Built with a 2mm aluminum alloy heatsink, it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome"
+    },
+    {
+      "id": "kingbank-8gb-ddr4-3200-white",
+      "name": "DDR4 8GB 3200MHZ CL16 ONE STICK WHITE",
+      "brand": "KINGBANK",
+      "category": "ram",
+      "price": 77,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KINGBANK-8GB-DDR4-3200-White-Soarblade-RGB.webp"
+      ],
+      "short": "KINGBANK White Soarblade RGB 8GB DDR4 3200MHz Desktop RAM features a single 8GB 288-pin UDIMM module running at 3200MHz with CL16 latency at 1.35V and Intel XMP 2.0 support for Intel and AMD DDR4 platforms. Built with a 2mm white aluminum alloy heatsink, it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
     }
   ]
 }
