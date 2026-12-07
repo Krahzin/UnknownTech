@@ -555,6 +555,19 @@
         "/assets/img/products/amd-ryzen-7-5800x3d-graphite.webp"
       ],
       "short": "AMD Ryzen 7 5800X3D Desktop Processor features Zen 3 architecture with 8 cores (16 threads), a 3.4 GHz base clock, up to a 4.5 GHz boost clock, and 96MB of L3 cache powered by AMD 3D V-Cache technology. Built for Socket AM4 motherboards with a 105W TDP and no stock cooler included, it requires a discrete graphics card and supports DDR4 memory alongside PCIe 4.0."
+    },
+    {
+      "id": "msi-h610-m-s",
+      "name": "PRO H610M-S DDR4 MICRO ATX",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 80,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/msi-pro-h610m-s-ddr4-midnight-blue.webp"
+      ],
+      "short": "MSI PRO H610M-S DDR4 Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR4 DIMM slots supporting up to 64GB at 3200 MHz. Built on the Intel H610 chipset, it features one PCIe 4.0 x16 slot, one M.2 PCIe 3.0 x4 slot, two SATA 6Gb/s ports, Gigabit LAN, and an HDMI 1.4 display output."
     }
   ]
 }
