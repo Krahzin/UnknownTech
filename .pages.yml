@@ -52,6 +52,7 @@ content:
                 - { value: mouse, label: Mice }
                 - { value: headset, label: Headsets }
                 - { value: prebuilt, label: Prebuilt PCs }
+                - { value: openbox-used, label: OpenBox / Used }
           - name: price
             label: Price (USD)
             type: number

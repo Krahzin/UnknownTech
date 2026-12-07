@@ -122,8 +122,26 @@ clear one line without breaking the page.
 
 The category list rarely needs changing. You can rename a category (English and
 Arabic) or change whether it appears on the homepage. **Do not rename the ID** —
-products point at it. Adding a new category also means the products using it
-need a matching category, and the icon should be chosen from the provided list.
+products point at it.
+
+### Adding a new category (so it works in Pages CMS too)
+
+Do this in two steps, in this order:
+
+1. In **Categories**, add the category and **Save**. Pick a clear, permanent
+   **ID** (lowercase, hyphens, e.g. `openbox-used`) — products will point at it.
+2. Open `.pages.yml` in the repo and add the same ID to the product
+   **Category** dropdown list (`content -> products -> fields -> items -> category -> options -> values`),
+   for example:
+   `- { value: openbox-used, label: OpenBox / Used }`
+   Commit and push that change.
+
+Step 2 is required because the product Category picker is a fixed list in
+`.pages.yml`. Until the new ID is added there, Pages CMS can't assign products
+to that category (so the category will show 0 items on the site). After step 2
+deploys, edit the products and set their Category to the new one.
+
+The icon should be chosen from the provided list.
 
 ---
 
