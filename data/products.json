@@ -1062,6 +1062,32 @@
         "/assets/img/products/GSkill-Trident-Z5-RGB-32GB-DDR5-6000-F5-6000J3636F16GX2-TZ5RK.webp"
       ],
       "short": "\nTRIDENT Z5 RGB 32GB(2*16GB) DDR5 6000MHZ CL36\n\nG.SKILL Trident Z5 RGB 32GB (2x16GB) DDR5 6000MHz Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6000MT/s with CL36 latency (36-36-36-96) at 1.35V, on-die ECC, and Intel XMP 3.0 overclocking support for compatible DDR5 platforms. Built with an aluminum heat spreader featuring a brushed-aluminum accent strip, it includes a streamlined translucent RGB light bar compatible with G.SKILL lighting control and major motherboard sync software."
+    },
+    {
+      "id": "kingbank-ddr5-32gb-2sti",
+      "name": "SOARBLADE RGB 32GB DDR5 6000MHZ(2×16GB) CL36 BLACK",
+      "brand": "KINGBANK",
+      "category": "ram",
+      "price": 515,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KingBank-Soarblade-RGB-32GB-DDR5-6000-K5.01.FL05ED9401.webp"
+      ],
+      "short": "KINGBANK Dark Soarblade RGB 32GB (2x16GB) DDR5 6000MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6000MT/s with CL36 latency (36-38-38-86) at 1.35V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO overclocking support. Built with a 2mm black aluminum alloy heatsink and SK hynix memory chips, it includes customizable ARGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
+    },
+    {
+      "id": "kingbank-white-600036-ddr5",
+      "name": "SOARBLADE RGB 32GB DDR5 6000MHZ(2×16GB) CL36 WHITE",
+      "brand": "KINGBANK ",
+      "category": "ram",
+      "price": 520,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KingBank-Soarblade-RGB-32GB-DDR5-6400-White-K5.01.FLM5FD9301.webp"
+      ],
+      "short": "KINGBANK Dark Soarblade RGB 32GB (2x16GB) DDR5 6000MHz white Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6000MT/s with CL36 latency (36-38-38-86) at 1.35V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO overclocking support. Built with a 2mm black aluminum alloy heatsink and SK hynix memory chips, it includes customizable ARGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
     }
   ]
 }
