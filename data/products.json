@@ -919,6 +919,19 @@
         "/assets/img/products/Lenovo-SL700-128GB.webp"
       ],
       "short": "Lenovo SL700 128GB 2.5\" SATA III Internal SSD features 128GB of 3D NAND Flash storage over a SATA III (6Gb/s) interface, delivering sequential read speeds up to 510MB/s and write speeds up to 450MB/s. Built in a slim 7mm 2.5-inch shock-resistant chassis with TRIM and NCQ support, it offers silent, low-power performance for desktop and laptop upgrades."
+    },
+    {
+      "id": "kingbank-8gbddr4-320016",
+      "name": "SOARBLADE DDR4 8GB 3200MHZ CL16 1 STICK WHITE",
+      "brand": "KINGBANK",
+      "category": "prebuilt",
+      "price": 75,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KINGBANK-8GB-DDR4-3200-White-Soarblade-RGB.webp"
+      ],
+      "short": "KINGBANK Soarblade RGB 8GB (1x8GB) DDR4 3200MHz White Desktop Memory features a single 288-pin UDIMM module running at 3200MHz with CL16 latency at 1.35V and Intel XMP 2.0 overclocking support for Intel and AMD DDR4 platforms. Built with a 2mm white aluminum alloy heatsink and SK hynix CJR memory chips, it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
     }
   ]
 }
