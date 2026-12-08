@@ -1010,6 +1010,45 @@
         "/assets/img/products/DATO-ARES-ARMOR-16GB-2x8-DDR4-3600-RGB-Black.webp"
       ],
       "short": "DATO ARES ARMOR RGB 16GB (2x8GB) DDR4 3600MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 3600MHz with CL18 latency (18-22-22) at 1.35V and Intel XMP 2.0 overclocking support for Intel and AMD DDR4 platforms. Built with an aluminum alloy heat spreader for efficient thermal dissipation, it includes customizable RGB lighting compatible with major motherboard sync software."
+    },
+    {
+      "id": "tforce-rgb-ddr5-2sti-520040",
+      "name": "TEAMGROUP DELTA RGB DDR5 32GB (2*16GB) 5200MHZ CL40 BLACK",
+      "brand": "T-FORCE",
+      "category": "ram",
+      "price": 480,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TeamGroup-TForce-Delta-RGB-32GB-DDR5-5200-FF3D532G5200HC40CDC01.webp"
+      ],
+      "short": "TEAMGROUP T-Force Delta RGB 32GB (2x16GB) DDR5 5200MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 5200MHz with CL40 latency (40-40-40-76) at 1.25V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO one-click overclocking support. Built with a black aluminum heat spreader and strengthened PMIC cooling, it features a 120° ultra-wide RGB light bar compatible with major motherboard sync software."
+    },
+    {
+      "id": "tforce-white-32-2sti-640038",
+      "name": "TEAMGROUP VULCAN ECO DDR5 32GB(2*16GB) 6400MHZ CL38 SILVER",
+      "brand": "T-FORCE",
+      "category": "ram",
+      "price": 485,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TeamGroup-TForce-Vulcan-ECO-32GB-DDR5-6400-FLESD532G6400HC38JDC01.webp"
+      ],
+      "short": "TEAMGROUP T-Force Vulcan ECO 32GB (2x16GB) DDR5 6400MHz Silver Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6400MHz with CL38 latency (38-46-46-84) at 1.35V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO one-click overclocking support. Built with a low-profile 32.7mm silver heat spreader made from 80% recycled aluminum and no RGB lighting, it provides strengthened PMIC cooling and wide clearance for large CPU air coolers"
+    },
+    {
+      "id": "tforce-ddr5-2sti-32gb-600038",
+      "name": "TEAMGROUP VULCAN DDR5 32GB(2*16GB) 6000MHZ CL38 BLACK",
+      "brand": "T-FORCE",
+      "category": "ram",
+      "price": 500,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TeamGroup-TForce-Vulcan-32GB-DDR5-6000-Black-FLBD532G6000HC38ADC01.webp"
+      ],
+      "short": "TEAMGROUP T-Force Vulcan 32GB (2x16GB) DDR5 6400MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6400MHz with CL38 latency (38-46-46-84) at 1.35V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO one-click overclocking support. Built with a sleek, low-profile 32.7mm black aluminum alloy heat spreader and no RGB lighting, it provides strengthened PMIC cooling and wide clearance for large CPU air coolers"
     }
   ]
 }
