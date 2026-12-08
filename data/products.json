@@ -984,6 +984,32 @@
         "/assets/img/products/Patriot-Viper-Steel-16GB-DDR4-3200-CL16-PVS416G320C6.webp"
       ],
       "short": "Patriot Viper Steel 16GB (1x16GB) DDR4 3200MHz Gunmetal Grey Desktop Memory features a single 288-pin UDIMM module running at 3200MHz with CL16 latency (16-18-18-36) at 1.35V and Intel XMP 2.0 overclocking support for Intel and AMD DDR4 platforms. Built with a custom gunmetal-grey aluminum heat spreader and no RGB lighting, it delivers clean, reliable thermal dissipation and stability for gaming and multitasking builds."
+    },
+    {
+      "id": "pny-xlr8-16gb-2sti",
+      "name": "XLR8 GAMING 16GB (2*8GB) DDR4 3600MHZ CL18 BLACK",
+      "brand": "PNY",
+      "category": "ram",
+      "price": 154,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/PNY-XLR8-Low-Profile-16GB-DDR4-3600-MD16GK2D4360018LPW.webp"
+      ],
+      "short": "PNY XLR8 Gaming 16GB (2x8GB) DDR4 3600MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 3600MHz with CL18 latency at 1.35V and Intel XMP 2.0 overclocking support for compatible DDR4 platforms. Built with low-profile 32mm black aluminum heat spreaders and no RGB lighting, it provides reliable heat dissipation and wide clearance for large CPU coolers and compact builds."
+    },
+    {
+      "id": "ares-dato-2sti-16gb-3600cl18",
+      "name": "ARES ARMOR 16GB(2*8GB) DDR4 RGB 3600MHZ CL18",
+      "brand": "DATO",
+      "category": "ram",
+      "price": 127,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/DATO-ARES-ARMOR-16GB-2x8-DDR4-3600-RGB-Black.webp"
+      ],
+      "short": "DATO ARES ARMOR RGB 16GB (2x8GB) DDR4 3600MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 3600MHz with CL18 latency (18-22-22) at 1.35V and Intel XMP 2.0 overclocking support for Intel and AMD DDR4 platforms. Built with an aluminum alloy heat spreader for efficient thermal dissipation, it includes customizable RGB lighting compatible with major motherboard sync software."
     }
   ]
 }
