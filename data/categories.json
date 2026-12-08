@@ -21,15 +21,15 @@
       "label": "Motherboards",
       "label_ar": "اللوحات الأم",
       "icon": "motherboard",
-      "home": false,
+      "home": true,
       "order": 3
     },
     {
       "id": "ram",
-      "label": "RAMS Memory",
+      "label": "Memory",
       "label_ar": "الذاكرة",
       "icon": "ram",
-      "home": false,
+      "home": true,
       "order": 4
     },
     {
@@ -45,7 +45,7 @@
       "label": "Power Supplies",
       "label_ar": "مزودات الطاقة",
       "icon": "psu",
-      "home": false,
+      "home": true,
       "order": 6
     },
     {
@@ -53,7 +53,7 @@
       "label": "Cases",
       "label_ar": "الصناديق",
       "icon": "case",
-      "home": false,
+      "home": true,
       "order": 7
     },
     {
@@ -61,7 +61,7 @@
       "label": "Cooling",
       "label_ar": "التبريد",
       "icon": "cooling",
-      "home": false,
+      "home": true,
       "order": 8
     },
     {
