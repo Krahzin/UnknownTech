@@ -1049,6 +1049,45 @@
         "/assets/img/products/KingBank-Soarblade-RGB-32GB-DDR5-6400-White-K5.01.FLM5FD9301.webp"
       ],
       "short": "KINGBANK White Soarblade RGB 32GB (2x16GB) DDR5-6400 CL32 Desktop RAM Kit features two 16GB 288-pin UDIMM modules built with SK Hynix memory chips running in dual channel at 6400 MT/s (PC5-51200) with CL32 timings (32-39-39-80) at 1.4V, on-die ECC, onboard PMIC, and Intel XMP 3.0 plus AMD EXPO support. Housed in a 2mm white aluminum alloy heatsink (41.8mm tall), it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
+    },
+    {
+      "id": "tforce-ddr5-32gb-2sti-600038-black",
+      "name": "TEAMGROUP VULCAN DDR5 32GB(2*16GB) 6000MHZ CL38",
+      "brand": "T-FORCE",
+      "category": "ram",
+      "price": 499,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TeamGroup-TForce-Vulcan-32GB-DDR5-6000-Black-FLBD532G6000HC38ADC01.webp"
+      ],
+      "short": "TEAMGROUP T-FORCE VULCAN 32GB (2x16GB) DDR5-6000 CL38 Desktop RAM Kit features two 16GB 288-pin UDIMM modules running in dual channel at 6000MHz (PC5-48000) with CL38 timings (38-38-38-78) at 1.25V, on-die ECC, onboard PMIC, and Intel XMP 3.0 plus AMD EXPO support. Built with a compact 32.7mm-tall black forged aluminum heat spreader and reinforced PMIC cooling, it offers non-RGB thermal dissipation with extra clearance for large CPU air coolers."
+    },
+    {
+      "id": "lexar-32-ddr5-2sti-600038black",
+      "name": "THOR RGB GEN 2 32GB(2*16GB) 6000MHZ CL38 BLACK",
+      "brand": "LEXAR",
+      "category": "ram",
+      "price": 540,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Lexar-THOR-RGB-2nd-Gen-32GB-DDR5-6000-Gold-RGB.webp"
+      ],
+      "short": "Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5-6000 CL38 Desktop RAM Kit features two 16GB 288-pin UDIMM modules running in dual channel at 6000 MT/s (PC5-48000) with CL38 timings (38-48-48-96) at 1.35V, on-die ECC, onboard PMIC, and Intel XMP 3.0 plus AMD EXPO support. Built with a sandblasted black solid aluminum heatsink (45mm tall), it includes customizable 8-LED dynamic RGB lighting controlled via Lexar RGB Sync and major motherboard sync software."
+    },
+    {
+      "id": "corsair-48gb-ddr5-700036chrome",
+      "name": "VENGEANCE 48GB(2*24GB) 7000MHZ CL36 IRIDESCENT CHROME",
+      "brand": "CORSAIR",
+      "category": "ram",
+      "price": 600,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Corsair-Vengeance-CUDIMM-48GB-DDR5-7000-Iridescent-Chrome.webp"
+      ],
+      "short": "CORSAIR VENGEANCE 48GB (2x24GB) DDR5-7000 CL36 CUDIMM Desktop RAM Kit features two 24GB 288-pin CUDIMM modules with an onboard Client Clock Driver (CKD) running in dual channel at 7000 MT/s (PC5-56000) with CL36 latency at 1.4V, Extreme OC PMIC, and Intel XMP 3.0 support optimized for Intel 800 Series platforms. Built with a solid iridescent chrome aluminum heat spreader, it offers non-RGB thermal dissipation for high-frequency stability."
     }
   ]
 }
