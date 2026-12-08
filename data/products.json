@@ -1049,6 +1049,19 @@
         "/assets/img/products/TeamGroup-TForce-Vulcan-32GB-DDR5-6000-Black-FLBD532G6000HC38ADC01.webp"
       ],
       "short": "TEAMGROUP T-Force Vulcan 32GB (2x16GB) DDR5 6400MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6400MHz with CL38 latency (38-46-46-84) at 1.35V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO one-click overclocking support. Built with a sleek, low-profile 32.7mm black aluminum alloy heat spreader and no RGB lighting, it provides strengthened PMIC cooling and wide clearance for large CPU air coolers"
+    },
+    {
+      "id": "gskill-z5-rgb-32gb-2sti-600036",
+      "name": "TRIDENT Z5 RGB 32GB(2*16GB) DDR5 6000MHZ CL36",
+      "brand": "G.SKILL",
+      "category": "ram",
+      "price": 510,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GSkill-Trident-Z5-RGB-32GB-DDR5-6000-F5-6000J3636F16GX2-TZ5RK.webp"
+      ],
+      "short": "\nTRIDENT Z5 RGB 32GB(2*16GB) DDR5 6000MHZ CL36\n\nG.SKILL Trident Z5 RGB 32GB (2x16GB) DDR5 6000MHz Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6000MT/s with CL36 latency (36-36-36-96) at 1.35V, on-die ECC, and Intel XMP 3.0 overclocking support for compatible DDR5 platforms. Built with an aluminum heat spreader featuring a brushed-aluminum accent strip, it includes a streamlined translucent RGB light bar compatible with G.SKILL lighting control and major motherboard sync software."
     }
   ]
 }
