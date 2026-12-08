@@ -945,6 +945,45 @@
         "/assets/img/products/KINGBANK-8GB-DDR4-3200-Dark-Soarblade-RGB.webp"
       ],
       "short": "KINGBANK Soarblade RGB 8GB (1x8GB) DDR4 3200MHz Black Desktop Memory features a single 288-pin UDIMM module running at 3200MHz with CL16 latency at 1.35V and Intel XMP 2.0 overclocking support for Intel and AMD DDR4 platforms. Built with a 2mm white aluminum alloy heatsink and SK hynix CJR memory chips, it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
+    },
+    {
+      "id": "kingbank-16gb-ddr4-3200cl16",
+      "name": "KJXB 16GB DDR4 3200MHZ CL16 1 STICK BLACK",
+      "brand": "KINGBANK",
+      "category": "ram",
+      "price": 119,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KINGBANK-KJXB-16GB-DDR4-3200-CL16-Black.webp"
+      ],
+      "short": "KINGBANK KJXB 16GB (1x16GB) DDR4 3200MHz Black Desktop Memory features a single 288-pin UDIMM module running at 3200MHz with CL16 latency (16-18-18-38) at 1.35V and Intel XMP 2.0 support for compatible DDR4 desktop systems. Built with a sleek black anodized aluminum heatsink for efficient thermal dissipation, it delivers reliable, low-profile performance for gaming, multitasking, and productivity upgrades."
+    },
+    {
+      "id": "kingbank-16gb-ddr4-3200cl16",
+      "name": "DARK SOARBLADE RGB 16GB DDR4 3200MHZ CL16 BLACK",
+      "brand": "KINGBANK",
+      "category": "ram",
+      "price": 122,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/KINGBANK-16GB-DDR4-3200-Dark-Soarblade-RGB.webp"
+      ],
+      "short": "KINGBANK Dark Soarblade RGB 16GB (1x16GB) DDR4 3200MHz Black Desktop Memory features a single 288-pin UDIMM module running at 3200MHz with CL16 latency at 1.35V and Intel XMP 2.0 overclocking support for Intel and AMD DDR4 platforms. Built with a 2mm black aluminum alloy heatsink and SK hynix CJR memory chips, it includes customizable RGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
+    },
+    {
+      "id": "Viper-ddr4-16gb-1sti-320016",
+      "name": "VIPER STEEL DDR4 16GB 3200MHZ CL16 GRAPHITE ORE",
+      "brand": "PATRIOT",
+      "category": "ram",
+      "price": 133,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Patriot-Viper-Steel-16GB-DDR4-3200-CL16-PVS416G320C6.webp"
+      ],
+      "short": "Patriot Viper Steel 16GB (1x16GB) DDR4 3200MHz Gunmetal Grey Desktop Memory features a single 288-pin UDIMM module running at 3200MHz with CL16 latency (16-18-18-36) at 1.35V and Intel XMP 2.0 overclocking support for Intel and AMD DDR4 platforms. Built with a custom gunmetal-grey aluminum heat spreader and no RGB lighting, it delivers clean, reliable thermal dissipation and stability for gaming and multitasking builds."
     }
   ]
 }
