@@ -1088,6 +1088,32 @@
         "/assets/img/products/KingBank-Soarblade-RGB-32GB-DDR5-6400-White-K5.01.FLM5FD9301.webp"
       ],
       "short": "KINGBANK Dark Soarblade RGB 32GB (2x16GB) DDR5 6000MHz white Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6000MT/s with CL36 latency (36-38-38-86) at 1.35V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO overclocking support. Built with a 2mm black aluminum alloy heatsink and SK hynix memory chips, it includes customizable ARGB lighting compatible with ASUS Aura Sync, GIGABYTE RGB Fusion, MSI Mystic Light, and ASRock Polychrome."
+    },
+    {
+      "id": "thor-32gb-2sti",
+      "name": "THOR RGB 2nd Gen 32GB (2*16GB) DDR5-6000 CL38 BLACK",
+      "brand": "LEXAR",
+      "category": "ram",
+      "price": 540,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Lexar-THOR-RGB-2nd-Gen-32GB-DDR5-6000-Gold-RGB.webp"
+      ],
+      "short": "Lexar THOR RGB 2nd Gen 32GB (2x16GB) DDR5-6000 Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 6000MT/s with CL38 latency (38-48-48-96) at 1.35V, on-die ECC, and both Intel XMP 3.0 and AMD EXPO overclocking support. Built with a solid black aluminum heatsink (45mm height) and an onboard PMIC, it features customizable 8-LED RGB lighting compatible with Lexar RGB Sync and major motherboard software."
+    },
+    {
+      "id": "48gb-2sti-367000",
+      "name": "VENGEANCE 48GB DDR5 ( 2* 24GB ) 7000MHZ , CL36 BLACK",
+      "brand": "CORSAIR",
+      "category": "ram",
+      "price": 589,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Corsair-Vengeance-CUDIMM-48GB-DDR5-7000-Iridescent-Chrome.webp"
+      ],
+      "short": "CORSAIR VENGEANCE 48GB (2x24GB) DDR5 7000MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 7000MT/s with CL36 latency (36-44-44-114) at 1.40V, onboard voltage regulation, and Intel XMP 3.0 overclocking support for Intel 700 and 800 Series motherboards. Built with a low-profile 35mm black solid aluminum heat spreader and no RGB lighting, it provides wide clearance for large CPU coolers alongside real-time iCUE monitoring."
     }
   ]
 }
