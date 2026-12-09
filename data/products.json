@@ -903,7 +903,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/DS700-green(1).webp"
+        "/assets/img/products/DATO_DS700_128GB.webp"
       ],
       "short": "DATO DS700 128GB 2.5\" SATA III Internal SSD features 128GB of NAND Flash storage over a SATA III (6Gb/s) interface, delivering sequential read speeds up to 535MB/s and write speeds up to 500MB/s with Smart SLC caching. Built in a slim 7mm 2.5-inch shock-resistant chassis with no moving parts and a 75TB TBW endurance rating, it offers silent, low-power performance for desktop and laptop upgrades"
     },
@@ -916,7 +916,7 @@
       "availability": "in_stock",
       "featured": false,
       "images": [
-        "/assets/img/products/Lenovo-SL700-128GB.webp"
+        "/assets/img/products/SL700_green_studio.webp"
       ],
       "short": "Lenovo SL700 128GB 2.5\" SATA III Internal SSD features 128GB of 3D NAND Flash storage over a SATA III (6Gb/s) interface, delivering sequential read speeds up to 510MB/s and write speeds up to 450MB/s. Built in a slim 7mm 2.5-inch shock-resistant chassis with TRIM and NCQ support, it offers silent, low-power performance for desktop and laptop upgrades."
     },
