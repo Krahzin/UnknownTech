@@ -1166,6 +1166,19 @@
         "/assets/img/products/Kingston_NV3_1TB.webp"
       ],
       "short": "Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 SSD features 1TB of 3D NAND Flash storage over a PCIe 4.0 x4 NVMe interface, delivering sequential read speeds up to 6,000MB/s and write speeds up to 4,000MB/s. Built in a compact, single-sided M.2 2280 form factor with a 320TB TBW endurance rating and low power consumption, it offers fast, reliable storage for desktop and laptop upgrades"
+    },
+    {
+      "id": "psu-550",
+      "name": "AN550W  WHITE 80PLUS NON MODULAR ",
+      "brand": "SEGOTEP",
+      "category": "psu",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Segotep_AN550W_Black.webp"
+      ],
+      "short": "Segotep AN550W 550W 80 PLUS White Non-Modular ATX Power Supply delivers 550W of continuous power with 80 PLUS White efficiency (up to 85.89% at 50% load), Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep white ATX chassis with a quiet 120mm temperature-controlled hydraulic bearing fan and built-in OVP, UVP, OPP, SCP, and OTP protections, it includes flat non-modular cables featuring one 24-pin ATX, one 4+4-pin EPS, two 6+2-pin PCIe, and three SATA connectors"
     }
   ]
 }
