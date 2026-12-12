@@ -1114,6 +1114,58 @@
         "/assets/img/products/Corsair-Vengeance-CUDIMM-48GB-DDR5-7000-Iridescent-Chrome.webp"
       ],
       "short": "CORSAIR VENGEANCE 48GB (2x24GB) DDR5 7000MHz Black Desktop Memory features a dual-channel kit of two 288-pin UDIMM modules running at 7000MT/s with CL36 latency (36-44-44-114) at 1.40V, onboard voltage regulation, and Intel XMP 3.0 overclocking support for Intel 700 and 800 Series motherboards. Built with a low-profile 35mm black solid aluminum heat spreader and no RGB lighting, it provides wide clearance for large CPU coolers alongside real-time iCUE monitoring."
+    },
+    {
+      "id": "spatium-480-intssd",
+      "name": "SPATIUM S270 480GB INTERNAL SSD SATA 2.5",
+      "brand": "MSI",
+      "category": "storage",
+      "price": 85,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MSI_SPATIUM_S270_480GB.webp"
+      ],
+      "short": "MSI SPATIUM S270 480GB 2.5\" SATA III Internal SSD features 480GB of 3D NAND Flash storage over a SATA III (6Gbps) interface, delivering sequential read speeds up to 500MB/s and write speeds up to 450MB/s. Built in a slim 7mm 2.5-inch form factor with a 250 TBW endurance rating, TRIM, S.M.A.R.T., and LDPC ECC data protection, it offers reliable, low-power performance for desktop and laptop upgrades."
+    },
+    {
+      "id": "king-ssd480-int",
+      "name": "SSD 480GB A400 SATA3 2.5",
+      "brand": "KINGSTON",
+      "category": "storage",
+      "price": 89,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Kingston_A400_480GB.webp"
+      ],
+      "short": "Kingston A400 480GB 2.5\" SATA III Internal SSD features 480GB of 3D NAND Flash storage over a SATA III (6Gb/s) interface, delivering sequential read speeds up to 500MB/s and write speeds up to 450MB/s. Built in a slim 7mm 2.5-inch shock- and vibration-resistant chassis with a 160TB TBW endurance rating and no moving parts, it offers silent, low-power performance for desktop and notebook upgrades."
+    },
+    {
+      "id": "adat-512-nvme",
+      "name": "LEGEND 710 512GB M2 NVME GEN 3",
+      "brand": "ADATA",
+      "category": "storage",
+      "price": 95,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/ADATA_Legend_710_512GB_Blue.webp"
+      ],
+      "short": "ADATA LEGEND 710 512GB M.2 2280 NVMe PCIe 3.0 SSD features 512GB of 3D NAND Flash storage over a PCIe Gen3 x4 (NVMe 1.4) interface, delivering sequential read speeds up to 2,400MB/s and write speeds up to 1,600MB/s with SLC caching and Host Memory Buffer (HMB) support. Built in a slim M.2 2280 form factor with a 130TB TBW endurance rating, LDPC ECC, and AES 256-bit encryption, it offers reliable, responsive storage for desktop and laptop upgrades."
+    },
+    {
+      "id": "nv3-m2-kingint",
+      "name": "NVME SSD 1TB M2 ",
+      "brand": "KINGSTON",
+      "category": "storage",
+      "price": 145,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Kingston_NV3_1TB.webp"
+      ],
+      "short": "Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 SSD features 1TB of 3D NAND Flash storage over a PCIe 4.0 x4 NVMe interface, delivering sequential read speeds up to 6,000MB/s and write speeds up to 4,000MB/s. Built in a compact, single-sided M.2 2280 form factor with a 320TB TBW endurance rating and low power consumption, it offers fast, reliable storage for desktop and laptop upgrades"
     }
   ]
 }
