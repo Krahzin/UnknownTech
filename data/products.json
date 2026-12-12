@@ -1179,6 +1179,33 @@
         "/assets/img/products/Segotep_AN550W_Black.webp"
       ],
       "short": "Segotep AN550W 550W 80 PLUS White Non-Modular ATX Power Supply delivers 550W of continuous power with 80 PLUS White efficiency (up to 85.89% at 50% load), Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep white ATX chassis with a quiet 120mm temperature-controlled hydraulic bearing fan and built-in OVP, UVP, OPP, SCP, and OTP protections, it includes flat non-modular cables featuring one 24-pin ATX, one 4+4-pin EPS, two 6+2-pin PCIe, and three SATA connectors"
+    },
+    {
+      "id": "500w-bronze-psu-dep",
+      "name": "GAMERSTORM 500W BRONZE",
+      "brand": "DEEPCOOL",
+      "category": "psu",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GamerStorm_PF500X_500W.webp"
+      ],
+      "short": "GamerStorm by DeepCool PF500X 500W ATX Power Supply delivers 500W of continuous power with triple Bronze efficiency certifications (80 PLUS 230V EU Bronze, Cybenetics Bronze, and PPLP Bronze, up to 88% efficiency at 50% load), Active PFC + DC-to-DC topology, and Taiwanese plus Japanese electrolytic capacitors. Built in a compact 140mm-deep black ATX chassis with a quiet 120mm HYB fan and 8 electrical protections, it includes non-modular sleeved cables featuring one 24-pin ATX, one 4+4-pin EPS, two 6+2-pin PCIe, six SATA, and two Molex connectors."
+    },
+    {
+      "id": "500w-sxc-white",
+      "name": "SXC 500W WHITE",
+      "name_ar": "SXC 500W WHITE",
+      "brand": "COUGAR",
+      "category": "psu",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Cougar_SXC_500_White.webp"
+      ],
+      "short": "COUGAR SXC 500 500W Non-Modular White ATX Power Supply delivers 500W of continuous power with up to 80% efficiency, a high-amperage 41.7A +12V rail (500W), 90W combined +3.3V/+5V output, and a 180–240VAC (50/60Hz) input range. Built in a clean white ATX chassis with a quiet built-in cooling fan and OVP, OCP, SCP, and OPP protections, it includes non-modular standard cables for motherboard, CPU, GPU, and storage connections."
     }
   ]
 }
