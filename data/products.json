@@ -1206,6 +1206,98 @@
         "/assets/img/products/Cougar_SXC_500_White.webp"
       ],
       "short": "COUGAR SXC 500 500W Non-Modular White ATX Power Supply delivers 500W of continuous power with up to 80% efficiency, a high-amperage 41.7A +12V rail (500W), 90W combined +3.3V/+5V output, and a 180–240VAC (50/60Hz) input range. Built in a clean white ATX chassis with a quiet built-in cooling fan and OVP, OCP, SCP, and OPP protections, it includes non-modular standard cables for motherboard, CPU, GPU, and storage connections."
+    },
+    {
+      "id": "750w-sego-bronze",
+      "name": "AN750W WHITE 80 PLUSE NON MODULAR BLACK",
+      "brand": "SEGOTEP",
+      "category": "psu",
+      "price": 55,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Segotep_AN750W_Black.webp"
+      ],
+      "short": "Segotep AN750W 750W 80 PLUS White Non-Modular ATX Power Supply delivers 750W of continuous power with 80 PLUS White efficiency (up to 87.47% at 50% load, 230V), a 696W +12V rail, and Active PFC. Built in a compact 140mm-deep white ATX chassis with a quiet 120mm temperature-controlled hydraulic bearing fan and built-in OCP, OVP, UVP, SCP, and OPP protections, it includes flat white non-modular cables featuring one 24-pin ATX, two 4+4-pin EPS, four 6+2-pin PCIe, three SATA, and two Molex connectors."
+    },
+    {
+      "id": "sego-750-white-bronze",
+      "name": "AN750W WHITE 80 PLUSE NON MODULAR WHITE",
+      "brand": "SEGOTEP",
+      "category": "psu",
+      "price": 57,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Segotep_AN750W_White.webp"
+      ],
+      "short": "Segotep AN750W White Iceberg Edition 750W 80 PLUS Non-Modular ATX Power Supply delivers 750W of continuous power with 80 PLUS White efficiency (up to 87.47% at 50% load, 230V), a 696W +12V rail, and Active PFC. Built in a compact 140mm-deep white ATX chassis with a quiet 120mm AI Cooler temperature-controlled hydraulic bearing fan and built-in electrical protections, it includes flat white non-modular cables featuring one 24-pin ATX, two 4+4-pin EPS, four 6+2-pin PCIe, three SATA, and two Molex connectors."
+    },
+    {
+      "id": "deep-pf750-black",
+      "name": "GAMERSTORM PF750X 750W BRONZE BLACK",
+      "brand": "DEEPCOOL",
+      "category": "psu",
+      "price": 57,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GamerStorm_PF750X_750W_Black.webp"
+      ],
+      "short": "GamerStorm by DeepCool PF750X 750W ATX Power Supply delivers 750W of continuous power on a 62.5A +12V rail with triple Bronze efficiency certifications (80 PLUS 230V EU Bronze, Cybenetics 230V Bronze, and PPLP 230V Bronze, ≥88% efficiency at 50% load), ATX12V V2.52 compliance, Active PFC + DC-to-DC topology, and Taiwanese plus Japanese electrolytic capacitors. Built in a compact 140mm-deep black ATX chassis with a quiet 120mm Longlife HYB fan and 8 electrical protections, it includes non-modular sleeved cables featuring one 20+4-pin ATX, two 4+4-pin EPS, two 6+2-pin PCIe, six SATA, and two Molex connectors."
+    },
+    {
+      "id": "cougar-750w-whi-non",
+      "name": "SXC 750 NON MODULAR 750W WHITE",
+      "name_ar": "COUGAR",
+      "brand": "COUGAR",
+      "category": "psu",
+      "price": 58,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Cougar_SXC_750_White.webp"
+      ],
+      "short": "COUGAR SXC 750 750W Non-Modular White ATX Power Supply delivers 750W of continuous power with 80 PLUS 230V EU efficiency, a high-amperage 62.5A +12V rail (750W), 90W combined +3.3V/+5V output, and a 180–240VAC (8A, 50/60Hz) input range. Built in a clean white ATX chassis with a quiet 120mm fan and UVP, OCP, SCP, OVP, OTP, and OPP protections, it includes non-modular cables featuring one 20+4-pin ATX, two 4+4-pin CPU, four 6+2-pin PCIe, six SATA, and two peripheral connectors."
+    },
+    {
+      "id": "sego-750-plat",
+      "name": "PM750W 80+ PLATINUM FULLY MODULAR BLACK",
+      "brand": "SEGOTEP",
+      "category": "psu",
+      "price": 85,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Segotep_PM750W_Black.webp"
+      ],
+      "short": "Segotep PM750W 750W 80 PLUS Platinum Fully Modular ATX Power Supply delivers 750W of continuous power with 80 PLUS Platinum efficiency (up to 93.08% at 50% load, 230V), ATX 3.1 compliance, LLC Resonant + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep black ATX chassis with an AI Cooler smart temperature-controlled 120mm silent hydraulic bearing fan and OVP, UVP, OPP, SCP, and OTP protections, it includes fully modular flat cables featuring one 24-pin ATX, two 4+4-pin EPS, one native 16-pin PCIe 5.1 (12V-2x6), two 6+2-pin PCIe, and four SATA connectors."
+    },
+    {
+      "id": "sego-white-plat-750w",
+      "name": "PM750W 80+ PLATINUM FULLY MODULAR BLACK",
+      "brand": "SEGOTEP",
+      "category": "psu",
+      "price": 87,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Segotep_PM750W_White.webp"
+      ],
+      "short": "Segotep PM750W 750W White 80 PLUS Platinum Fully Modular ATX Power Supply delivers 750W of continuous power with 80 PLUS Platinum efficiency (up to 93.08% at 50% load, 230V), ATX 3.1 compliance, LLC Resonant + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep white ATX chassis with an AI Cooler smart temperature-controlled 120mm silent hydraulic bearing fan and OVP, UVP, OPP, SCP, and OTP protections, it includes fully modular white flat cables featuring one 24-pin ATX, two 4+4-pin EPS, one native 16-pin PCIe 5.1 (12V-2x6), two 6+2-pin PCIe, and four SATA connectors."
+    },
+    {
+      "id": "msi-750-gold",
+      "name": "A750GLS 80 PLUS GOLD 750W FULLY MODULAR BLACK",
+      "brand": "MSI",
+      "category": "psu",
+      "price": 107,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MSI_MAG_A750GLS_PCIE5_750W.webp"
+      ],
+      "short": "MSI MAG A750GLS PCIE5 750W 80 PLUS Gold Fully Modular ATX Power Supply delivers 750W of continuous power with 80 PLUS Gold efficiency (up to 90%), ATX 3.1 and PCIe 5.1 compliance (supporting up to 220% total power excursion), Half-Bridge LLC + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a 150mm-deep black ATX chassis with a quiet 135mm Fluid Dynamic Bearing (FDB) fan, a 105°C main capacitor, and OCP, OTP, OPP, SCP, OVP, UVP, SIP, and NLO protections, it includes fully modular embossed-jacket cables featuring one 24-pin ATX, two 4+4-pin EPS, one native dual-color 16-pin PCIe 5.1 (12V-2x6, 450W), four 6+2-pin PCIe, five SATA, two Molex, and one FDD connector."
     }
   ]
 }
