@@ -1298,6 +1298,58 @@
         "/assets/img/products/MSI_MAG_A750GLS_PCIE5_750W.webp"
       ],
       "short": "MSI MAG A750GLS PCIE5 750W 80 PLUS Gold Fully Modular ATX Power Supply delivers 750W of continuous power with 80 PLUS Gold efficiency (up to 90%), ATX 3.1 and PCIe 5.1 compliance (supporting up to 220% total power excursion), Half-Bridge LLC + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a 150mm-deep black ATX chassis with a quiet 135mm Fluid Dynamic Bearing (FDB) fan, a 105°C main capacitor, and OCP, OTP, OPP, SCP, OVP, UVP, SIP, and NLO protections, it includes fully modular embossed-jacket cables featuring one 24-pin ATX, two 4+4-pin EPS, one native dual-color 16-pin PCIe 5.1 (12V-2x6, 450W), four 6+2-pin PCIe, five SATA, two Molex, and one FDD connector."
+    },
+    {
+      "id": "1200w-gold-gs",
+      "name": "GAMERSTORM PQ1200G 1200W FULLY MODULAR WHITE",
+      "brand": "DEEPCOOL",
+      "category": "psu",
+      "price": 165,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GamerStorm_PQ1200G_WH.webp"
+      ],
+      "short": "GamerStorm by DeepCool PQ1200G WH 1200W 80 PLUS Gold Fully Modular White ATX Power Supply delivers 1200W of continuous power with triple Gold efficiency certifications (80 PLUS Gold, Cybenetics Gold, and PPLP Gold, up to 92% efficiency at 50% load), ATX 3.1 and PCIe 5.1 compliance, Active PFC + Half-Bridge LLC + DC-to-DC topology, and full Japanese electrolytic capacitors. Built in a compact 140mm-deep white ATX chassis with a dynamic 120mm Fluid Dynamic Bearing (FDB) fan and OPP, OVP, SCP, OTP, OCP, UVP, SIP, and NLO protections, it includes fully modular white cables featuring a native 16-pin 12V-2x6 cable rated up to 600W alongside motherboard, EPS, PCIe, and SATA connectors."
+    },
+    {
+      "id": "gs-1200-fm-gold",
+      "name": "GAMERSTORM PQ1200G 1200W FULLY MODULAR BLACK",
+      "brand": "DEEPCOOL",
+      "category": "psu",
+      "price": 164,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GamerStorm_PQ1200G_Black.webp"
+      ],
+      "short": "GamerStorm by DeepCool PQ1200G 1200W 80 PLUS Gold Fully Modular Black ATX Power Supply delivers 1200W of continuous power with triple Gold efficiency certifications (80 PLUS Gold, Cybenetics Gold, and PPLP Gold, up to 92% efficiency at 50% load), ATX 3.1 and PCIe 5.1 compliance, Active PFC + Half-Bridge LLC + DC-to-DC topology, and full Japanese electrolytic capacitors. Built in a compact 140mm-deep black ATX chassis with a dynamic 120mm Fluid Dynamic Bearing (FDB) fan and OPP, OVP, SCP, OTP, OCP, UVP, SIP, and NLO protections, it includes fully modular black cables featuring a native 16-pin 12V-2x6 cable rated up to 600W alongside motherboard, EPS, PCIe, and SATA connectors."
+    },
+    {
+      "id": "mon-cen-850w-fm",
+      "name": "CENTURY II 850W FULLY MODULAR BLACK",
+      "brand": "MONTECH",
+      "category": "psu",
+      "price": 117,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Montech_Century_II_850W.webp"
+      ],
+      "short": "MONTECH CENTURY II 850W Fully Modular ATX Power Supply delivers 850W of continuous power with 80 PLUS Gold and Cybenetics Platinum efficiency certifications, ATX 3.1 and PCIe 5.1 compliance, Active PFC + Half-Bridge LLC + DC-to-DC topology, and 100% Japanese capacitors. Built in a compact 140mm-deep metallic silver and black ATX chassis with a quiet 135mm Fluid Dynamic Bearing (FDB) fan featuring Smart Zero Fan mode and OPP, OVP, UVP, SCP, OCP, and OTP protections, it includes fully modular flat cables featuring one 20+4-pin ATX, two 4+4-pin EPS, one native 16-pin 12V-2x6, four 6+2-pin PCIe, eight SATA, and four Molex connectors"
+    },
+    {
+      "id": "msi-mag-850-fm",
+      "name": "MAG 850GL FULLY MODULAR 850W BLACK",
+      "brand": "MSI",
+      "category": "psu",
+      "price": 120,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MSI_MAG_A850GL_PCIE5.webp"
+      ],
+      "short": "MSI MAG A850GL PCIE5 850W 80 PLUS Gold Fully Modular ATX Power Supply delivers 850W of continuous power on a 70.5A single +12V rail with 80 PLUS Gold, Cybenetics Gold, and PPLP Gold efficiency certifications (up to 90% efficiency), ATX 3.1 and PCIe 5.1 compliance (supporting up to 2x total power excursion), LLC Full Bridge + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep black ATX chassis with a quiet 120mm Fluid Dynamic Bearing (FDB) fan and OCP, OVP, OPP, OTP, SCP, and UVP protections, it includes fully modular flat cables featuring one 24-pin ATX, two 4+4-pin EPS, one native dual-color 16-pin PCIe 5.1 (12V-2x6, up to 600W), four 6+2-pin PCIe, eight SATA, four Molex, and one FDD connector"
     }
   ]
 }
