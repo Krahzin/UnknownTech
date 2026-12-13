@@ -1298,6 +1298,20 @@
         "/assets/img/products/MSI_MAG_A750GLS_PCIE5_750W.webp"
       ],
       "short": "MSI MAG A750GLS PCIE5 750W 80 PLUS Gold Fully Modular ATX Power Supply delivers 750W of continuous power with 80 PLUS Gold efficiency (up to 90%), ATX 3.1 and PCIe 5.1 compliance (supporting up to 220% total power excursion), Half-Bridge LLC + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a 150mm-deep black ATX chassis with a quiet 135mm Fluid Dynamic Bearing (FDB) fan, a 105°C main capacitor, and OCP, OTP, OPP, SCP, OVP, UVP, SIP, and NLO protections, it includes fully modular embossed-jacket cables featuring one 24-pin ATX, two 4+4-pin EPS, one native dual-color 16-pin PCIe 5.1 (12V-2x6, 450W), four 6+2-pin PCIe, five SATA, two Molex, and one FDD connector."
+    },
+    {
+      "id": "test-setup",
+      "name": "High End Gaming Case ",
+      "brand": "UnknownTech",
+      "category": "prebuilt",
+      "price": 900,
+      "old_price": 1055,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/image_43855e75.jpg"
+      ],
+      "short": "I5-12f 3060 nshdj---------------"
     }
   ]
 }
