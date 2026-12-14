@@ -1454,6 +1454,45 @@
         "/assets/img/products/Montech_NX600_ARGB_White.webp"
       ],
       "short": "MONTECH NX600 ARGB White Dual-Tower CPU Air Cooler features six 6mm copper heat pipes soldered to a flat copper base, dual aluminum fin stacks (104 total fins), and two 28mm-thick 120mm E28 Hydraulic Dynamic Bearing PWM ARGB fans (800–2000 RPM, up to 85.09 CFM airflow, 3.35 mmH₂O static pressure, 34.17 dBA). Built with a 160mm tower height and sleek white top covers that conceal the heat pipe ends, it offers 5V 3-pin ARGB blade lighting alongside universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets."
+    },
+    {
+      "id": "dpcol-ak620-wood",
+      "name": "AK620 G2 WOODEN GRAIN DESIGN WHITE",
+      "brand": "DEEPCOOL",
+      "category": "cooling",
+      "price": 63,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/DeepCool_AK620_G2_WH.webp"
+      ],
+      "short": "DeepCool AK620 G2 WH White Dual-Tower CPU Air Cooler features six 6mm copper heat pipes paired with a precision-machined copper base (Core Touch Technology 2.0), a dense dual-tower matrix fin array, and two 120mm Hydro Bearing PWM non-RGB fans (up to 2000 RPM, 57.76 CFM airflow, 2.78 mmAq static pressure, ≤28.87 dB(A)) with 0-RPM Silent Mode and Activate Clearing Tech (ACT) dust removal. Built with a 159mm tower height and a refined wood-grain top cover over an all-white heatsink finish, it includes an all-metal offset mounting kit for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "dp-ak620-digital",
+      "name": "AK620 DIGITAL ARGB AIR COOLER",
+      "brand": "DEEPCOOL",
+      "category": "cooling",
+      "price": 65,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/DeepCool_AK620_Digital_WH_corrected.webp"
+      ],
+      "short": "DeepCool AK620 DIGITAL Dual-Tower CPU Air Cooler delivers up to 260W TDP cooling performance using six 6mm copper heat pipes, a pure copper coldplate, a dense dual-tower heatsink, and two 120mm Fluid Dynamic Bearing PWM fans (500–1850 RPM, 68.99 CFM airflow, 2.19 mmAq static pressure, ≤28 dB(A)). Built with a 162mm tower height and a magnetic top status screen displaying real-time CPU temperature, usage, and high-temperature warnings alongside dual 5V ARGB LED strips, it includes an all-metal mounting bracket for Intel LGA 115X/1200/1700/1851/2011/2066 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "turris-720p-blck",
+      "name": "TURRIS 620 DUAL TOWER 5\" 720P 60HZ DISPLAY BLACK",
+      "brand": "TRYX",
+      "category": "cooling",
+      "price": 155,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TRYX_TURRIS_620_Cyan.webp"
+      ],
+      "short": "TRYX TURRIS 620 Black Dual-Tower CPU Air Cooler delivers up to 280W TDP cooling performance using six 6mm composite copper heat pipes, a nickel-plated micro-convex copper base, a reflow-soldered dual-tower heatsink, and two rail-mounted 120mm ROTA Fluid Dynamic Bearing PWM fans (500–1850 RPM, 66.32 CFM airflow, 2.1 mmAq static pressure, ≤32.5 dBA overall noise). Built with a 165mm tower height (supporting up to 55mm RAM clearance) and a magnetic 5.0-inch 720p (1280×720) 60Hz IPS display for live system stats or custom visuals via TRYX KANALI software, it includes offset mounting brackets for Intel LGA 1700/1851 and AMD AM4/AM5 sockets"
     }
   ]
 }
