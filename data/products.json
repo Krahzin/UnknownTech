@@ -1363,6 +1363,97 @@
         "/assets/img/products/Segotep_F14_Digital_White.webp"
       ],
       "short": "Segotep FI4 Digital White CPU Air Cooler delivers up to 180W TDP cooling performance using four 6mm nickel-plated copper heat pipes, pure aluminum fins, and a 120mm hydraulic bearing PWM ARGB fan (800–1800 RPM, up to 83.8 CFM airflow, 2.28 mmH₂O static pressure, <28.8 dB(A)). Built with a compact 155mm tower height for broad mid-tower case compatibility, it features a detachable top-mounted digital display for real-time CPU temperature, power, and load monitoring alongside universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "f16-segotep-air",
+      "name": "F16 ARGB AIR COOLER",
+      "brand": "SEGOTEP",
+      "category": "cooling",
+      "price": 25,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Segotep_FI6_Digital_White_corrected.webp"
+      ],
+      "short": "Segotep FI6 ARGB Digital CPU Air Cooler features six 6mm nickel-plated copper direct-contact heat pipes, 99.9% pure aluminum fins, and a 120mm hydraulic bearing PWM ARGB fan (800–1800 RPM, up to 83.8 CFM airflow, 2.28 mmH₂O static pressure, ≤28.8 dB(A)). Built with a compact 155mm tower height for broad mid-tower case and RAM clearance, it includes a detachable top-mounted digital display for real-time CPU temperature, power, and usage monitoring alongside mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "nx400-blck",
+      "name": "NX400 ARGB AIR COOLER BLACK",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Montech_NX400_ARGB_Black.webp"
+      ],
+      "short": "MONTECH NX400 ARGB Black Single-Tower CPU Air Cooler features four 6mm direct-contact copper heat pipes, a 52-fin aluminum heatsink, and a 28mm-thick 120mm E28 Fluid Dynamic Bearing PWM ARGB fan (800–2000 RPM, up to 85.09 CFM airflow, 3.35 mmH₂O static pressure, 34.17 dBA). Built with a compact 156mm tower height and a striped black top cover with 5V 3-pin ARGB blade lighting, it offers broad RAM and case clearance alongside universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets."
+    },
+    {
+      "id": "nx400-argb-white",
+      "name": "NX400 ARGB AIR COOLER WHITE",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Montech_NX400_ARGB_White.webp"
+      ],
+      "short": "MONTECH NX400 ARGB White Single-Tower CPU Air Cooler features four 6mm direct-contact copper heat pipes, a 52-fin aluminum heatsink, and a 28mm-thick 120mm E28 Fluid Dynamic Bearing PWM ARGB fan (800–2000 RPM, up to 85.09 CFM airflow, 3.35 mmH₂O static pressure, 34.17 dBA). Built with a compact 156mm tower height and a striped white top cover with 5V 3-pin ARGB blade lighting, it offers broad RAM and case clearance alongside universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "nx600-blck-air",
+      "name": "NX600 DUAL-TOWER BLACK",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Montech_NX600_Black.webp"
+      ],
+      "short": "MONTECH NX600 Black Dual-Tower CPU Air Cooler features six 6mm copper heat pipes soldered to a flat copper base, dual aluminum fin stacks (104 total fins), and two 28mm-thick 120mm E28 Hydraulic Dynamic Bearing PWM non-RGB fans (800–2000 RPM, up to 85.09 CFM airflow, 3.35 mmH₂O static pressure, 34.17 dBA). Built with a 160mm tower height and sleek black top covers that conceal the heat pipe ends for a clean stealth look, it includes universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "nx600-white",
+      "name": "NX600 DUAL TOWER AIR COOLER WHITE",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Montech_NX600_White.webp"
+      ],
+      "short": "MONTECH NX600 White Dual-Tower CPU Air Cooler features six 6mm copper heat pipes soldered to a flat copper base, dual aluminum fin stacks (104 total fins), and two 28mm-thick 120mm E28 Hydraulic Dynamic Bearing PWM non-RGB fans (800–2000 RPM, up to 85.09 CFM airflow, 3.35 mmH₂O static pressure, 34.17 dBA). Built with a 160mm tower height and sleek white top covers that conceal the heat pipe ends for a clean all-white look, it includes universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "nx600-argb-blck",
+      "name": "NX600 ARGB DUAL TOWER BLACK",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Montech_NX600_ARGB_Black_corrected.webp"
+      ],
+      "short": "MONTECH NX600 ARGB Black Dual-Tower CPU Air Cooler features six 6mm copper heat pipes soldered to a flat copper base, dual aluminum fin stacks (104 total fins), and two 28mm-thick 120mm E28 Hydraulic Dynamic Bearing PWM ARGB fans (800–2000 RPM, up to 85.09 CFM airflow, 3.35 mmH₂O static pressure, 34.17 dBA). Built with a 160mm tower height and sleek black top covers that conceal the heat pipe ends, it offers 5V 3-pin ARGB blade lighting alongside universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "nx600-argb-white",
+      "name": "NX600 DUAL TOWER WHITE",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Montech_NX600_ARGB_White.webp"
+      ],
+      "short": "MONTECH NX600 ARGB White Dual-Tower CPU Air Cooler features six 6mm copper heat pipes soldered to a flat copper base, dual aluminum fin stacks (104 total fins), and two 28mm-thick 120mm E28 Hydraulic Dynamic Bearing PWM ARGB fans (800–2000 RPM, up to 85.09 CFM airflow, 3.35 mmH₂O static pressure, 34.17 dBA). Built with a 160mm tower height and sleek white top covers that conceal the heat pipe ends, it offers 5V 3-pin ARGB blade lighting alongside universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets."
     }
   ]
 }
