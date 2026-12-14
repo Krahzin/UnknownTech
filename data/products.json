@@ -1350,6 +1350,19 @@
         "/assets/img/products/MSI_MAG_A850GL_PCIE5.webp"
       ],
       "short": "MSI MAG A850GL PCIE5 850W 80 PLUS Gold Fully Modular ATX Power Supply delivers 850W of continuous power on a 70.5A single +12V rail with 80 PLUS Gold, Cybenetics Gold, and PPLP Gold efficiency certifications (up to 90% efficiency), ATX 3.1 and PCIe 5.1 compliance (supporting up to 2x total power excursion), LLC Full Bridge + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep black ATX chassis with a quiet 120mm Fluid Dynamic Bearing (FDB) fan and OCP, OVP, OPP, OTP, SCP, and UVP protections, it includes fully modular flat cables featuring one 24-pin ATX, two 4+4-pin EPS, one native dual-color 16-pin PCIe 5.1 (12V-2x6, up to 600W), four 6+2-pin PCIe, eight SATA, four Molex, and one FDD connector"
+    },
+    {
+      "id": "f14-segotep-white",
+      "name": "F14 DIGITAL AIR COOLER WHITE",
+      "brand": "SEGOTEP",
+      "category": "cooling",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Segotep_F14_Digital_White.webp"
+      ],
+      "short": "Segotep FI4 Digital White CPU Air Cooler delivers up to 180W TDP cooling performance using four 6mm nickel-plated copper heat pipes, pure aluminum fins, and a 120mm hydraulic bearing PWM ARGB fan (800–1800 RPM, up to 83.8 CFM airflow, 2.28 mmH₂O static pressure, <28.8 dB(A)). Built with a compact 155mm tower height for broad mid-tower case compatibility, it features a detachable top-mounted digital display for real-time CPU temperature, power, and load monitoring alongside universal mounting support for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets"
     }
   ]
 }
