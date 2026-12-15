@@ -1493,6 +1493,19 @@
         "/assets/img/products/TRYX_TURRIS_620_Cyan.webp"
       ],
       "short": "TRYX TURRIS 620 Black Dual-Tower CPU Air Cooler delivers up to 280W TDP cooling performance using six 6mm composite copper heat pipes, a nickel-plated micro-convex copper base, a reflow-soldered dual-tower heatsink, and two rail-mounted 120mm ROTA Fluid Dynamic Bearing PWM fans (500–1850 RPM, 66.32 CFM airflow, 2.1 mmAq static pressure, ≤32.5 dBA overall noise). Built with a 165mm tower height (supporting up to 55mm RAM clearance) and a magnetic 5.0-inch 720p (1280×720) 60Hz IPS display for live system stats or custom visuals via TRYX KANALI software, it includes offset mounting brackets for Intel LGA 1700/1851 and AMD AM4/AM5 sockets"
+    },
+    {
+      "id": "prebuilt-test1",
+      "name": "FROST V1 Gaming PC",
+      "brand": "UnknownTech ",
+      "category": "prebuilt",
+      "price": 890,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_FROST_V1.webp"
+      ],
+      "short": "- CPU: Intel Core i5-14400F\n- GPU: ASUS TUF Gaming RTX 3060 Ti 8GB – Triple Fan\n- Motherboard: H610M-E DDR4\n- RAM: Kingston FURY Beast 16GB DDR4 3200MHz CL16 – Dual Channel\n- Storage: Kingston PCIe Gen 4 NVMe SSD\n- Cooling: GAMDIAS AURA 360mm AIO Liquid Cooler\n- PSU: Segotep AN750W\n- Case: Phanteks XT V3 Black\n- Extras: Custom internal LCD display and sleeved cables"
     }
   ]
 }
