@@ -1665,6 +1665,46 @@
         "/assets/img/products/GAMDIAS_AURA_GL360_LITE_White_UnknownTech.webp"
       ],
       "short": "GAMDIAS AURA GL360 LITE WH 360mm ARGB White AIO Liquid CPU Cooler features a 12V 3-pin pump paired with an upgraded copper base plate and optimized fluid routing, a 396 × 120 × 27mm white aluminum radiator, white sleeved EPDM tubing, and three 120mm white hydraulic bearing PWM ARGB fans (800–1800 RPM, 73.71 CFM airflow, 2.05 mmH₂O static pressure, 33 dBA). Built in a clean all-white finish with an ARGB light strip on the pump head supporting 5V 3-pin motherboard sync or the included lighting switch button, it includes universal mounting hardware for Intel LGA 20XX/1851/1700/1200/115X and AMD AM5/AM4/AM3 sockets"
+    },
+    {
+      "id": "chione-p5-white-240",
+      "name": "CHIONE P5-240 AIO WHITE",
+      "brand": "GAMDIAS",
+      "category": "cooling",
+      "price": 98,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GAMDIAS_CHIONE_P5_240_WH_UnknownTech.webp"
+      ],
+      "short": "GAMDIAS CHIONE P5-240 WH 240mm ARGB White AIO Liquid CPU Cooler features a 2700 RPM pump paired with a copper cold plate (0.12mm microchannels), a 276 × 120 × 27mm white high-density aluminum radiator, white sleeved EPDM tubing, and two 120mm white hydraulic bearing PWM ARGB fans (400–2200 RPM, 81.81 CFM airflow, 3.15 mmH₂O static pressure, 11–34.91 dBA). Built in a clean all-white finish with hidden cable routing and a rotatable magnetic 3.4-inch 480×480 IPS LCD display customizable via ZEUS CAST software alongside 30 built-in lighting effects or 5V 3-pin motherboard ARGB sync, it includes universal mounting hardware for Intel LGA 2066/2011-v3/2011/1851/1700/1200/115X and AMD AM5/AM4/AM3+/AM3/AM2+/AM2/FM2+/FM2/FM1 sockets"
+    },
+    {
+      "id": "chione-e4-blck-360",
+      "name": "CHIONE E4-360 V2 AIO BLACK",
+      "brand": "GAMDIAS",
+      "category": "cooling",
+      "price": 102,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GAMDIAS_CHIONE_E4_360_V2_Black_Corrected.webp"
+      ],
+      "short": "GAMDIAS CHIONE E4-360 V2 360mm ARGB AIO Liquid CPU Cooler features a 2600 RPM PWM pump paired with a copper base plate and an upgraded fluid-routing system, a 397 × 120 × 27mm aluminum radiator, sleeved EPDM tubing, and three NOTUS 120mm hydraulic bearing PWM ARGB fans (400–2200 RPM, 81.81 CFM airflow, 3.15 mmH₂O static pressure, 11–34.91 dBA). Built with hidden cable routing and a dual infinity mirror water block featuring a real-time digital display for CPU temperature, temperature alarms, and fan RPM via ZEUS CAST software alongside 30 built-in lighting effects or 5V 3-pin motherboard ARGB sync, it includes universal mounting hardware for Intel LGA 1851/1700/1200/115X and AMD AM5/AM4/AM3 sockets."
+    },
+    {
+      "id": "chione-e4-white-360",
+      "name": "CHIONE E4-360 V2 AIO WHITE",
+      "brand": "GAMDIAS",
+      "category": "cooling",
+      "price": 108,
+      "old_price": 110,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GAMDIAS_CHIONE_E4_360_V2_White_UnknownTech.webp"
+      ],
+      "short": "GAMDIAS CHIONE E4-360 V2 WH 360mm ARGB White AIO Liquid CPU Cooler features a 2600 RPM PWM pump paired with a copper base plate and an upgraded fluid-routing system, a 397 × 120 × 27mm white aluminum radiator, white sleeved EPDM tubing, and three white NOTUS 120mm hydraulic bearing PWM ARGB fans (400–2200 RPM, 81.81 CFM airflow, 3.15 mmH₂O static pressure, 11–34.91 dBA). Built in a clean all-white finish with hidden cable routing and a dual infinity mirror water block featuring a real-time digital display for CPU temperature, temperature alarms, and fan RPM via ZEUS CAST software alongside 30 built-in lighting effects or 5V 3-pin motherboard ARGB sync, it includes universal mounting hardware for Intel LGA 1851/1700/1200/115X and AMD AM5/AM4/AM3 sockets."
     }
   ]
 }
