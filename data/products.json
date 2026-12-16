@@ -1744,6 +1744,45 @@
         "/assets/img/products/MONTECH_HyperFlow_Digital_360_White_UnknownTech.webp"
       ],
       "short": "MONTECH HyperFlow Digital 360 White AIO Liquid CPU Cooler features a 3100 RPM PWM pump (28 dBA) paired with a micro-skived copper cold plate, a 397 × 120 × 27mm 20-FPI white aluminum radiator with 400mm white braided tubing, and three pre-installed 28mm-thick 120mm white E28 Fluid Dynamic Bearing PWM ARGB fans (800–2200 RPM, 96.27 CFM airflow, 4.13 mmH₂O static pressure, 36.25 dBA). Built in a clean all-white finish with an integrated pump-top 7-segment digital display for real-time CPU or GPU temperature monitoring (°C/°F) alongside 5V 3-pin ARGB illumination and pre-applied thermal paste, it includes universal mounting hardware for Intel LGA 115X/1200/1700/1851/20XX and AMD AM3/AM4/AM5 sockets"
+    },
+    {
+      "id": "tryx-blck-360",
+      "name": "PANORAMA SE ARGB 360 WHITE",
+      "brand": "TRYX",
+      "category": "cooling",
+      "price": 264,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TRYX_Panorama_SE_ARGB_360_White_UnknownTech.webp"
+      ],
+      "short": "TRYX Panorama SE ARGB 360 White AIO Liquid CPU Cooler delivers up to 280W TDP cooling performance using an Asetek Adela pump (2800–3600 RPM), a 394 × 120 × 27mm white high-density aluminum radiator with 450mm reinforced tubing, and three pre-installed 120mm white ROTA Fluid Dynamic Bearing PWM ARGB Gen2 fans (500–1850 RPM, 66.09 CFM airflow, 1.8 mmAq static pressure, 27.86 dBA). Built in a clean all-white finish with a rotatable 6.67-inch 2K (2240×1080) 60Hz curved AMOLED display (372 PPI, 400 nits) powered by an onboard quad-core processor for 3D anamorphic visuals, split-screen media, and live hardware monitoring via TRYX KANALI software, it includes universal mounting hardware for Intel LGA 1851/1700/1200/115X and AMD AM5/AM4 sockets."
+    },
+    {
+      "id": "tryx-blck-360-pano",
+      "name": "PANORAMA SE ARGB 360 BLACK",
+      "brand": "TRYX",
+      "category": "cooling",
+      "price": 265,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/TRYX_Panorama_SE_ARGB_360_Black_UnknownTech.webp"
+      ],
+      "short": "TRYX Panorama SE ARGB 360 Black AIO Liquid CPU Cooler delivers up to 280W TDP cooling performance using an Asetek Adela pump (2800–3600 RPM), a 394 × 120 × 27mm black high-density aluminum radiator with 450mm reinforced tubing, and three pre-installed 120mm black ROTA Fluid Dynamic Bearing PWM ARGB Gen2 fans (500–1850 RPM, 66.09 CFM airflow, 1.8 mmAq static pressure, 27.86 dBA). Built in a sleek matte black finish with a rotatable 6.67-inch 2K (2240×1080) 60Hz curved AMOLED display (372 PPI, 400 nits) powered by an onboard quad-core processor for 3D anamorphic visuals, split-screen media, and live hardware monitoring via TRYX KANALI software, it includes universal mounting hardware for Intel LGA 1851/1700/1200/115X and AMD AM5/AM4 sockets."
+    },
+    {
+      "id": "chill-360-white-jungle",
+      "name": "CHILL ARC 360 AIO WHITE",
+      "brand": "JUNGLE LEOPARD",
+      "category": "cooling",
+      "price": 216,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Jungle_Leopard_Chill_Arc_360_White_UnknownTech.webp"
+      ],
+      "short": "Jungle Leopard Chill Arc 360mm White AIO Liquid CPU Cooler delivers up to 320W TDP cooling performance using a 2700 RPM pump (23 dBA) paired with a copper cold plate, a 394 × 120 × 27mm white aluminum radiator with 400mm tubing, and three 120mm white Hydrodynamic Bearing PWM ARGB infinity-mirror fans (800–2000 RPM, 165 CFM total airflow, 2.04 mmH₂O static pressure, 29 dBA). Built in a clean all-white finish with a magnetic 360°-rotatable 6.67-inch 2K (2400×1080) 60Hz curved AMOLED display supporting 3D anamorphic visuals, custom media (PNG/JPG/GIF/MP4/AVI), and live system telemetry via motherboard 9-pin USB 2.0 alongside 5V 3-pin ARGB sync, it includes universal mounting hardware for Intel LGA 1851/1700/115X and AMD AM5/AM4 sockets"
     }
   ]
 }
