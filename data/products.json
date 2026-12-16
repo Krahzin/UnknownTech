@@ -1783,6 +1783,32 @@
         "/assets/img/products/Jungle_Leopard_Chill_Arc_360_White_UnknownTech.webp"
       ],
       "short": "Jungle Leopard Chill Arc 360mm White AIO Liquid CPU Cooler delivers up to 320W TDP cooling performance using a 2700 RPM pump (23 dBA) paired with a copper cold plate, a 394 × 120 × 27mm white aluminum radiator with 400mm tubing, and three 120mm white Hydrodynamic Bearing PWM ARGB infinity-mirror fans (800–2000 RPM, 165 CFM total airflow, 2.04 mmH₂O static pressure, 29 dBA). Built in a clean all-white finish with a magnetic 360°-rotatable 6.67-inch 2K (2400×1080) 60Hz curved AMOLED display supporting 3D anamorphic visuals, custom media (PNG/JPG/GIF/MP4/AVI), and live system telemetry via motherboard 9-pin USB 2.0 alongside 5V 3-pin ARGB sync, it includes universal mounting hardware for Intel LGA 1851/1700/115X and AMD AM5/AM4 sockets"
+    },
+    {
+      "id": "ph-xt-v3blck",
+      "name": "XT V3 COMPACT MICRO-ATX BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Phanteks_XT_V3_Black_Final.webp"
+      ],
+      "short": "Phanteks XT V3 Compact Micro-ATX Gaming Case features panoramic front and side tempered-glass panels over a steel and ABS chassis (460 × 235 × 370 mm) supporting Micro-ATX, Mini-ITX, and rear-connect Micro-ATX motherboards with 4 expansion slots, 2× 2.5\" SSD and 1× 3.5\" HDD mounts, and a front I/O panel with USB-C 3.2 Gen 2×2 (20Gbps), USB 3.0, and a 3.5mm audio combo jack. Engineered for high-airflow compact builds, it accommodates up to seven 120mm fans (3 top, 3 bottom, 1 rear), a dedicated top 360mm radiator, graphics cards up to 430mm long (175mm wide) with an integrated anti-sag bracket, CPU air coolers up to 175mm tall, and ATX power supplies up to 150mm long"
+    },
+    {
+      "id": "ph-xt-v3-white",
+      "name": "XT V3 COMPACT MICRO ATX WHITE",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Phanteks_XT_V3_White_Final.webp"
+      ],
+      "short": "Phanteks XT V3 White Compact Micro-ATX Gaming Case features panoramic front and side tempered-glass panels over a clean all-white steel and ABS chassis (460 × 235 × 370 mm) supporting Micro-ATX, Mini-ITX, and rear-connect Micro-ATX motherboards with 4 expansion slots, 2× 2.5\" SSD and 1× 3.5\" HDD mounts, and a front I/O panel with USB-C 3.2 Gen 2×2 (20Gbps), USB 3.0, and a 3.5mm audio combo jack. Engineered for high-airflow compact builds, it accommodates up to seven 120mm fans (3 top, 3 bottom, 1 rear), a dedicated top 360mm radiator, graphics cards up to 430mm long (175mm wide) with an integrated anti-sag bracket, CPU air coolers up to 175mm tall, and ATX power supplies up to 150mm long"
     }
   ]
 }
