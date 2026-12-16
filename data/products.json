@@ -1519,6 +1519,47 @@
         "/assets/img/products/AUSEN_GT120_Water_UnknownTech.webp"
       ],
       "short": "AUSEN GT120 ARGB LCD 120mm AIO Liquid CPU Cooler delivers up to 230W TDP cooling performance using a compact 120mm radiator (154 × 120 × 27mm), a pre-filled sealed liquid loop with reinforced tubing, and one 120mm temperature-controlled ARGB fan running up to 1800 RPM. Built in a sleek black finish with an integrated pump-block LCD screen for real-time system monitoring and motherboard-syncable ARGB lighting, it includes universal mounting hardware for Intel LGA 1700/1200/115X/1366/2011/2066 and AMD AM4/AM5/AM3/AM2/FM2/FM1 sockets"
+    },
+    {
+      "id": "gamdi-aura-white",
+      "name": "AURA GL120 V2 120MM ARGB AIO WHITE",
+      "brand": "GAMDIAS",
+      "category": "cooling",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Gamdias_Aura_GL120_V2_White_UnknownTech.webp"
+      ],
+      "short": "GAMDIAS AURA GL120 V2 120mm ARGB AIO Liquid CPU Cooler features a 12-slot 10-pole pump motor (up to 2600 RPM) paired with a pure copper base plate, a 156 × 120 × 27mm aluminum radiator, sleeved EPDM tubing, and one 120mm hydraulic bearing PWM ARGB fan (800–1800 RPM, 73.6 CFM airflow, 2.12 mmH₂O static pressure, 33.8 dBA). Built with hidden cable routing and a fully rotatable brushed-plated pump head offering 30 built-in lighting effects or 5V 3-pin motherboard ARGB sync, it includes universal mounting hardware for Intel LGA 1851/1700/1200/115X/2011/2066 and AMD AM5/AM4/AM3/AM2/FM2/FM1 sockets."
+    },
+    {
+      "id": "pure-mon-blck-240",
+      "name": "PUREFLOW ARGB 240MM AIO BLACK",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 55,
+      "old_price": 60,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MONTECH_PureFlow_240_Black_Final.webp"
+      ],
+      "short": "MONTECH PureFlow ARGB 240 Black AIO Liquid CPU Cooler features a 3000 RPM PWM pump (≤28 dBA), a 277 × 120 × 27mm 20-FPI aluminum radiator with 400mm tubing, and a pre-installed 240 × 120 × 25mm unibody dual-fan Hydraulic Dynamic Bearing PWM ARGB module (800–1900 RPM, up to 72.5 CFM airflow, 2.65 mmH₂O static pressure, 34.5 dBA). Built in a sleek black finish with a removable magnetic orientation-adjustable ARGB pump cover and simplified single-frame cabling, it includes universal mounting hardware for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets."
+    },
+    {
+      "id": "mon-pure-240-white",
+      "name": "PUREFLOW ARGB 240MM AIO WHITE",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 55,
+      "old_price": 62,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MONTECH_PureFlow_240_White_UnknownTech.webp"
+      ],
+      "short": "MONTECH PureFlow ARGB 240 White AIO Liquid CPU Cooler features a 3000 RPM PWM pump (≤28 dBA), a 277 × 120 × 27mm 20-FPI aluminum radiator with 400mm tubing, and a pre-installed 240 × 120 × 25mm unibody dual-fan Hydraulic Dynamic Bearing PWM ARGB module (800–1900 RPM, up to 72.5 CFM airflow, 2.65 mmH₂O static pressure, 34.5 dBA). Built in a clean all-white finish with a removable magnetic orientation-adjustable ARGB pump cover and simplified single-frame cabling, it includes universal mounting hardware for Intel LGA 115X/1200/1700/1851 and AMD AM4/AM5 sockets."
     }
   ]
 }
