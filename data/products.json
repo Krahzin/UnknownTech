@@ -1705,6 +1705,45 @@
         "/assets/img/products/GAMDIAS_CHIONE_E4_360_V2_White_UnknownTech.webp"
       ],
       "short": "GAMDIAS CHIONE E4-360 V2 WH 360mm ARGB White AIO Liquid CPU Cooler features a 2600 RPM PWM pump paired with a copper base plate and an upgraded fluid-routing system, a 397 × 120 × 27mm white aluminum radiator, white sleeved EPDM tubing, and three white NOTUS 120mm hydraulic bearing PWM ARGB fans (400–2200 RPM, 81.81 CFM airflow, 3.15 mmH₂O static pressure, 11–34.91 dBA). Built in a clean all-white finish with hidden cable routing and a dual infinity mirror water block featuring a real-time digital display for CPU temperature, temperature alarms, and fan RPM via ZEUS CAST software alongside 30 built-in lighting effects or 5V 3-pin motherboard ARGB sync, it includes universal mounting hardware for Intel LGA 1851/1700/1200/115X and AMD AM5/AM4/AM3 sockets."
+    },
+    {
+      "id": "chione-white-360-screen",
+      "name": "CHIONE P5-360 AIO WHITE",
+      "brand": "GAMDIAS",
+      "category": "cooling",
+      "price": 111,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/GAMDIAS_CHIONE_P5_360_WH_UnknownTech.webp"
+      ],
+      "short": "GAMDIAS CHIONE P5-360 WH 360mm ARGB White AIO Liquid CPU Cooler features a 2700 RPM 12-slot 10-pole pump paired with a copper cold plate (0.12mm microflow channels), a 396 × 120 × 27mm white high-density aluminum radiator, white sleeved EPDM tubing, and three 120mm white NOTUS hydraulic bearing PWM ARGB fans (400–2200 RPM, 81.81 CFM airflow, 3.15 mmH₂O static pressure, 11–34.91 dBA). Built in a clean all-white finish with hidden cable routing and a rotatable magnetic 3.4-inch 480×480 IPS LCD display customizable via ZEUS CAST software alongside 30 built-in lighting effects or 5V 3-pin motherboard ARGB sync, it includes universal mounting hardware for Intel LGA 2066/2011-v3/2011/1851/1700/1200/115X and AMD AM5/AM4/AM3+/AM3/AM2+/AM2/FM2+/FM2/FM1 sockets."
+    },
+    {
+      "id": "mon-360-rt-blck",
+      "name": "HYPERFLOW DIGITAL 360MM AIO BLACK",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 118,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MONTECH_HyperFlow_Digital_360_Black_UnknownTech.webp"
+      ],
+      "short": "MONTECH HyperFlow Digital 360 Black AIO Liquid CPU Cooler features a 3100 RPM PWM pump (28 dBA) paired with a micro-skived copper cold plate, a 397 × 120 × 27mm 20-FPI aluminum radiator with 400mm braided tubing, and three pre-installed 28mm-thick 120mm E28 Fluid Dynamic Bearing PWM ARGB fans (800–2200 RPM, 96.27 CFM airflow, 4.13 mmH₂O static pressure, 36.25 dBA). Built in a sleek black finish with an integrated pump-top 7-segment digital display for real-time CPU or GPU temperature monitoring (°C/°F) alongside 5V 3-pin ARGB illumination and pre-applied thermal paste, it includes universal mounting hardware for Intel LGA 115X/1200/1700/1851/20XX and AMD AM3/AM4/AM5 sockets."
+    },
+    {
+      "id": "mon-hyper-360-white",
+      "name": "HYPERFLOW DIGITAL 360MM AIO WHITE",
+      "brand": "MONTECH",
+      "category": "cooling",
+      "price": 120,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MONTECH_HyperFlow_Digital_360_White_UnknownTech.webp"
+      ],
+      "short": "MONTECH HyperFlow Digital 360 White AIO Liquid CPU Cooler features a 3100 RPM PWM pump (28 dBA) paired with a micro-skived copper cold plate, a 397 × 120 × 27mm 20-FPI white aluminum radiator with 400mm white braided tubing, and three pre-installed 28mm-thick 120mm white E28 Fluid Dynamic Bearing PWM ARGB fans (800–2200 RPM, 96.27 CFM airflow, 4.13 mmH₂O static pressure, 36.25 dBA). Built in a clean all-white finish with an integrated pump-top 7-segment digital display for real-time CPU or GPU temperature monitoring (°C/°F) alongside 5V 3-pin ARGB illumination and pre-applied thermal paste, it includes universal mounting hardware for Intel LGA 115X/1200/1700/1851/20XX and AMD AM3/AM4/AM5 sockets"
     }
   ]
 }
