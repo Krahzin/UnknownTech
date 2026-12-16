@@ -1506,6 +1506,19 @@
         "/assets/img/products/UnknownTech_FROST_V1_SubZero.webp"
       ],
       "short": "- CPU: Intel Core i5-14400F\n- GPU: ASUS TUF Gaming RTX 3060 Ti 8GB – Triple Fan\n- Motherboard: H610M-E DDR4\n- RAM: Kingston FURY Beast 16GB DDR4 3200MHz CL16 – Dual Channel\n- Storage: Kingston PCIe Gen 4 NVMe SSD\n- Cooling: GAMDIAS AURA 360mm AIO Liquid Cooler\n- PSU: Segotep AN750W\n- Case: Phanteks XT V3 Black\n- Extras: Custom internal LCD display and sleeved cables"
+    },
+    {
+      "id": "austen-gt120-blck",
+      "name": "GT120 AIO Liquid Cooler",
+      "brand": "AUSEN",
+      "category": "cooling",
+      "price": 29,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/AUSEN_GT120_Water_UnknownTech.webp"
+      ],
+      "short": "AUSEN GT120 ARGB LCD 120mm AIO Liquid CPU Cooler delivers up to 230W TDP cooling performance using a compact 120mm radiator (154 × 120 × 27mm), a pre-filled sealed liquid loop with reinforced tubing, and one 120mm temperature-controlled ARGB fan running up to 1800 RPM. Built in a sleek black finish with an integrated pump-block LCD screen for real-time system monitoring and motherboard-syncable ARGB lighting, it includes universal mounting hardware for Intel LGA 1700/1200/115X/1366/2011/2066 and AMD AM4/AM5/AM3/AM2/FM2/FM1 sockets"
     }
   ]
 }
