@@ -370,7 +370,8 @@
   window.UT.t = t;
   window.UT.money = function (n) {
     var num = Number(n) || 0;
-    return "$" + num.toLocaleString("en-US", { maximumFractionDigits: 0 });
+    var digits = Number.isInteger(num) ? 0 : 2;
+    return "$" + num.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
   };
   window.UT.i18n = {
     init: init,
