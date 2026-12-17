@@ -2889,6 +2889,2047 @@
         "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_5k_xg27jcg.webp"
       ],
       "short": "The ASUS ROG Strix 5K XG27JCG uses a 27-inch Fast IPS panel with two modes: 5120 × 2880 at up to 180 Hz overclocked for detail, or 2560 × 1440 at up to 330 Hz for competitive play.\n\nConnections include DisplayPort 1.4 DSC, two HDMI 2.1 ports, USB-C with 15 W power delivery and a USB-A hub. The adjustable stand and dual display modes let it serve both detail work and high-refresh gaming."
+    },
+    {
+      "id": "mouse-mouschi-pop-wireless-m2-black",
+      "name": "POP Wireless M2 (Black)",
+      "brand": "Mouschi",
+      "category": "mouse",
+      "price": 5.5,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_001.webp"
+      ],
+      "short": "The Mouschi POP Wireless M2 connects over 2.4 GHz through a nano USB receiver rated for up to 10 m. It pairs an optical sensor with quiet switches and a scroll wheel for everyday use."
+    },
+    {
+      "id": "mouse-jeqang-jw-209-black",
+      "name": "JW-209 (Black)",
+      "brand": "JEQANG",
+      "category": "mouse",
+      "price": 6,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_002.webp"
+      ],
+      "short": "The JEQANG JW-209 is a battery-powered 2.4 GHz optical mouse with 800–1200 DPI tracking. Its USB receiver is rated for up to 10 m, and the compact shell is designed for everyday desktop and laptop use."
+    },
+    {
+      "id": "mouse-logitech-m90-black",
+      "name": "M90 (Black)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 7,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_003.webp"
+      ],
+      "short": "The Logitech M90 is a wired USB mouse with optical tracking and a simple three-button layout. Its full-size symmetrical shell works in either hand and connects without batteries."
+    },
+    {
+      "id": "mouse-a4tech-op-720-black",
+      "name": "OP-720 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 8,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_004.webp"
+      ],
+      "short": "The A4Tech OP-720 is a wired USB mouse with a 1200 DPI optical sensor and three buttons. Its symmetrical shape, dust-resistant wheel and 1.5 m cable are suited to everyday desktop work."
+    },
+    {
+      "id": "mouse-a4tech-op-330-black",
+      "name": "OP-330 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 8,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_005.webp"
+      ],
+      "short": "The A4Tech OP-330 is a wired USB optical mouse with 1200 DPI tracking, three buttons and a 1.5 m cable. The symmetrical shell and wide wheel suit everyday left- or right-handed use."
+    },
+    {
+      "id": "mouse-a4tech-op-330s-black",
+      "name": "OP-330S (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 8,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_006.webp"
+      ],
+      "short": "The A4Tech OP-330S is a wired USB mouse with quiet clicks, a 1200 DPI optical sensor and three buttons. Its symmetrical body and wide wheel support comfortable everyday use."
+    },
+    {
+      "id": "mouse-a4tech-op-720s-black",
+      "name": "OP-720S (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 8,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_007.webp"
+      ],
+      "short": "The A4Tech OP-720S has silent clicks, a 1200 DPI optical sensor and a symmetrical three-button body. The listed USB variant has a dust-resistant scroll wheel and a 1.5 m cable."
+    },
+    {
+      "id": "mouse-aoc-ms320-black",
+      "name": "MS320 (Black)",
+      "brand": "AOC",
+      "category": "mouse",
+      "price": 8,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_008.webp"
+      ],
+      "short": "The AOC MS320 is a black wireless mouse for everyday navigation. Its compact body has left and right buttons and a central scroll wheel."
+    },
+    {
+      "id": "mouse-domei-ms9922-v1-0-black",
+      "name": "MS9922 V1.0 (Black)",
+      "brand": "DOMEI",
+      "category": "mouse",
+      "price": 8,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_009.webp"
+      ],
+      "short": "The DOMEI MS9922 V1.0 uses a 2.4 GHz wireless link and an optical sensor. The black shell features a central scroll wheel and a compact profile for everyday work."
+    },
+    {
+      "id": "mouse-gamdias-aura-gs3-black",
+      "name": "AURA GS3 (Black)",
+      "brand": "GAMDIAS",
+      "category": "mouse",
+      "price": 8,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_010.webp"
+      ],
+      "short": "The GAMDIAS AURA GS3 is a wired USB-A gaming mouse with an adjustable optical sensor rated up to 3600 DPI. Its six programmable buttons and seven-color breathing lighting offer control and visibility."
+    },
+    {
+      "id": "mouse-meetion-r546-dark-gray",
+      "name": "R546 (Dark Gray)",
+      "brand": "Meetion",
+      "category": "mouse",
+      "price": 9,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_011.webp"
+      ],
+      "short": "The Meetion R546 is a 2.4 GHz wireless optical mouse with silent switches and 800, 1200 and 1600 DPI levels. Its symmetrical 55 g body uses smart sleep and has a wireless rating of up to 10 m."
+    },
+    {
+      "id": "mouse-a4tech-op-620d-black",
+      "name": "OP-620D (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 8.5,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_012.webp"
+      ],
+      "short": "The A4Tech OP-620D is a wired USB optical mouse with 1200 DPI tracking. Its four-button layout includes a dedicated double-click button and a central scroll wheel."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fm12-black",
+      "name": "Fstyler FM12 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 9,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_013.webp"
+      ],
+      "short": "The black A4Tech Fstyler FM12 connects via USB and uses a 1200 DPI optical sensor. Its compact symmetrical body has a central scroll wheel and works without batteries."
+    },
+    {
+      "id": "mouse-promate-clix-8-black",
+      "name": "Clix-8 (Black)",
+      "brand": "Promate",
+      "category": "mouse",
+      "price": 9,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_014.webp"
+      ],
+      "short": "The Promate Clix-8 connects through a 2.4 GHz nano USB receiver and has switchable 800, 1200 and 1600 DPI optical tracking. Its compact contoured shell takes two AAA batteries and is rated for up to 10 m of wireless range."
+    },
+    {
+      "id": "mouse-mouschi-elegant-matte-black",
+      "name": "Elegant (Matte Black)",
+      "brand": "Mouschi",
+      "category": "mouse",
+      "price": 10,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_015.webp"
+      ],
+      "short": "The Mouschi Elegant is a slim 2.4 GHz mouse with an included USB dongle and three adjustable sensitivity levels. Its matte black body and quiet buttons suit shared workspaces or a travel bag."
+    },
+    {
+      "id": "mouse-logitech-m170-black-gray",
+      "name": "M170 (Black / Gray)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 11,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_016.webp"
+      ],
+      "short": "The Logitech M170 connects via a 2.4 GHz USB receiver and uses optical tracking for everyday work. Its compact ambidextrous shell travels easily and runs up to 12 months on one AA battery, depending on use."
+    },
+    {
+      "id": "mouse-logitech-m171-gray-black",
+      "name": "M171 (Gray / Black)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_017.webp"
+      ],
+      "short": "The Logitech M171 is a compact 2.4 GHz wireless mouse with a nano USB receiver and 1000 DPI optical tracking. Its ambidextrous shell suits either hand, and battery life is rated up to 12 months depending on use."
+    },
+    {
+      "id": "mouse-logitech-m185-swift-gray",
+      "name": "M185 (Swift Gray)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_018.webp"
+      ],
+      "short": "The Logitech M185 connects through a 2.4 GHz nano USB receiver and tracks at 1000 DPI. Its compact symmetrical shell can be used left- or right-handed and provides up to one year of battery life depending on use."
+    },
+    {
+      "id": "mouse-mouschi-shade-black",
+      "name": "Shade (Black)",
+      "brand": "Mouschi",
+      "category": "mouse",
+      "price": 11,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_019.webp"
+      ],
+      "short": "The Mouschi Shade is a wired gaming mouse with adjustable sensitivity up to 12,000 DPI and programmable buttons. Its 64 g shell has RGB lighting and a 1.8 m braided cable."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fm10s-black",
+      "name": "Fstyler FM10S (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_020.webp"
+      ],
+      "short": "The A4Tech Fstyler FM10S is a wired USB optical mouse rated up to 1600 DPI. Silent clicks, a four-way scroll wheel and gesture shortcuts suit everyday work."
+    },
+    {
+      "id": "mouse-gamdias-zeus-e4-black",
+      "name": "ZEUS E4 (Black)",
+      "brand": "GAMDIAS",
+      "category": "mouse",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_021.webp"
+      ],
+      "short": "The GAMDIAS ZEUS E4 is a wired gaming mouse with a 7200 DPI optical sensor and seven programmable buttons. RGB lighting and configurable controls let you personalize the setup through the supported software."
+    },
+    {
+      "id": "mouse-genius-gx-gaming-scorpion-m300-black",
+      "name": "GX Gaming Scorpion M300 (Black)",
+      "brand": "Genius",
+      "category": "mouse",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_022.webp"
+      ],
+      "short": "The Genius Scorpion M300 is a wired USB gaming mouse with four buttons and optical sensitivity presets from 800 to 2400 DPI. Its right-handed shell includes a thumb rest and seven-color lighting."
+    },
+    {
+      "id": "mouse-lenovo-n220-black",
+      "name": "N220 (Black)",
+      "brand": "Lenovo",
+      "category": "mouse",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_023.webp"
+      ],
+      "short": "The black Lenovo N220 connects over 2.4 GHz and uses a 1600 DPI optical sensor. Quiet buttons and a lightweight matte shell make it a compact choice for everyday use."
+    },
+    {
+      "id": "mouse-lenovo-mg51-black",
+      "name": "MG51 (Black)",
+      "brand": "Lenovo",
+      "category": "mouse",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_024.webp"
+      ],
+      "short": "The Lenovo MG51 is a 2.4 GHz wireless office mouse with 1200 DPI optical tracking and a quiet-click design. Its compact black body uses an AA battery and is rated at 55 g by the supplier."
+    },
+    {
+      "id": "mouse-marvo-prism-40-m413-clear-transparent",
+      "name": "Prism 40 M413 (Clear / Transparent)",
+      "brand": "Marvo",
+      "category": "mouse",
+      "price": 13,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_025.webp"
+      ],
+      "short": "The Marvo Prism 40 is a wired gaming mouse with a clear shell, RGB illumination and six controls. Its optical tracking reaches 7,200 DPI at a 125 Hz polling rate."
+    },
+    {
+      "id": "mouse-a4tech-g3-200n-black",
+      "name": "G3-200N (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 13,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_026.webp"
+      ],
+      "short": "The A4Tech G3-200N pairs a 2.4 GHz USB nano receiver with a 1,200 DPI optical sensor. Its three-button layout and scroll wheel keep everyday navigation simple."
+    },
+    {
+      "id": "mouse-a4tech-g3-330ns-black",
+      "name": "G3-330NS (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 13,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_027.webp"
+      ],
+      "short": "The A4Tech G3-330NS uses quiet-click switches and a 1,200 DPI optical sensor with a 125 Hz report rate. It connects through a 2.4 GHz USB nano receiver, with a claimed range up to 15 m."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fg10-black-grey",
+      "name": "Fstyler FG10 (Black/Grey)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_028.webp"
+      ],
+      "short": "The A4Tech Fstyler FG10 is a 2.4 GHz wireless optical mouse with up to 2,000 DPI. Its USB nano receiver and automatic power-saving mode make it easy to use at a desk or on the go."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fg12-black",
+      "name": "Fstyler FG12 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_029.webp"
+      ],
+      "short": "The A4Tech Fstyler FG12 is a symmetrical three-button mouse with 1,200 DPI optical tracking. It pairs over 2.4 GHz using a compact USB nano receiver."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fg15-black",
+      "name": "Fstyler FG15 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_030.webp"
+      ],
+      "short": "The A4Tech Fstyler FG15 connects by a 2.4 GHz USB nano receiver and tracks at 1,200 DPI. It has three buttons, a 125 Hz report rate and runs on AA power."
+    },
+    {
+      "id": "mouse-a4tech-g3-760n-black",
+      "name": "G3-760N (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_031.webp"
+      ],
+      "short": "The A4Tech G3-760N is a symmetrical 2.4 GHz wireless 1,200 DPI optical mouse with a compact USB receiver and a claimed 15 m maximum range. It includes automatic power saving and supports configurable gesture shortcuts."
+    },
+    {
+      "id": "mouse-genius-gx-gaming-ammox-x1-600-black",
+      "name": "GX Gaming Ammox X1-600 (Black)",
+      "brand": "Genius",
+      "category": "mouse",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_032.webp"
+      ],
+      "short": "The Genius GX Gaming Ammox X1-600 is a wired USB gaming mouse with five sensitivity steps spanning 400 to 3,200 DPI. Its seven-color lighting includes a breathing effect."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fg50-plus-black-grey",
+      "name": "Fstyler FG50 Plus (Black/Grey)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_033.webp"
+      ],
+      "short": "The A4Tech Fstyler FG50 Plus pairs 2.4 GHz wireless with an optical sensor rated up to 3,200 DPI. It offers seven buttons, a four-way scroll wheel and configurable gesture shortcuts."
+    },
+    {
+      "id": "mouse-akko-cat-theme-mouse-orange-kate",
+      "name": "Cat Theme Mouse Orange KATE",
+      "brand": "Akko",
+      "category": "mouse",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_034.webp"
+      ],
+      "short": "The Akko Orange KATE is a cat-themed wireless optical mouse with 1,600 DPI tracking. It connects via Bluetooth 3.0, Bluetooth 5.0 or the included 2.4 GHz receiver."
+    },
+    {
+      "id": "mouse-mouschi-phantom-black",
+      "name": "Phantom (Black)",
+      "brand": "Mouschi",
+      "category": "mouse",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_035.webp"
+      ],
+      "short": "The Mouschi Phantom is a wired gaming mouse with adjustable sensitivity up to 12,800 DPI and 11 programmable buttons. It has a thumb rest, RGB lighting with 13 modes and a 1.8 m braided cable."
+    },
+    {
+      "id": "mouse-ugreen-45012-wireless-ergonomic-mouse-jet-black",
+      "name": "45012 Wireless Ergonomic Mouse (Jet Black)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_036.webp"
+      ],
+      "short": "The UGREEN 45012 connects over Bluetooth 5.0 or with a 2.4 GHz receiver for switching between two devices. It has five buttons, quieter clicks and adjustable tracking from 800 to 4,000 DPI."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fb12-black",
+      "name": "Fstyler FB12 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_037.webp"
+      ],
+      "short": "The A4Tech Fstyler FB12 supports Bluetooth and 2.4 GHz wireless through its USB receiver. Its compact 1,200 DPI optical design provides a simple three-button layout for everyday navigation."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fg35-bronze",
+      "name": "Fstyler FG35 (Bronze)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_038.webp"
+      ],
+      "short": "The A4Tech Fstyler FG35 is a wireless optical mouse with adjustable sensitivity up to 2,000 DPI. Its 2.4 GHz USB nano receiver and side buttons provide convenient everyday navigation."
+    },
+    {
+      "id": "mouse-genius-scorpion-m700-black",
+      "name": "Scorpion M700 (Black)",
+      "brand": "Genius",
+      "category": "mouse",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_039.webp"
+      ],
+      "short": "The Genius Scorpion M700 is a wired USB gaming mouse with six DPI settings from 800 to 7,200 DPI. It includes six configurable buttons, RGB lighting and a 1.8 m braided cable."
+    },
+    {
+      "id": "mouse-hp-professor-se-black",
+      "name": "Professor SE (Black)",
+      "brand": "HP",
+      "category": "mouse",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_040.webp"
+      ],
+      "short": "The HP Professor SE is a compact black wireless optical mouse with two connection modes. Its contoured shape is designed for everyday laptop and desktop use."
+    },
+    {
+      "id": "mouse-hp-professor-se-white",
+      "name": "Professor SE (White)",
+      "brand": "HP",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_041.webp"
+      ],
+      "short": "The HP Professor SE is a compact white wireless optical mouse with two connection modes. Its contoured shape is designed for everyday laptop and desktop use."
+    },
+    {
+      "id": "mouse-logitech-m221-silent-rose-pink",
+      "name": "M221 Silent (Rose Pink)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_042.webp"
+      ],
+      "short": "The Logitech M221 Silent combines 1,000 DPI optical tracking with quieter clicks in a compact, ambidextrous shape. It connects via a 2.4 GHz USB receiver and is rated for up to 18 months on one AA battery."
+    },
+    {
+      "id": "mouse-logitech-m221-silent-blue",
+      "name": "M221 Silent (Blue)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_043.webp"
+      ],
+      "short": "The Logitech M221 Silent combines 1,000 DPI optical tracking with quieter clicks in a compact, ambidextrous shape. It connects via a 2.4 GHz USB receiver and is rated for up to 18 months on one AA battery."
+    },
+    {
+      "id": "mouse-logitech-m221-silent-off-white",
+      "name": "M221 Silent (Off-White)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_044.webp"
+      ],
+      "short": "The Logitech M221 Silent combines 1,000 DPI optical tracking with quieter clicks in a compact, ambidextrous shape. It connects via a 2.4 GHz USB receiver and is rated for up to 18 months on one AA battery."
+    },
+    {
+      "id": "mouse-logitech-m221-silent-green",
+      "name": "M221 Silent (Green)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_045.webp"
+      ],
+      "short": "The Logitech M221 Silent combines 1,000 DPI optical tracking with quieter clicks in a compact, ambidextrous shape. It connects via a 2.4 GHz USB receiver and is rated for up to 18 months on one AA battery."
+    },
+    {
+      "id": "mouse-logitech-m235-grey",
+      "name": "M235 (Grey)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_046.webp"
+      ],
+      "short": "The Logitech M235 is a compact 2.4 GHz wireless mouse with 1,000 DPI optical tracking and a USB nano receiver. The contoured body works in either hand, and the AA battery is rated for up to 12 months."
+    },
+    {
+      "id": "mouse-ugreen-mu006-90545-black",
+      "name": "MU006 (90545) (Black)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_047.webp"
+      ],
+      "short": "The UGREEN MU006 is a 2.4 GHz wireless optical mouse with six buttons and five sensitivity levels reaching 4,000 DPI. Its quiet switches and USB nano receiver suit shared workspaces."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fg16c-air2-black",
+      "name": "Fstyler FG16C Air2 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_048.webp"
+      ],
+      "short": "The A4Tech Fstyler FG16C Air2 switches between normal desktop pointing and handheld air controls. It connects over 2.4 GHz and offers four DPI levels up to 2,000 for desk use."
+    },
+    {
+      "id": "mouse-a4tech-g7-810-air2-black",
+      "name": "G7-810 Air2 (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_049.webp"
+      ],
+      "short": "The A4Tech G7-810 Air2 combines desktop optical pointing with a handheld air mode for controls away from the desk. It uses a 2.4 GHz connection and offers four sensitivity levels up to 2,000 DPI."
+    },
+    {
+      "id": "mouse-fantech-crypto-vx7-black",
+      "name": "Crypto VX7 (Black)",
+      "brand": "Fantech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_050.webp"
+      ],
+      "short": "The Fantech Crypto VX7 is a wired gaming mouse with adjustable sensitivity up to 8,000 DPI. It offers programmable controls and built-in lighting."
+    },
+    {
+      "id": "mouse-fantech-kanata-s-vx9s-black",
+      "name": "Kanata S VX9S (Black)",
+      "brand": "Fantech",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_051.webp"
+      ],
+      "short": "The Fantech Kanata S VX9S is a wired RGB gaming mouse with an A725F optical sensor adjustable from 400 to 7,200 DPI. Its Huano switches are rated for 10 million clicks."
+    },
+    {
+      "id": "mouse-fantech-kanata-s-vx9s-white",
+      "name": "KANATA S VX9S (White)",
+      "brand": "Fantech",
+      "category": "mouse",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_052.webp"
+      ],
+      "short": "The KANATA S VX9S is a wired gaming mouse with adjustable sensitivity up to 7,200 DPI. It combines Huano switches with RGB lighting."
+    },
+    {
+      "id": "mouse-gamdias-zeus-m5-black",
+      "name": "ZEUS M5 (Black)",
+      "brand": "GAMDIAS",
+      "category": "mouse",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_053.webp"
+      ],
+      "short": "The ZEUS M5 is a wired RGB gaming mouse with sensitivity up to 12,800 DPI. Its seven buttons offer shortcuts for gaming and everyday use."
+    },
+    {
+      "id": "mouse-ugreen-65773-silver-grey",
+      "name": "65773 (Silver Grey)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_054.webp"
+      ],
+      "short": "This silent wireless mouse offers Bluetooth 5.4 and 2.4 GHz connectivity. Its optical sensor supports sensitivity up to 1,600 DPI."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fg45cs-air2-stone-grey",
+      "name": "Fstyler FG45CS Air2 (Stone Grey)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_055.webp"
+      ],
+      "short": "This 2.4 GHz wireless mouse supports regular desk use and Air2 gesture controls. It has quiet clicks, two thumb buttons and four sensitivity levels up to 2,000 DPI."
+    },
+    {
+      "id": "mouse-logitech-m330-silent-plus-grey",
+      "name": "M330 Silent Plus (Grey)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_056.webp"
+      ],
+      "short": "The M330 Silent Plus pairs quiet clicks with a contoured right-handed shape. It connects through a 2.4 GHz USB receiver for simple desktop or laptop use."
+    },
+    {
+      "id": "mouse-logitech-m330-silent-plus-black",
+      "name": "M330 Silent Plus (Black)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_057.webp"
+      ],
+      "short": "The M330 Silent Plus uses a 1,000 DPI optical sensor and quiet clicks in a right-handed shell. A compact 2.4 GHz USB receiver provides the wireless connection."
+    },
+    {
+      "id": "mouse-mouschi-specter-black",
+      "name": "Specter (Black)",
+      "brand": "Mouschi",
+      "category": "mouse",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_058.webp"
+      ],
+      "short": "The Specter is a 56 g gaming mouse with sensitivity up to 12,000 DPI. It offers wired, 2.4 GHz and Bluetooth modes, with programmable buttons and a rechargeable 600 mAh battery."
+    },
+    {
+      "id": "mouse-ugreen-mu001-90373-grey",
+      "name": "MU001 90373 (Grey)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_059.webp"
+      ],
+      "short": "The MU001 is a slim wireless mouse with quiet clicks and adjustable tracking up to 4,000 DPI. It connects over 2.4 GHz through its USB receiver."
+    },
+    {
+      "id": "mouse-a4tech-fstyler-fb10cs-black",
+      "name": "Fstyler FB10CS (Black)",
+      "brand": "A4Tech",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_060.webp"
+      ],
+      "short": "The Fstyler FB10CS is a quiet-click wireless mouse with Bluetooth and 2.4 GHz receiver modes. It offers adjustable sensitivity for switching between everyday tasks."
+    },
+    {
+      "id": "mouse-akko-capybara-wireless-mouse-brown",
+      "name": "Capybara Wireless Mouse (Brown)",
+      "brand": "Akko",
+      "category": "mouse",
+      "price": 20,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_061.webp"
+      ],
+      "short": "Akko's Capybara mouse pairs a brown character design with a 1,200 DPI optical sensor. It runs on an AA battery and supports Bluetooth 3.0, Bluetooth 5.0 and 2.4 GHz connections."
+    },
+    {
+      "id": "mouse-akko-fortune-cat-wireless-mouse-cream-white-orange",
+      "name": "Fortune Cat Wireless Mouse (Cream White / Orange)",
+      "brand": "Akko",
+      "category": "mouse",
+      "price": 20,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_062.webp"
+      ],
+      "short": "Akko's Fortune Cat mouse has a playful character design and 1,200 DPI default sensitivity. It supports 2.4 GHz wireless as well as Bluetooth 3.0 and 5.0."
+    },
+    {
+      "id": "mouse-logitech-g-g102-lightsync-black",
+      "name": "G102 LIGHTSYNC (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_063.webp"
+      ],
+      "short": "The G102 LIGHTSYNC is a wired gaming mouse with an optical sensor adjustable up to 8,000 DPI. G HUB lets you configure its six buttons and RGB lighting."
+    },
+    {
+      "id": "mouse-marvo-m360-black",
+      "name": "M360 (Black)",
+      "brand": "Marvo",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_064.webp"
+      ],
+      "short": "The M360 is a wired ARGB gaming mouse with sensitivity up to 12,000 DPI. It has eight controls, seven lighting modes and a 1.5 m cable."
+    },
+    {
+      "id": "mouse-ugreen-mu001-90372-black",
+      "name": "MU001 90372 (Black)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_065.webp"
+      ],
+      "short": "The MU001 combines a slim shape and quiet buttons with up to 4,000 DPI sensitivity. Its USB receiver links the mouse over 2.4 GHz."
+    },
+    {
+      "id": "mouse-logitech-g-g102-lightsync-white",
+      "name": "G102 LIGHTSYNC (White)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_066.webp"
+      ],
+      "short": "The G102 LIGHTSYNC is a white wired gaming mouse with adjustable tracking up to 8,000 DPI. It has six programmable buttons and RGB lighting configurable through G HUB."
+    },
+    {
+      "id": "mouse-logitech-g-g102-lightsync-blue",
+      "name": "G102 LIGHTSYNC (Blue)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_067.webp"
+      ],
+      "short": "The blue G102 LIGHTSYNC is a wired gaming mouse with adjustable tracking up to 8,000 DPI. It offers six programmable buttons and LIGHTSYNC lighting through G HUB."
+    },
+    {
+      "id": "mouse-logitech-g-g102-lightsync-lilac",
+      "name": "G102 LIGHTSYNC (Lilac)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_068.webp"
+      ],
+      "short": "The lilac G102 LIGHTSYNC combines USB connectivity with an optical sensor adjustable up to 8,000 DPI. Personalize the six programmable buttons and RGB lighting through G HUB."
+    },
+    {
+      "id": "mouse-bloody-es7-black",
+      "name": "ES7 (Black)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_069.webp"
+      ],
+      "short": "The ES7 is a wired RGB gaming mouse with a PixArt optical sensor and five sensitivity levels up to 6,000 CPI. Its customizable M button and Bloody software let you tailor the controls."
+    },
+    {
+      "id": "mouse-micropack-mp-v01w-grey",
+      "name": "MP-V01W (Grey)",
+      "brand": "Micropack",
+      "category": "mouse",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_070.webp"
+      ],
+      "short": "The MP-V01W is an ergonomic wireless mouse with a USB-A receiver and six buttons. Switch its optical sensor between 1,000, 1,200 and 1,600 CPI."
+    },
+    {
+      "id": "mouse-vxe-dragonfly-r1-se-black",
+      "name": "Dragonfly R1 SE+ (Black)",
+      "brand": "VXE",
+      "category": "mouse",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_071.webp"
+      ],
+      "short": "The Dragonfly R1 SE+ is a 55 g gaming mouse with a PAW3395 SE optical sensor and sensitivity up to 18,000 DPI. It supports Bluetooth, 2.4 GHz and wired USB operation."
+    },
+    {
+      "id": "mouse-logitech-pebble-m350-graphite",
+      "name": "Pebble M350 (Graphite)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 23,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_072.webp"
+      ],
+      "short": "The Pebble M350 is a slim mouse with quiet clicks and a portable profile. Connect it by Bluetooth or the included 2.4 GHz USB receiver."
+    },
+    {
+      "id": "mouse-razer-deathadder-essential-black",
+      "name": "DeathAdder Essential (Black)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_073.webp"
+      ],
+      "short": "The DeathAdder Essential combines a right-handed shape with a 6,400 DPI optical sensor. This wired model has five programmable buttons and mechanical switches rated for up to ten million clicks."
+    },
+    {
+      "id": "mouse-bloody-v7m-black",
+      "name": "V7M (Black)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 23,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_074.webp"
+      ],
+      "short": "The Bloody V7M is a wired gaming mouse with adjustable sensitivity. Its sculpted shell and side buttons offer a more structured grip and extra controls."
+    },
+    {
+      "id": "mouse-bloody-v8m-black",
+      "name": "V8M (Black)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 23,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_075.webp"
+      ],
+      "short": "The Bloody V8M is a wired gaming mouse with sensitivity up to 6,000 CPI and a polling rate up to 1,000 Hz. It uses a braided cable and metal X’Glide feet."
+    },
+    {
+      "id": "mouse-razer-deathadder-essential-white",
+      "name": "DeathAdder Essential (White)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 24,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_076.webp"
+      ],
+      "short": "The white DeathAdder Essential is a wired gaming mouse with a 6,400 DPI optical sensor and a right-handed shape. It offers five programmable buttons with mechanical switches."
+    },
+    {
+      "id": "mouse-genius-scorpion-m8250-white",
+      "name": "Scorpion M8250 (White)",
+      "brand": "Genius",
+      "category": "mouse",
+      "price": 25,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_077.webp"
+      ],
+      "short": "The Scorpion M8250 offers Bluetooth 5.0 and 2.4 GHz wireless modes with adjustable sensitivity up to 3,200 DPI. Its RGB lighting, rechargeable battery and USB-C charging suit both gaming and everyday use."
+    },
+    {
+      "id": "mouse-a4tech-bloody-a90-light-strike-black",
+      "name": "A90 Light Strike (Black)",
+      "brand": "A4Tech Bloody",
+      "category": "mouse",
+      "price": 25,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_078.webp"
+      ],
+      "short": "The Bloody A90 is a wired optical gaming mouse with Light Strike optical switches. Its shell has illuminated accents and dedicated controls for changing in-game settings."
+    },
+    {
+      "id": "mouse-promate-flixi-black",
+      "name": "Flixi (Black)",
+      "brand": "Promate",
+      "category": "mouse",
+      "price": 25,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_079.webp"
+      ],
+      "short": "The Promate Flixi offers Bluetooth and 2.4 GHz wireless connections in a six-button mouse with quiet clicks. It offers three DPI settings up to 1,600 and a rechargeable 500 mAh battery."
+    },
+    {
+      "id": "mouse-promate-blix-3m-black",
+      "name": "Blix-3M (Black)",
+      "brand": "Promate",
+      "category": "mouse",
+      "price": 26,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_080.webp"
+      ],
+      "short": "The Promate Blix-3M can switch among three devices using Bluetooth or its 2.4 GHz receiver. It has quiet clicks, adjustable sensitivity up to 1,600 DPI, an OLED status display, and USB-C charging."
+    },
+    {
+      "id": "mouse-bloody-w72-ultra-black",
+      "name": "W72 Ultra (Black)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 27,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_081.webp"
+      ],
+      "short": "The Bloody W72 Ultra is a 62 g wired gaming mouse with an Alpha 20K sensor and a report rate up to 2,000 Hz. Its lift-off distance can be adjusted to suit different mouse pads and play styles."
+    },
+    {
+      "id": "mouse-bloody-l65-max-white",
+      "name": "L65 Max (White)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 29,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_082.webp"
+      ],
+      "short": "The white Bloody L65 Max has a perforated shell and a BC3332-A optical sensor adjustable to 12,000 CPI. It connects over USB and supports up to a 2,000 Hz report rate."
+    },
+    {
+      "id": "mouse-bloody-v8m-max-black",
+      "name": "V8M Max (Black)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 29,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_083.webp"
+      ],
+      "short": "The Bloody V8M Max is a wired optical gaming mouse with sensitivity up to 12,000 CPI. It has RGB lighting and user-configurable macro controls."
+    },
+    {
+      "id": "mouse-asus-rog-harpe-mini-core-black",
+      "name": "Harpe Mini Core (Black)",
+      "brand": "ASUS ROG",
+      "category": "mouse",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_084.webp"
+      ],
+      "short": "The ROG Harpe Mini Core is a 52 g wired gaming mouse with a 12,000 DPI optical sensor and 1,000 Hz polling. Push-fit sockets allow compatible switches to be replaced, and PTFE feet provide a low-friction glide."
+    },
+    {
+      "id": "mouse-atk-vxe-dragonfly-r1-black",
+      "name": "Dragonfly R1 (Black)",
+      "brand": "ATK VXE",
+      "category": "mouse",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_085.webp"
+      ],
+      "short": "The black VXE Dragonfly R1 is a lightweight gaming mouse that connects by cable or wirelessly. Its small symmetrical shell is shaped for fingertip and claw grips."
+    },
+    {
+      "id": "mouse-bloody-renegade-w63-max-black",
+      "name": "Renegade W63 Max (Black)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_086.webp"
+      ],
+      "short": "The Bloody W63 Max uses a BC3332-A sensor with sensitivity up to 12,000 CPI. It supports a 2,000 Hz report rate, adjustable lift-off distance and onboard macro storage."
+    },
+    {
+      "id": "mouse-hyperx-pulsefire-core-black",
+      "name": "Pulsefire Core (Black)",
+      "brand": "HyperX",
+      "category": "mouse",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_087.webp"
+      ],
+      "short": "The wired HyperX Pulsefire Core uses a PixArt 3327 optical sensor that goes up to 6,200 DPI. Seven programmable buttons and RGB lighting can be configured through HyperX NGENUITY."
+    },
+    {
+      "id": "mouse-ugreen-fun-mu102-blue",
+      "name": "FUN+ MU102 (Blue)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_088.webp"
+      ],
+      "short": "The UGREEN FUN+ MU102 pairs over Bluetooth or its 2.4 GHz USB receiver and uses quiet-click switches. It offers adjustable tracking up to 4,000 DPI."
+    },
+    {
+      "id": "mouse-logitech-g-g502-hero-black",
+      "name": "G502 HERO (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_089.webp"
+      ],
+      "short": "The wired Logitech G502 HERO uses the HERO 25K sensor and provides 11 programmable buttons. Its adjustable weight system, onboard profiles and dual-mode scroll wheel let users tailor how it feels and works."
+    },
+    {
+      "id": "mouse-meetion-poseidon-g3360-pro-black",
+      "name": "Poseidon G3360 Pro (Black)",
+      "brand": "Meetion",
+      "category": "mouse",
+      "price": 33,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_090.webp"
+      ],
+      "short": "The Meetion Poseidon G3360 Pro is a six-button wired gaming mouse with a 12,000 DPI optical sensor. Its sculpted shell has RGB accents."
+    },
+    {
+      "id": "mouse-logitech-g-g304-lightspeed-mint-green",
+      "name": "G304 LIGHTSPEED (Mint Green)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_091.webp"
+      ],
+      "short": "The mint green G304 connects through Logitech LIGHTSPEED wireless and uses a HERO sensor rated up to 12,000 DPI. It has six programmable buttons and is rated for up to 250 hours from one AA battery in performance mode."
+    },
+    {
+      "id": "mouse-logitech-g-g304-lightspeed-sapphire-blue",
+      "name": "G304 LIGHTSPEED (Sapphire Blue)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_092.webp"
+      ],
+      "short": "The sapphire blue G304 connects through Logitech LIGHTSPEED wireless and uses a HERO sensor rated up to 12,000 DPI. It has six programmable buttons and is rated for up to 250 hours from one AA battery in performance mode."
+    },
+    {
+      "id": "mouse-keychron-m3-mini-wireless-1k-black",
+      "name": "M3 Mini Wireless 1K (Black)",
+      "brand": "Keychron",
+      "category": "mouse",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_093.webp"
+      ],
+      "short": "The Keychron M3 Mini 1K is a 55 g mouse with a PixArt 3395 sensor rated up to 26,000 DPI. It supports 2.4 GHz, Bluetooth and wired operation, with up to 1,000 Hz polling in supported modes."
+    },
+    {
+      "id": "mouse-logitech-g-g304-lightspeed-black",
+      "name": "G304 LIGHTSPEED (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_094.webp"
+      ],
+      "short": "The black G304 connects through Logitech LIGHTSPEED wireless and uses a HERO sensor rated up to 12,000 DPI. It has six programmable buttons and is rated for up to 250 hours from one AA battery in performance mode."
+    },
+    {
+      "id": "mouse-logitech-g-g304-lightspeed-white",
+      "name": "G304 LIGHTSPEED (White)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_095.webp"
+      ],
+      "short": "The white G304 connects through Logitech LIGHTSPEED wireless and uses a HERO sensor rated up to 12,000 DPI. It has six programmable buttons and is rated for up to 250 hours from one AA battery in performance mode."
+    },
+    {
+      "id": "mouse-atk-vxe-dragonfly-r1-pro-black",
+      "name": "Dragonfly R1 Pro (Black)",
+      "brand": "ATK VXE",
+      "category": "mouse",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_096.webp"
+      ],
+      "short": "The black VXE Dragonfly R1 Pro is a 48 g gaming mouse with wired and 2.4 GHz wireless operation. Up to 4,000 Hz polling requires a compatible receiver; the standard connection does not automatically provide 4K."
+    },
+    {
+      "id": "mouse-atk-vxe-dragonfly-r1-pro-white",
+      "name": "Dragonfly R1 Pro (White)",
+      "brand": "ATK VXE",
+      "category": "mouse",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_097.webp"
+      ],
+      "short": "The white VXE Dragonfly R1 Pro is a 48 g gaming mouse with wired and 2.4 GHz wireless operation. Up to 4,000 Hz polling requires a compatible receiver; the standard connection does not automatically provide 4K."
+    },
+    {
+      "id": "mouse-bloody-r90-plus-black",
+      "name": "R90 Plus (Black)",
+      "brand": "Bloody",
+      "category": "mouse",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_098.webp"
+      ],
+      "short": "The Bloody R90 Plus connects to a PC over 2.4 GHz wireless. It is shaped for right-hand use and has thumb-side controls."
+    },
+    {
+      "id": "mouse-logitech-m720-triathlon-black",
+      "name": "M720 Triathlon (Black)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_099.webp"
+      ],
+      "short": "The Logitech M720 Triathlon connects over Bluetooth or the Logitech Unifying receiver and switches among up to three paired computers. Its dual-mode scroll wheel offers a choice of faster or stepped scrolling."
+    },
+    {
+      "id": "mouse-logitech-signature-m650-l-graphite",
+      "name": "Signature M650 L (Graphite)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_100.webp"
+      ],
+      "short": "The graphite Signature M650 L is the larger right-handed version with a SmartWheel and quiet buttons. It connects by Bluetooth or Logi Bolt and supports sensitivity up to 4,000 DPI."
+    },
+    {
+      "id": "mouse-logitech-signature-m650-off-white",
+      "name": "Signature M650 (Off-White)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_101.webp"
+      ],
+      "short": "The off-white Signature M650 has a SmartWheel for switching between precise and fast scrolling, plus quiet clicks. It connects by Bluetooth or Logi Bolt and supports sensitivity up to 4,000 DPI."
+    },
+    {
+      "id": "mouse-keychron-m3-wireless-1k-m3-a71-black",
+      "name": "M3 Wireless 1K (M3-A71) (Black)",
+      "brand": "Keychron",
+      "category": "mouse",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_102.webp"
+      ],
+      "short": "The Keychron M3-A71 uses an optical sensor rated up to 12,000 DPI and can report at up to 1,000 Hz. It supports Bluetooth, 2.4 GHz wireless and a wired USB connection."
+    },
+    {
+      "id": "mouse-nzxt-lift-black",
+      "name": "Lift (Black)",
+      "brand": "NZXT",
+      "category": "mouse",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_103.webp"
+      ],
+      "short": "The wired NZXT Lift is a 67 g gaming mouse with a PixArt 3389 sensor rated up to 16,000 DPI. Its symmetrical shell has six buttons and uses a low-drag cable."
+    },
+    {
+      "id": "mouse-ugreen-mu008-vertical-mouse-black",
+      "name": "MU008 Vertical Mouse (Black)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_104.webp"
+      ],
+      "short": "The UGREEN MU008 has a 57° vertical grip and connects over Bluetooth or its 2.4 GHz receiver. It offers five buttons and adjustable sensitivity up to 4,000 DPI."
+    },
+    {
+      "id": "mouse-ugreen-mu008-45759-white",
+      "name": "MU008 (45759) (White)",
+      "brand": "UGREEN",
+      "category": "mouse",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_105.webp"
+      ],
+      "short": "This five-button vertical mouse has a 57° grip and adjustable sensitivity from 1,000 to 4,000 DPI. It connects over Bluetooth or the 2.4 GHz USB receiver."
+    },
+    {
+      "id": "mouse-vxe-dragonfly-r1-pro-max-black",
+      "name": "Dragonfly R1 Pro Max (Black)",
+      "brand": "VXE",
+      "category": "mouse",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_106.webp"
+      ],
+      "short": "The R1 Pro Max is a lightweight gaming mouse with 2.4 GHz wireless and wired USB connectivity. It supports up to 4,000 Hz polling with a compatible higher-polling receiver; verify what receiver comes with this sale."
+    },
+    {
+      "id": "mouse-logitech-ergo-m575s-910-007035-graphite-blue-ball",
+      "name": "ERGO M575S (910-007035) (Graphite, blue ball)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_107.webp"
+      ],
+      "short": "The ERGO M575S uses a thumb-driven trackball so the mouse can stay in place as you move the cursor. This graphite model has five buttons and connects over Bluetooth or Logi Bolt."
+    },
+    {
+      "id": "mouse-logitech-ergo-m575s-910-007036-off-white-silver-ball",
+      "name": "ERGO M575S (910-007036) (Off-white, silver ball)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_108.webp"
+      ],
+      "short": "The off-white ERGO M575S combines a silver thumb trackball with quiet clicks and five buttons. Connect it through Bluetooth or a Logi Bolt USB receiver."
+    },
+    {
+      "id": "mouse-razer-cobra-rz01-04650100-r3m1-black",
+      "name": "Cobra (RZ01-04650100-R3M1) (Black)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_109.webp"
+      ],
+      "short": "The wired Cobra uses an 8,500 DPI optical sensor and Gen-3 optical switches. It has a flexible Speedflex cable and Chroma RGB underglow."
+    },
+    {
+      "id": "mouse-atk-blazing-sky-f1-v2-ultra-max-white",
+      "name": "Blazing Sky F1 V2 Ultra Max (White)",
+      "brand": "ATK",
+      "category": "mouse",
+      "price": 45,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_110.webp"
+      ],
+      "short": "The F1 V2 Ultra Max is a rechargeable gaming mouse with a compact symmetrical shell. Its programmable controls allow custom button assignments."
+    },
+    {
+      "id": "mouse-keychron-m6s-m6s-a1-black",
+      "name": "M6S (M6S-A1) (Black)",
+      "brand": "Keychron",
+      "category": "mouse",
+      "price": 44,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_111.webp"
+      ],
+      "short": "This black M6S uses a PixArt 3395 optical sensor and quiet main switches. It supports 1,000 Hz polling and offers Bluetooth, 2.4 GHz wireless, and wired USB modes."
+    },
+    {
+      "id": "mouse-keychron-m3-m3-a1-black",
+      "name": "M3 (M3-A1) (Black)",
+      "brand": "Keychron",
+      "category": "mouse",
+      "price": 45,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_112.webp"
+      ],
+      "short": "The M3-A1 combines a PixArt PAW3395 sensor rated up to 26,000 DPI with Kailh GM 8.0 switches. It connects over Bluetooth, 2.4 GHz wireless, or USB-C and features RGB lighting."
+    },
+    {
+      "id": "mouse-marvo-monka-prime-g997w-white-with-red-accents",
+      "name": "Monka Prime G997W (White with red accents)",
+      "brand": "Marvo",
+      "category": "mouse",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_113.webp"
+      ],
+      "short": "The white Monka Prime G997W is a tri-mode gaming mouse with six programmable buttons and sensitivity up to 26,000 DPI. Its supported 4,000 Hz polling mode requires the compatible receiver."
+    },
+    {
+      "id": "mouse-razer-basilisk-v3-rz01-04000100-r3m1-classic-black",
+      "name": "Basilisk V3 (RZ01-04000100-R3M1) (Classic Black)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 45,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_114.webp"
+      ],
+      "short": "The wired Basilisk V3 pairs a Focus+ 26,000 DPI optical sensor with a right-hand ergonomic shape. It adds Chroma RGB and a HyperScroll tilt wheel with tactile and free-spin modes."
+    },
+    {
+      "id": "mouse-logitech-g-g403-hero-910-005636-black",
+      "name": "G403 HERO (910-005636) (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 49,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_115.webp"
+      ],
+      "short": "The wired G403 HERO includes a HERO 25K sensor and rubber side grips. It has six programmable buttons and LIGHTSYNC RGB."
+    },
+    {
+      "id": "mouse-logitech-mx-anywhere-2s-910-007228-graphite",
+      "name": "MX Anywhere 2S (910-007228) (Graphite)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 51,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_116.webp"
+      ],
+      "short": "The compact MX Anywhere 2S pairs a 4,000 DPI Darkfield sensor with a fast-scrolling wheel. It is rechargeable and supports switching among paired devices over Bluetooth; USB receiver inclusion is not confirmed for this SKU."
+    },
+    {
+      "id": "mouse-hyperx-pulsefire-haste-2-wired-black",
+      "name": "Pulsefire Haste 2 Wired (Black)",
+      "brand": "HyperX",
+      "category": "mouse",
+      "price": 51,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_117.webp"
+      ],
+      "short": "The black Pulsefire Haste 2 is a wired gaming mouse with a HyperX 26K sensor, six buttons, and a symmetrical shell. Its HyperFlex 2 cable connects by USB-A, with polling up to 8,000 Hz when enabled."
+    },
+    {
+      "id": "mouse-atk-blazing-sky-x1-v2-ultimate-white",
+      "name": "Blazing Sky X1 V2 Ultimate (White)",
+      "brand": "ATK",
+      "category": "mouse",
+      "price": 53,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_118.webp"
+      ],
+      "short": "The X1 V2 Ultimate is a rechargeable optical gaming mouse in a symmetrical shell about 127 mm long. The white model has programmable buttons."
+    },
+    {
+      "id": "mouse-keychron-m5-8k-m5-a23-black",
+      "name": "M5 8K (M5-A23) (Black)",
+      "brand": "Keychron",
+      "category": "mouse",
+      "price": 55,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_119.webp"
+      ],
+      "short": "The M5-A23 pairs a vertical ergonomic shell with a PixArt 3950 optical sensor and clicky switches. This tri-mode variant supports up to 8,000 Hz with its compatible 2.4 GHz receiver."
+    },
+    {
+      "id": "mouse-keychron-m6s-8k-m6s-a24-white",
+      "name": "M6S 8K (M6S-A24) (White)",
+      "brand": "Keychron",
+      "category": "mouse",
+      "price": 56,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_120.webp"
+      ],
+      "short": "The white M6S-A24 combines quiet switches and a metal scroll wheel with a PixArt 3950 sensor rated up to 30,000 DPI. It offers Bluetooth, 2.4 GHz wireless and wired USB, with up to 8,000 Hz in its high-polling mode."
+    },
+    {
+      "id": "mouse-hyperx-pulsefire-fuse-a1ky6aa-black",
+      "name": "Pulsefire Fuse (A1KY6AA) (Black)",
+      "brand": "HyperX",
+      "category": "mouse",
+      "price": 56,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_121.webp"
+      ],
+      "short": "The Pulsefire Fuse has a 12,000 DPI optical sensor and RGB lighting. It connects over 2.4 GHz wireless or Bluetooth."
+    },
+    {
+      "id": "mouse-hyperx-pulsefire-haste-2-core-wireless-8r2e6aa-black",
+      "name": "Pulsefire Haste 2 Core Wireless (8R2E6AA) (Black)",
+      "brand": "HyperX",
+      "category": "mouse",
+      "price": 57,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_122.webp"
+      ],
+      "short": "The black Haste 2 Core Wireless uses a 12,000 DPI optical sensor and TTC Gold switches. It supports 2.4 GHz wireless and Bluetooth, with up to 100 hours of battery life depending on mode and settings."
+    },
+    {
+      "id": "mouse-hyperx-pulsefire-haste-2-core-wireless-8r2e7aa-white-with-green-and-purple-accents",
+      "name": "Pulsefire Haste 2 Core Wireless (8R2E7AA) (White with green and purple accents)",
+      "brand": "HyperX",
+      "category": "mouse",
+      "price": 59,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_123.webp"
+      ],
+      "short": "The white Haste 2 Core Wireless pairs a 12,000 DPI optical sensor with TTC Gold switches. It connects over 2.4 GHz or Bluetooth and is rated for up to 100 hours depending on mode and settings."
+    },
+    {
+      "id": "mouse-logitech-g-g502-x-wired-910-006142-black",
+      "name": "G502 X Wired (910-006142) (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 58,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_124.webp"
+      ],
+      "short": "The wired G502 X includes a HERO 25K sensor and LIGHTFORCE hybrid optical-mechanical switches. Its dual-mode scroll wheel switches between stepped and free-spinning operation."
+    },
+    {
+      "id": "mouse-logitech-g-g309-lightspeed-910-007211-white",
+      "name": "G309 LIGHTSPEED (910-007211) (White)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 61,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_125.webp"
+      ],
+      "short": "The white G309 combines a HERO 25K sensor, LIGHTFORCE switches and six programmable controls. It works over LIGHTSPEED wireless or Bluetooth; its lowest advertised weight requires a separate POWERPLAY setup without the AA battery."
+    },
+    {
+      "id": "mouse-benq-zowie-ec2-c-9h-n3aba-a2e-matte-black",
+      "name": "EC2-C (9H-N3ABA-A2E) (Matte Black)",
+      "brand": "BenQ ZOWIE",
+      "category": "mouse",
+      "price": 61,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_126.webp"
+      ],
+      "short": "The EC2-C is a medium wired esports mouse with a right-handed ergonomic shell. It includes a flexible paracord cable and a 24-step scroll wheel, with no driver required for basic operation."
+    },
+    {
+      "id": "mouse-benq-zowie-s2-c-9h-n3kbb-a2e-matte-black",
+      "name": "S2-C (9H.N3KBB.A2E) (Matte Black)",
+      "brand": "BenQ ZOWIE",
+      "category": "mouse",
+      "price": 61,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_127.webp"
+      ],
+      "short": "The S2-C is a small wired esports mouse with a symmetrical shell and left-side thumb buttons. A flexible paracord cable and 24-step scroll wheel accompany its driverless setup."
+    },
+    {
+      "id": "mouse-benq-zowie-ec3-c-9h-n3mbb-a2e-matte-black",
+      "name": "EC3-C (9H.N3MBB.A2E) (Matte Black)",
+      "brand": "BenQ ZOWIE",
+      "category": "mouse",
+      "price": 66,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_128.webp"
+      ],
+      "short": "The EC3-C is a small wired esports mouse with a right-handed ergonomic shell. It has a flexible paracord cable and a 24-step scroll wheel, and works without a driver."
+    },
+    {
+      "id": "mouse-hyperx-pulsefire-saga-wired-a2pb3aa-black",
+      "name": "Pulsefire Saga Wired (A2PB3AA) (Black)",
+      "brand": "HyperX",
+      "category": "mouse",
+      "price": 66,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_129.webp"
+      ],
+      "short": "The Pulsefire Saga is a wired gaming mouse with modular shell parts and optical switches. Its HyperX 26K sensor supports up to 26,000 DPI and the mouse supports up to 8,000 Hz polling."
+    },
+    {
+      "id": "mouse-razer-deathadder-v3-wired-rz01-04640100-r3m1-black",
+      "name": "DeathAdder V3 Wired (RZ01-04640100-R3M1) (Black)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 69,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_130.webp"
+      ],
+      "short": "The wired DeathAdder V3 has a right-handed ergonomic shape, a Focus Pro 30K optical sensor and third-generation optical switches. It supports up to 8,000 Hz polling over its wired connection."
+    },
+    {
+      "id": "mouse-razer-cobra-pok-mon-gengar-edition-rz01-04650700-r3m1-gengar-purple",
+      "name": "Cobra Pokémon Gengar Edition (RZ01-04650700-R3M1) (Gengar Purple)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 75,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_131.webp"
+      ],
+      "short": "The wired Cobra Gengar Edition carries a Pokémon-themed casing and Chroma RGB underglow. It uses an 8,500 DPI optical sensor, Gen-3 optical switches and a Speedflex cable."
+    },
+    {
+      "id": "mouse-gravastar-mercury-m1-pro-lavender-507984-m1-pro-lvnr-lavender-purple",
+      "name": "Mercury M1 Pro Lavender (507984-M1-PRO-LVNR) (Lavender Purple)",
+      "brand": "GravaStar",
+      "category": "mouse",
+      "price": 76,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_132.webp"
+      ],
+      "short": "The Lavender Purple Mercury M1 Pro pairs an open magnesium-alloy frame with a PixArt PAW3395 sensor rated up to 26,000 DPI. It offers USB, Bluetooth and 2.4 GHz connectivity, with a compatible receiver required for 4,000 Hz polling."
+    },
+    {
+      "id": "mouse-lenovo-legion-m410-wireless-rgb-black",
+      "name": "Legion M410 Wireless RGB (Black)",
+      "brand": "Lenovo",
+      "category": "mouse",
+      "price": 78,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_133.webp"
+      ],
+      "short": "The Legion M410 pairs a 16,000 DPI sensor with 2.4 GHz wireless connectivity. Its palm-grip shell has six buttons and dual-zone RGB lighting."
+    },
+    {
+      "id": "mouse-atk-blazing-sky-duckbill-black",
+      "name": "Blazing Sky Duckbill (Black)",
+      "brand": "ATK",
+      "category": "mouse",
+      "price": 82,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_134.webp"
+      ],
+      "short": "The Duckbill has a lightweight shell and a PixArt PAW3950 Ultra optical sensor. It supports up to 8,000 Hz polling and connects by 2.4 GHz, Bluetooth, or USB-C."
+    },
+    {
+      "id": "mouse-logitech-mx-ergo-s-graphite",
+      "name": "MX Ergo S (Graphite)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 83,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_135.webp"
+      ],
+      "short": "The MX Ergo S uses a thumb-operated trackball in a body that tilts up to 20 degrees. It connects by Bluetooth or Logi Bolt and charges over USB-C."
+    },
+    {
+      "id": "mouse-gravastar-mercury-x-battle-worn-yellow",
+      "name": "Mercury X (Battle-Worn Yellow)",
+      "brand": "GravaStar",
+      "category": "mouse",
+      "price": 86,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_136.webp"
+      ],
+      "short": "The Mercury X pairs an open magnesium-alloy shell with a 32,000 DPI PixArt optical sensor. It supports USB-C, 2.4 GHz, and Bluetooth connections, with up to 1,000 Hz polling for this SKU."
+    },
+    {
+      "id": "mouse-ragnok-ergostrike7-black",
+      "name": "ErgoStrike7 (Black)",
+      "brand": "RAGNOK",
+      "category": "mouse",
+      "price": 87,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_137.webp"
+      ],
+      "short": "The ErgoStrike7 is a vertical PC gaming mouse with a trigger-shaped primary click and adjustable recoil feedback. It connects by 2.4 GHz, Bluetooth, or wired USB-C."
+    },
+    {
+      "id": "mouse-logitech-mx-master-3s-graphite",
+      "name": "MX Master 3S (Graphite)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 93,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_138.webp"
+      ],
+      "short": "The MX Master 3S uses an 8,000 DPI Darkfield sensor that tracks on glass and has quiet main clicks. Its right-handed shell features MagSpeed scrolling, USB-C charging, and wireless connectivity."
+    },
+    {
+      "id": "mouse-hyperx-pulsefire-saga-pro-wireless-black",
+      "name": "Pulsefire Saga Pro Wireless (Black)",
+      "brand": "HyperX",
+      "category": "mouse",
+      "price": 95,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_139.webp"
+      ],
+      "short": "The Pulsefire Saga Pro pairs a 26,000 DPI sensor and optical switches with a modular shell. It supports up to 4,000 Hz polling over its 2.4 GHz receiver and also pairs over Bluetooth."
+    },
+    {
+      "id": "mouse-logitech-g-g502-x-lightspeed-black",
+      "name": "G502 X LIGHTSPEED (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 97,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_140.webp"
+      ],
+      "short": "The G502 X LIGHTSPEED pairs a HERO 25K sensor with hybrid LIGHTFORCE switches. It uses Logitech's 2.4 GHz LIGHTSPEED connection and includes an adjustable DPI-shift control."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x-superlight-2-dex-black",
+      "name": "PRO X SUPERLIGHT 2 DEX (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 106,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_141.webp"
+      ],
+      "short": "The PRO X SUPERLIGHT 2 DEX uses a right-handed 60 g shell, HERO 2 sensing, and LIGHTFORCE switches. It supports up to 8,000 Hz over LIGHTSPEED and charges by USB-C."
+    },
+    {
+      "id": "mouse-gravastar-mercury-x-pro-neon-graffiti",
+      "name": "Mercury X Pro (Neon Graffiti)",
+      "brand": "GravaStar",
+      "category": "mouse",
+      "price": 118,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_142.webp"
+      ],
+      "short": "The Mercury X Pro Neon Graffiti combines an open magnesium-alloy body and a 32,000 DPI PixArt sensor. Its matching 2.4 GHz receiver supports up to 8,000 Hz polling, with Bluetooth and USB-C also supported."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x-superlight-2-black",
+      "name": "PRO X SUPERLIGHT 2 (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 125,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_143.webp"
+      ],
+      "short": "The PRO X SUPERLIGHT 2 pairs a lightweight symmetrical shell with HERO 2 sensing and hybrid LIGHTFORCE switches. It connects over LIGHTSPEED, charges through USB-C, and this supplier listing advertises 4,000 Hz polling."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x-superlight-2-white",
+      "name": "PRO X SUPERLIGHT 2 (White)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 131,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_144.webp"
+      ],
+      "short": "The PRO X SUPERLIGHT 2 combines a symmetrical wireless shell with a HERO 2 sensor and LIGHTFORCE switches. It charges by USB-C, and this supplier listing advertises up to 4,000 Hz over LIGHTSPEED."
+    },
+    {
+      "id": "mouse-logitech-mx-master-4-for-mac-space-black",
+      "name": "MX Master 4 for Mac (Space Black)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 130,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_145.webp"
+      ],
+      "short": "The MX Master 4 for Mac combines an 8,000 DPI Darkfield sensor with MagSpeed scrolling and haptic feedback. The Mac edition pairs over Bluetooth, charges by USB-C, and supports the Actions Ring in Logi Options+."
+    },
+    {
+      "id": "mouse-logitech-mx-master-4-for-mac-white-silver",
+      "name": "MX Master 4 for Mac (White Silver)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 131,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_146.webp"
+      ],
+      "short": "The MX Master 4 for Mac features MagSpeed scrolling, haptic controls, and an 8,000 DPI Darkfield sensor. It connects by Bluetooth, charges over USB-C, and supports the Actions Ring through Logi Options+."
+    },
+    {
+      "id": "mouse-logitech-mx-master-4-graphite",
+      "name": "MX Master 4 (Graphite)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 131,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_147.webp"
+      ],
+      "short": "The MX Master 4 combines an 8,000 DPI Darkfield sensor and MagSpeed wheel with haptic feedback. It supports multiple devices over Bluetooth or Logi Bolt and charges through USB-C."
+    },
+    {
+      "id": "mouse-logitech-mx-master-4-pale-gray",
+      "name": "MX Master 4 (Pale Gray)",
+      "brand": "Logitech",
+      "category": "mouse",
+      "price": 132,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_148.webp"
+      ],
+      "short": "The MX Master 4 offers 8,000 DPI Darkfield tracking, MagSpeed scrolling, and haptic controls. It pairs with multiple devices over Bluetooth or Logi Bolt and recharges by USB-C."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x-superlight-2-pink",
+      "name": "PRO X SUPERLIGHT 2 (Pink)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 133,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_149.webp"
+      ],
+      "short": "The PRO X SUPERLIGHT 2 pairs a 60 g symmetrical shell with a HERO 2 sensor and LIGHTFORCE switches. It supports up to 8,000 Hz over LIGHTSPEED and charges by USB-C."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x-superlight-2c-white",
+      "name": "PRO X SUPERLIGHT 2c (White)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 133,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_150.webp"
+      ],
+      "short": "The PRO X SUPERLIGHT 2c has a compact 51 g shape, a HERO 2 optical sensor, and LIGHTFORCE switches. It supports up to 8,000 Hz through LIGHTSPEED and charges via USB-C."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x-superlight-2c-black",
+      "name": "PRO X SUPERLIGHT 2c (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 134,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_151.webp"
+      ],
+      "short": "The PRO X SUPERLIGHT 2c combines a compact 51 g body with a HERO 2 optical sensor and LIGHTFORCE switches. Its LIGHTSPEED connection supports up to 8,000 Hz and the mouse charges over USB-C."
+    },
+    {
+      "id": "mouse-razer-viper-v3-pro-black",
+      "name": "Viper V3 Pro (Black)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 150,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_152.webp"
+      ],
+      "short": "The Viper V3 Pro pairs a 54 g symmetrical body with the Focus Pro 35K Gen-2 sensor and Gen-3 optical switches. It supports up to 8,000 Hz wireless polling with the HyperPolling receiver."
+    },
+    {
+      "id": "mouse-razer-basilisk-v3-pro-white",
+      "name": "Basilisk V3 Pro (White)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 160,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_153.webp"
+      ],
+      "short": "The white Basilisk V3 Pro pairs a Focus Pro 30K optical sensor with a HyperScroll tilt wheel. It offers Chroma RGB lighting and connects over HyperSpeed wireless, Bluetooth, or USB-C."
+    },
+    {
+      "id": "mouse-razer-deathadder-v4-pro-black",
+      "name": "DeathAdder V4 Pro (Black)",
+      "brand": "Razer",
+      "category": "mouse",
+      "price": 170,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_154.webp"
+      ],
+      "short": "The DeathAdder V4 Pro combines a 56 g right-handed shell with the Focus Pro 45K sensor and fourth-generation optical switches. It comes with an optical scroll wheel and supports up to 8,000 Hz wireless polling."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x2-superstrike-lunar-eclipse",
+      "name": "PRO X2 SUPERSTRIKE (Lunar Eclipse)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 185,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_155.webp"
+      ],
+      "short": "The PRO X2 SUPERSTRIKE uses Logitech G's Haptic Inductive Trigger System for adjustable actuation and rapid trigger. It pairs a HERO 2 sensor with LIGHTSPEED wireless, up to 8,000 Hz polling, and USB-C charging."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x3-superstrike-midnight-black",
+      "name": "PRO X3 SUPERSTRIKE (Midnight Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 235,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_156.webp"
+      ],
+      "short": "The PRO X3 SUPERSTRIKE is listed with adjustable HITS triggering and a HERO 2 sensor. Its 59 g body supports LIGHTSPEED and USB-C, with up to 8,000 Hz polling claimed by the supplier."
+    },
+    {
+      "id": "mouse-logitech-g-pro-x3-superstrike-magenta-eclipse",
+      "name": "PRO X3 SUPERSTRIKE (Magenta Eclipse)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 236,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_157.webp"
+      ],
+      "short": "The PRO X3 SUPERSTRIKE is listed with adjustable HITS triggering and a HERO 2 sensor. Its 59 g body supports LIGHTSPEED and USB-C, with up to 8,000 Hz polling claimed by the supplier."
     }
   ]
 }
