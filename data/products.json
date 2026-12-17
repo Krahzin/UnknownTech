@@ -1874,6 +1874,46 @@
         "/assets/img/products/MONTECH_XR_WOOD_WHITE_corrected.webp"
       ],
       "short": "MONTECH XR Wood White ATX Mid-Tower Gaming Case features a high-airflow front mesh panel accented with genuine American walnut wood plates alongside a full tempered-glass side panel over a white steel chassis (475 × 230 × 456 mm) supporting ATX, Micro-ATX, and Mini-ITX motherboards with 7 expansion slots, 2× 3.5\" HDD and 2× 2.5\" SSD mounts, 360° four-sided dust filters, and a top I/O panel with USB Type-C, two USB 3.0 ports, and separate mic/audio jacks. Out of the box, it includes four pre-installed white 120mm GF120 ARGB PWM fans (three front intake and one rear exhaust), while supporting up to twelve 120mm fans total, top 360mm, front 280mm, or rear 140mm radiators, graphics cards up to 420mm long, CPU air coolers up to 175mm tall, and ATX power supplies up to 230mm long"
+    },
+    {
+      "id": "athena-wood-m4m",
+      "name": "ATHENA M4M WOOD MICRO TOWER BLACK",
+      "brand": "GAMDIAS",
+      "category": "case",
+      "price": 70,
+      "old_price": 72,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/ATHENA_M4M_WOOD_BLACK_corrected.webp"
+      ],
+      "short": "GAMDIAS ATHENA M4M WOOD Black Micro-Tower Gaming Case features a high-airflow perforated mesh front panel accented with real walnut wood alongside a left tempered-glass side panel over a black SPCC steel and ABS chassis (446 × 235 × 347 mm) supporting Micro-ATX, Mini-ITX, and rear-connect (BTF) Micro-ATX motherboards with 5 expansion slots, 1× 3.5\" + 1× 2.5\" (or 2× 2.5\") drive bays, and a front I/O panel with USB-C 3.2 Gen 2×2 (20Gbps), two USB 3.0 ports, HD audio, and a reset button. Out of the box, it includes three pre-installed 120mm NOTUS M1 black PWM fans (two front intake and one rear exhaust), while supporting up to nine 120mm fans total, dual 360mm radiators (top and bottom) plus a front 240mm radiator, graphics cards up to 395mm long, CPU air coolers up to 175mm tall, and front-mounted ATX power supplies up to 150mm long"
+    },
+    {
+      "id": "ten-blck-227",
+      "name": "TEN BLACK 22.7L Modular Micro-ATX",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 70,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MONTECH_TEN_BLACK_corrected.webp"
+      ],
+      "short": "MONTECH TEN Black Modular Micro-ATX Gaming Case features full-mesh ventilated panels over a modular steel and plastic chassis (456 × 196.5 × 327.65 mm outer / 420 × 185 × 293 mm main frame) configurable into three distinct build modes (M1 Airflow, M2 Liquid, and I3 SFF), supporting Micro-ATX and Mini-ITX motherboards with 4 horizontal or 3 vertical expansion slots, up to 2× 3.5\" HDD and 4× 2.5\" SSD mounts, and a front I/O panel with USB-C (20Gbps), two USB 3.0 ports, and a headset audio jack. Out of the box, it includes one pre-installed 92mm rear PWM exhaust fan while supporting up to nine 120mm (or six 140mm) fans across the top, side, and bottom, up to a 360mm radiator (depending on layout and GPU orientation), graphics cards up to 425mm long, CPU air coolers up to 155mm tall (52mm in I3 mode), and ATX, SFX-L, or SFX power supplies up to 279mm long"
+    },
+    {
+      "id": "ten-white-227",
+      "name": "TEN WHITE 22.7L Modular Micro-ATX",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 72,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MONTECH_TEN_WHITE.webp"
+      ],
+      "short": "MONTECH TEN White Modular Micro-ATX Gaming Case features full-mesh ventilated panels over a modular white steel and plastic chassis (456 × 196.5 × 327.65 mm outer / 420 × 185 × 293 mm main frame) configurable into three distinct build modes (M1 Airflow, M2 Liquid, and I3 SFF), supporting Micro-ATX and Mini-ITX motherboards with 4 horizontal or 3 vertical expansion slots, up to 2× 3.5\" HDD and 4× 2.5\" SSD mounts, and a front I/O panel with USB-C (20Gbps), two USB 3.0 ports, and a headset audio jack. Out of the box, it includes one pre-installed white 92mm rear PWM exhaust fan while supporting up to nine 120mm (or six 140mm) fans across the top, side, and bottom, up to a 360mm radiator (depending on layout and GPU orientation), graphics cards up to 425mm long, CPU air coolers up to 155mm tall (52mm in I3 mode), and ATX, SFX-L, or SFX power supplies up to 279mm long."
     }
   ]
 }
