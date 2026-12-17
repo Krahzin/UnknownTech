@@ -2382,6 +2382,513 @@
         "/assets/img/products/UnknownTech_PHANTEKS_NV9_MKII_Black.webp"
       ],
       "short": "The Phanteks NV9 MKII Black pairs panoramic tempered glass with a steel and aluminum chassis and eight expansion slots. It fits Mini-ITX through E-ATX (up to 280 mm wide) and has USB-C 3.2 Gen 2×2, two USB-A 3.0 ports and a combo audio jack.\n\nOut of the box, integrated D-RGB lighting is included; cooling fans are separate. It supports up to 12 × 120 mm or 11 × 140 mm fans. The top and bottom accept up to 420 mm radiators and the side accepts up to 480 mm. Clearances are 490 mm for GPUs, 205 mm for CPU coolers and 210 mm for PSUs."
+    },
+    {
+      "id": "monitor-arzopa-a1-pro-gray",
+      "name": "A1 Pro Gray",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 80,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_a1_pro_gray.webp"
+      ],
+      "short": "The ARZOPA A1 Pro Gray is a 15.6-inch portable IPS monitor with a 1920 × 1080 resolution and 60 Hz refresh rate, offering 100% sRGB coverage.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-arzopa-z1c-black",
+      "name": "Z1C Black",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 87,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_z1c_black.webp"
+      ],
+      "short": "The ARZOPA Z1C Black is a 16.1-inch portable IPS monitor with a 1920 × 1080 resolution and 60 Hz refresh rate, offering 100% sRGB coverage.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-buerotika-b24m4",
+      "name": "B24M4",
+      "brand": "BUEROTIKA",
+      "category": "monitor",
+      "price": 89,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_buerotika_b24m4.webp"
+      ],
+      "short": "The Buerotika B24M4 is a 23.8-inch flat IPS display with Full HD resolution and a 165 Hz refresh rate. Expert Zone specifies 98% sRGB coverage, 250 cd/m² brightness, HDR10 signal support and AMD FreeSync.\n\nInputs include DisplayPort and HDMI, with audio output and two built-in 2 W speakers. The black stand tilts from −5° to +15°, and the display supports 100 × 100 mm VESA mounting."
+    },
+    {
+      "id": "monitor-arzopa-z1c-gray",
+      "name": "Z1C Gray",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 91,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_z1c_gray.webp"
+      ],
+      "short": "The ARZOPA Z1C Gray is a 16.1-inch portable IPS monitor with a 1920 × 1080 resolution and 60 Hz refresh rate, offering 100% sRGB coverage.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-aoc-22b30hm2-89",
+      "name": "22B30HM2/89",
+      "brand": "AOC",
+      "category": "monitor",
+      "price": 95,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_aoc_22b30hm2_89.webp"
+      ],
+      "short": "The AOC 22B30HM2/89 is a compact 21.5-inch Full HD monitor with a flat VA panel, 4 ms GtG response and 3,000:1 typical contrast. Its three-sided slim bezel makes it a practical choice for everyday work or a compact second screen.\n\nIt connects via HDMI or VGA and includes a tilt stand and support for a 100 × 100 mm VESA mount."
+    },
+    {
+      "id": "monitor-buerotika-b24mc1",
+      "name": "B24MC1",
+      "brand": "BUEROTIKA",
+      "category": "monitor",
+      "price": 100,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_buerotika_b24mc1.webp"
+      ],
+      "short": "The Buerotika B24MC1 is a 23.8-inch Full HD gaming monitor with a 1500R curved VA panel and a refresh rate up to 200 Hz. Expert Zone lists 4000:1 contrast, 100% sRGB coverage, 280 cd/m² brightness and AMD FreeSync.\n\nConnections include DisplayPort, two HDMI inputs and a 3.5 mm audio output, alongside two built-in 3 W speakers. The black stand tilts from −5° to +15°, and a 100 × 100 mm VESA pattern allows installation on a compatible mount."
+    },
+    {
+      "id": "monitor-arzopa-a1t",
+      "name": "A1T",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 101,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_a1t.webp"
+      ],
+      "short": "The ARZOPA A1T is a 15.6-inch portable IPS monitor with a 1920 × 1080 resolution and 60 Hz refresh rate, offering capacitive touch input and 100% sRGB coverage.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power. Touch requires a USB connection to a compatible host; HDMI alone does not carry touch."
+    },
+    {
+      "id": "monitor-arzopa-z1rc",
+      "name": "Z1RC",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 110,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_z1rc.webp"
+      ],
+      "short": "The ARZOPA Z1RC is a 16-inch portable IPS monitor with a 2560 × 1600 resolution and 60 Hz refresh rate, offering a taller 16:10 aspect ratio.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-arzopa-z1fc-black",
+      "name": "Z1FC Black",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 111,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_z1fc_black.webp"
+      ],
+      "short": "The ARZOPA Z1FC Black is a 16.1-inch portable IPS monitor with a 1920 × 1080 resolution and 144 Hz refresh rate, offering smoother motion for compatible systems and games.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-buerotika-b27m2",
+      "name": "B27M2",
+      "brand": "BUEROTIKA",
+      "category": "monitor",
+      "price": 114,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_buerotika_b27m2.webp"
+      ],
+      "short": "The Buerotika B27M2 is a 27-inch IPS monitor with 1920 × 1080 resolution and a 165 Hz refresh rate. Buerotika lists 300 cd/m² brightness, 98% sRGB coverage and support for 16.7 million colors.\n\nDisplayPort and two HDMI inputs accommodate multiple sources. The black monitor comes with a desktop stand, two built-in 2 W speakers and an audio output for external equipment."
+    },
+    {
+      "id": "monitor-lenovo-l24-4e",
+      "name": "L24-4e",
+      "brand": "Lenovo",
+      "category": "monitor",
+      "price": 117,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lenovo_l24_4e.webp"
+      ],
+      "short": "Lenovo L24-4e uses a 23.8-inch Full HD IPS panel with slim bezels on three sides. It reaches 100 Hz, with 250 nits typical brightness, 99% sRGB coverage, 1300:1 contrast and 4 ms gray-to-gray response in Extreme mode.\n\nHDMI 1.4 delivers Full HD at 100 Hz, while VGA offers a connection for older systems. The stand tilts from −5° to +22°, and a 100 × 100 mm VESA mount supports an optional arm."
+    },
+    {
+      "id": "monitor-lenovo-thinkvision-s24-4e",
+      "name": "ThinkVision S24-4e",
+      "brand": "Lenovo",
+      "category": "monitor",
+      "price": 118,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lenovo_thinkvision_s24_4e.webp"
+      ],
+      "short": "Lenovo ThinkVision S24-4e combines a 23.8-inch Full HD IPS panel with a 100 Hz refresh rate and slim bezels on three sides. It delivers 250 nits typical brightness, 99% sRGB coverage, 1300:1 contrast and a 4 ms gray-to-gray response in Extreme mode.\n\nHDMI 1.4 supports Full HD at 100 Hz, with VGA available for older equipment. The tilt stand adjusts from −5° to +22°, and the display supports 100 × 100 mm VESA mounting."
+    },
+    {
+      "id": "monitor-arzopa-z1c-plus-silver",
+      "name": "Z1C Plus Silver",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 129,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_z1c_plus_silver.webp"
+      ],
+      "short": "The ARZOPA Z1C Plus Silver is a 17.3-inch portable IPS monitor with a 1920 × 1080 resolution and 60 Hz refresh rate, offering a larger desktop extension.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-msi-pro-mp246e18",
+      "name": "PRO MP246E18",
+      "brand": "MSI",
+      "category": "monitor",
+      "price": 131,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_msi_pro_mp246e18.webp"
+      ],
+      "short": "The MSI PRO MP246E18 is a 24-inch-class Full HD monitor with a 23.8-inch flat IPS panel. It has a 180 Hz refresh rate, Adaptive-Sync, and a 1 ms MPRT claim, with 4 ms GtG also listed by retailers. The anti-glare panel is listed at 300 nits and is HDR Ready.\n\nVideo inputs are HDMI 2.0b and VGA; use HDMI for 180 Hz at Full HD. The factory stand supports tilt adjustment."
+    },
+    {
+      "id": "monitor-viewsonic-vx2479-hd-pro",
+      "name": "VX2479-HD-PRO",
+      "brand": "ViewSonic",
+      "category": "monitor",
+      "price": 133,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_viewsonic_vx2479_hd_pro.webp"
+      ],
+      "short": "The ViewSonic VX2479-HD-PRO pairs a 23.8-inch Full HD IPS panel with refresh up to 180 Hz and a 1 ms MPRT rating. FreeSync and HDR10 support are included.\n\nTwo HDMI 1.4 inputs, a DisplayPort input and a 3.5 mm audio output let you connect a PC and other devices. The stand tilts from −5° to 20°, and the monitor supports a 100 × 100 mm VESA mount."
+    },
+    {
+      "id": "monitor-arzopa-a1m",
+      "name": "A1M",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 134,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_a1m.webp"
+      ],
+      "short": "The ARZOPA A1M is a 17.3-inch portable IPS monitor with a 1920 × 1080 resolution and 60 Hz refresh rate, offering a larger second screen for multitasking.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-arzopa-z3fc",
+      "name": "Z3FC",
+      "brand": "ARZOPA",
+      "category": "monitor",
+      "price": 146,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_arzopa_z3fc.webp"
+      ],
+      "short": "The ARZOPA Z3FC is a 16.1-inch portable IPS monitor with a 2560 × 1440 resolution and 180 Hz refresh rate, offering FreeSync support.\n\nConnect a compatible device over USB-C video or mini HDMI. The adjustable kickstand supports a flexible desk or travel setup; HDMI connections may need separate USB power."
+    },
+    {
+      "id": "monitor-hp-omen-24",
+      "name": "OMEN 24",
+      "brand": "HP",
+      "category": "monitor",
+      "price": 146,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_hp_omen_24.webp"
+      ],
+      "short": "HP OMEN 24 has a 23.8-inch Full HD IPS display with a 165 Hz maximum refresh rate and 1 ms gray-to-gray with overdrive. The panel offers 300 nits typical brightness, 99% sRGB, 90% DCI-P3 and AMD FreeSync Premium.\n\nConnections include two HDMI 2.0 ports, DisplayPort 1.4 and a 3.5 mm audio output. The adjustable stand provides height, tilt and pivot; a 100 × 100 mm VESA mounting bracket is included."
+    },
+    {
+      "id": "monitor-aoc-25g50z",
+      "name": "25G50Z",
+      "brand": "AOC",
+      "category": "monitor",
+      "price": 148,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_aoc_25g50z.webp"
+      ],
+      "short": "The AOC 25G50Z combines a 24.5-inch Full HD Fast IPS panel with 240 Hz native refresh and up to 260 Hz when overclocked. Adaptive Sync, a 1 ms GtG response and 0.3 ms MPRT make it well suited to fast competitive games.\n\nThe monitor has HDMI 2.0, DisplayPort 1.4 and an audio output. Its compact stand tilts, and the display supports a 100 × 100 mm VESA mount."
+    },
+    {
+      "id": "monitor-lenovo-legion-24-10",
+      "name": "Legion 24-10",
+      "brand": "Lenovo",
+      "category": "monitor",
+      "price": 149,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lenovo_legion_24_10.webp"
+      ],
+      "short": "Lenovo Legion 24-10 combines a 23.8-inch Full HD IPS panel with a 240 Hz refresh rate and 0.5 ms MPRT motion-blur mode. Its panel offers 300 nits typical brightness and 99% sRGB coverage, and supports VESA Adaptive-Sync.\n\nTwo HDMI 2.1 TMDS ports and DisplayPort 1.4 offer Full HD at up to 240 Hz, and a 3.5 mm output connects external audio. The stand offers 135 mm of height adjustment, tilt, swivel and pivot; 100 × 100 mm VESA mounting is supported."
+    },
+    {
+      "id": "monitor-lenovo-thinkvision-s27-4e",
+      "name": "ThinkVision S27-4e",
+      "brand": "Lenovo",
+      "category": "monitor",
+      "price": 151,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lenovo_thinkvision_s27_4e.webp"
+      ],
+      "short": "Lenovo ThinkVision S27-4e pairs a 27-inch Full HD IPS panel with a 100 Hz refresh rate. It provides 300 nits typical brightness, 1500:1 contrast, 99% sRGB coverage and a 4 ms gray-to-gray response in Extreme mode.\n\nIt has HDMI 1.4 for Full HD at 100 Hz and VGA for older equipment. The stand adjusts from −5° to +22° tilt, and the monitor supports a 100 × 100 mm VESA mount."
+    },
+    {
+      "id": "monitor-msi-mag-255xf",
+      "name": "MAG 255XF",
+      "brand": "MSI",
+      "category": "monitor",
+      "price": 160,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_msi_mag_255xf.webp"
+      ],
+      "short": "The MSI MAG 255XF combines a flat 24.5-inch Rapid IPS panel and Full HD resolution with up to 300 Hz over DisplayPort. MSI rates its fastest gray-to-gray transition at 0.5 ms and lists AMD FreeSync Premium, HDR Ready support, and 250-nit typical brightness.\n\nOne DisplayPort 1.4a, two HDMI 2.0b ports, and a headphone jack handle connections. HDMI tops out at 240 Hz in Full HD. The original stand tilts from −5° to 20°, and a 100 × 100 mm VESA mount is supported."
+    },
+    {
+      "id": "monitor-asus-tuf-gaming-vg249qm1a",
+      "name": "TUF Gaming VG249QM1A",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 191,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_tuf_gaming_vg249qm1a.webp"
+      ],
+      "short": "The ASUS TUF Gaming VG249QM1A uses a 23.8-inch 1920 × 1080 Fast IPS panel. It reaches up to 270 Hz over DisplayPort with overclocking, while Adaptive-Sync and ELMB help with motion in fast games.\n\nConnect via DisplayPort 1.2 or either of the two HDMI 2.0 inputs; HDMI tops out at 240 Hz. A tilt stand, headphone jack, and two 2 W speakers suit a compact desk."
+    },
+    {
+      "id": "monitor-lenovo-legion-r25f-30",
+      "name": "Legion R25f-30",
+      "brand": "Lenovo",
+      "category": "monitor",
+      "price": 209,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lenovo_legion_r25f_30.webp"
+      ],
+      "short": "Lenovo Legion R25f-30 uses a 24.5-inch Full HD VA panel with a native 240 Hz refresh rate and an optional 280 Hz overclock. It offers 350 nits typical brightness, 3000:1 contrast, 99% sRGB coverage and 0.5 ms MPRT.\n\nConnections include two HDMI 2.1 ports, DisplayPort 1.4 and 3.5 mm line-out, plus built-in 3 W stereo speakers. The stand offers tilt, swivel, pivot and 135 mm height adjustment, with 100 × 100 mm VESA support."
+    },
+    {
+      "id": "monitor-aoc-q27g40ze",
+      "name": "Q27G40ZE",
+      "brand": "AOC",
+      "category": "monitor",
+      "price": 210,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_aoc_q27g40ze.webp"
+      ],
+      "short": "The AOC Q27G40ZE is a flat 27-inch QHD IPS gaming monitor with 2560 × 1440 resolution. Its model-addressed specifications show 240 Hz refresh with a 1 ms GtG response and 0.3 ms MPRT.\n\nIt offers HDMI, DisplayPort and audio output and is suited to fast PC gaming at 1440p."
+    },
+    {
+      "id": "monitor-benq-mobiuz-ex251-white",
+      "name": "MOBIUZ EX251 White",
+      "brand": "BenQ",
+      "category": "monitor",
+      "price": 233,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_benq_mobiuz_ex251_white.webp"
+      ],
+      "short": "The BenQ MOBIUZ EX251 is a 24.5-inch Full HD IPS gaming monitor with 220 Hz refresh, 1 ms GtG response and FreeSync. It supports HDR10 and carries VESA DisplayHDR 400 certification.\n\nTwo HDMI 2.0 inputs and a DisplayPort 1.2 input support video. Its USB-C upstream connection is data-only and feeds two USB-A ports. The factory stand tilts, and the display supports 100 × 100 mm VESA mounting."
+    },
+    {
+      "id": "monitor-lg-ultragear-27gp750-b",
+      "name": "UltraGear 27GP750-B",
+      "brand": "LG",
+      "category": "monitor",
+      "price": 241,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lg_ultragear_27gp750_b.webp"
+      ],
+      "short": "The LG UltraGear 27GP750-B is a 27-inch Full HD IPS monitor with 240 Hz refresh and a 1 ms GtG rating in its Faster mode. It supports HDR10, AMD FreeSync Premium and NVIDIA G-SYNC Compatible operation.\n\nTwo HDMI 2.0 ports, DisplayPort 1.4 and headphone output handle connections. The factory stand offers tilt, 110 mm of height adjustment and pivot, with a 100 × 100 mm VESA alternative."
+    },
+    {
+      "id": "monitor-lenovo-legion-27q-10",
+      "name": "Legion 27Q-10",
+      "brand": "Lenovo",
+      "category": "monitor",
+      "price": 249,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lenovo_legion_27q_10.webp"
+      ],
+      "short": "Lenovo Legion 27Q-10 has a 27-inch QHD IPS panel with VESA Adaptive-Sync, 300 nits typical brightness, 99% sRGB coverage and a 0.5 ms MPRT motion-blur mode. It reaches 240 Hz at native resolution over DisplayPort 1.4.\n\nTwo HDMI 2.1 TMDS inputs support QHD at up to 144 Hz, and a 3.5 mm audio output is available. The stand provides up to 135 mm of lift, tilt, swivel and pivot, or the panel can be mounted to a 100 × 100 mm VESA arm."
+    },
+    {
+      "id": "monitor-gsan-gs-2105",
+      "name": "GS-2105",
+      "brand": "GSAN",
+      "category": "monitor",
+      "price": 256,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_gsan_gs_2105.webp"
+      ],
+      "short": "The GSAN GS-2105 is a 21.5-inch Full HD touch monitor for checkout counters and other point-of-sale workstations. GSAN specifies a flat capacitive screen with ten touch points.\n\nThe black model has a metal rear housing and a desktop stand. GSAN lists VGA and USB connectivity for the GS-2105; the exact HDMI configuration of the local unit is not confirmed."
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg259cms",
+      "name": "ROG Strix XG259CMS",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 275,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_xg259cms.webp"
+      ],
+      "short": "The ASUS ROG Strix XG259CMS pairs a 24.5-inch Full HD Fast IPS panel with up to 310 Hz overclocked and a 1 ms GtG rating. Adaptive-Sync and ELMB Sync are built in for fast-paced play.\n\nDisplayPort 1.4, HDMI 2.0 and USB-C with DisplayPort Alt Mode are available; USB-C supplies up to 7.5 W. The adjustable stand supports height, tilt, swivel and pivot."
+    },
+    {
+      "id": "monitor-gsan-gs-2308",
+      "name": "GS-2308",
+      "brand": "GSAN",
+      "category": "monitor",
+      "price": 289,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_gsan_gs_2308.webp"
+      ],
+      "short": "The GSAN GS-2308 Black is a 23.8-inch Full HD touchscreen for retail, hospitality and other point-of-sale setups. Its screen resolution is 1920 × 1080.\n\nThe listed Expert Zone variant has metal rear housing and an L5-B metal desktop base. HDMI and VGA handle video, and the monitor lists a USB Type-B connection for touch input."
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg32wcs",
+      "name": "ROG Strix XG32WCS",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 318,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_xg32wcs.webp"
+      ],
+      "short": "The ASUS ROG Strix XG32WCS uses a 31.5-inch 2560 × 1440 Fast VA panel with a 1500R curve, up to 180 Hz and a 1 ms GtG rating. Its wraparound shape suits immersive gaming.\n\nDisplayPort 1.4 and USB-C with DisplayPort Alt Mode can reach 180 Hz; HDMI 2.0 tops out at 144 Hz. The stand provides height, swivel and tilt adjustment."
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg259qns",
+      "name": "ROG Strix XG259QNS",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 386,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_xg259qns.webp"
+      ],
+      "short": "The ASUS ROG Strix XG259QNS uses a 24.5-inch Full HD Fast IPS panel with up to 380 Hz overclocked and 1 ms GtG (0.3 ms minimum). It combines Adaptive-Sync and ELMB Sync for competitive play.\n\nDisplayPort 1.4 enables the top refresh rate, while the two HDMI 2.0 ports reach up to 240 Hz. The monitor also has a two-port USB-A hub, headphone jack and a height-adjustable stand with tilt, swivel and pivot."
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg259qng-w",
+      "name": "ROG Strix XG259QNG-W",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 416,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_xg259qng_w.webp"
+      ],
+      "short": "The white ASUS ROG Strix XG259QNG-W is a 24.5-inch Full HD Fast IPS esports monitor with up to 380 Hz overclocked. ASUS rates it at 1 ms GtG, with a 0.3 ms minimum.\n\nThe monitor connects via DisplayPort 1.4 or either HDMI 2.0 port. It adds a two-port USB-A hub and headphone output, with height, tilt, swivel and pivot adjustment on the factory stand."
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg259qns-w",
+      "name": "ROG Strix XG259QNS-W",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 428,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_xg259qns_w.webp"
+      ],
+      "short": "The white ASUS ROG Strix XG259QNS-W features a 24.5-inch Full HD Fast IPS panel with an overclocked maximum of 380 Hz and a 1 ms GtG rating (0.3 ms minimum). Its high refresh rate targets competitive play.\n\nDisplayPort 1.4 provides access to the maximum refresh rate. Two HDMI 2.0 inputs, a two-port USB-A hub, headphone output and a stand with height, tilt, swivel and pivot adjustments round out the setup."
+    },
+    {
+      "id": "monitor-asus-rog-strix-xg27acms",
+      "name": "ROG Strix XG27ACMS",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 459,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_xg27acms.webp"
+      ],
+      "short": "The ASUS ROG Strix XG27ACMS is a 27-inch 2560 × 1440 Fast IPS monitor rated for up to 320 Hz overclocked and a 0.3 ms minimum response time. Its combination of QHD and high refresh targets sharp, fast gameplay.\n\nIt has DisplayPort 1.4, HDMI 2.1 FRL, and USB-C with DisplayPort Alt Mode and up to 15 W power delivery. The stand adjusts for height, tilt, swivel, and pivot."
+    },
+    {
+      "id": "monitor-msi-mpg-242r-x60n",
+      "name": "MPG 242R X60N",
+      "brand": "MSI",
+      "category": "monitor",
+      "price": 681,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_msi_mpg_242r_x60n.webp"
+      ],
+      "short": "The MSI MPG 242R X60N uses a flat 24.1-inch Full HD Rapid TN panel built for competitive play, with a 600 Hz refresh rate and 0.1 ms minimum GtG response. It is VESA DisplayHDR 400 certified and supports G-SYNC Compatible and FreeSync Premium. An optional 610 Hz overclock requires DisplayPort and firmware v013 or newer.\n\nConnections include DisplayPort 1.4a, two HDMI 2.1 ports, USB-C with DisplayPort Alt Mode and up to 98 W Power Delivery, a USB 2.0 hub, and a headphone output. The original stand adjusts for height, tilt, swivel, and pivot; a 100 × 100 mm VESA mount is also supported."
+    },
+    {
+      "id": "monitor-asus-proart-display-pa348cgv",
+      "name": "ProArt Display PA348CGV",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 689,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_proart_display_pa348cgv.webp"
+      ],
+      "short": "The ASUS ProArt PA348CGV pairs a 34-inch 21:9 IPS panel with 3440 × 1440 resolution and up to 120 Hz. Its Calman-verified factory calibration targets ΔE below 2, with 98% DCI-P3 and 100% sRGB for color-sensitive editing.\n\nUSB-C carries display and up to 90 W of power; DisplayPort, dual HDMI, and a four-port USB hub complete the connections. The adjustable stand helps position the ultrawide canvas for editing and multitasking."
+    },
+    {
+      "id": "monitor-asus-rog-strix-5k-xg27jcg",
+      "name": "ROG Strix 5K XG27JCG",
+      "brand": "ASUS",
+      "category": "monitor",
+      "price": 799,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_asus_rog_strix_5k_xg27jcg.webp"
+      ],
+      "short": "The ASUS ROG Strix 5K XG27JCG uses a 27-inch Fast IPS panel with two modes: 5120 × 2880 at up to 180 Hz overclocked for detail, or 2560 × 1440 at up to 330 Hz for competitive play.\n\nConnections include DisplayPort 1.4 DSC, two HDMI 2.1 ports, USB-C with 15 W power delivery and a USB-A hub. The adjustable stand and dual display modes let it serve both detail work and high-refresh gaming."
     }
   ]
 }
