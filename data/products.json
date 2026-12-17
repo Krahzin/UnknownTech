@@ -1914,6 +1914,19 @@
         "/assets/img/products/MONTECH_TEN_WHITE.webp"
       ],
       "short": "MONTECH TEN White Modular Micro-ATX Gaming Case features full-mesh ventilated panels over a modular white steel and plastic chassis (456 × 196.5 × 327.65 mm outer / 420 × 185 × 293 mm main frame) configurable into three distinct build modes (M1 Airflow, M2 Liquid, and I3 SFF), supporting Micro-ATX and Mini-ITX in M1/M2, or Mini-ITX only in I3. The case has 4 horizontal or 3 vertical expansion slots, up to 2× 3.5\" HDD and 4× 2.5\" SSD mounts in M1/M2, or up to 3× 2.5\" SSD mounts in I3, and a front I/O panel with USB-C (20Gbps), two USB 3.0 ports, and a headset audio jack. Out of the box, it includes one pre-installed white 92mm rear PWM exhaust fan while supporting up to nine 120mm (or six 140mm) fans across the top, side, and bottom, up to a 360mm radiator (depending on layout and GPU orientation), graphics cards up to 425 mm when mounted horizontally in M1, or up to 410 mm in M2/I3 or when mounted vertically, CPU air coolers up to 155mm tall (52mm in I3 mode), and ATX, SFX-L, or SFX power supplies in M1/M2, or SFX-L/SFX only in I3."
+    },
+    {
+      "id": "deepcool-ch360-digital-wh",
+      "name": "CH360 DIGITAL WH ARGB Micro-ATX Gaming Case White",
+      "brand": "DEEPCOOL",
+      "category": "case",
+      "price": 74,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_DeepCool_CH360_DIGITAL_WH.webp"
+      ],
+      "short": "The DeepCool CH360 DIGITAL WH ARGB White mATX Gaming Case features a mesh front, a hybrid tempered-glass and mesh side panel, and a dual-status display for CPU and GPU temperature or utilization. Its white SPCC steel and ABS chassis measures 428 × 215 × 431 mm (L × W × H) and supports Micro-ATX and Mini-ITX motherboards, four expansion slots, two 3.5-inch bays, and up to three 2.5-inch mounting positions. The front I/O includes USB-C, USB 3.0, and a combo audio jack.\n\nOut of the box, it includes two 140 mm front PWM ARGB fans and one 120 mm rear ARGB fan. It supports up to three 120 mm or two 140 mm front fans, two 120/140 mm top fans, one 120 mm rear fan, and two 120 mm PSU-shroud fans. Radiator support is up to 360 mm front, 240 mm top, or 120 mm rear. GPU clearance is up to 378 mm, or 320 mm with a front-mounted radiator. It fits CPU coolers up to 165 mm tall and ATX PSUs up to 160 mm long."
     }
   ]
 }
