@@ -1927,6 +1927,461 @@
         "/assets/img/products/UnknownTech_DeepCool_CH360_DIGITAL_WH.webp"
       ],
       "short": "The DeepCool CH360 DIGITAL WH ARGB White mATX Gaming Case features a mesh front, a hybrid tempered-glass and mesh side panel, and a dual-status display for CPU and GPU temperature or utilization. Its white SPCC steel and ABS chassis measures 428 × 215 × 431 mm (L × W × H) and supports Micro-ATX and Mini-ITX motherboards, four expansion slots, two 3.5-inch bays, and up to three 2.5-inch mounting positions. The front I/O includes USB-C, USB 3.0, and a combo audio jack.\n\nOut of the box, it includes two 140 mm front PWM ARGB fans and one 120 mm rear ARGB fan. It supports up to three 120 mm or two 140 mm front fans, two 120/140 mm top fans, one 120 mm rear fan, and two 120 mm PSU-shroud fans. Radiator support is up to 360 mm front, 240 mm top, or 120 mm rear. GPU clearance is up to 378 mm, or 320 mm with a front-mounted radiator. It fits CPU coolers up to 165 mm tall and ATX PSUs up to 160 mm long."
+    },
+    {
+      "id": "case-montech-tg3-white",
+      "name": "TG3 WHITE",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 76,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_TG3_White.webp"
+      ],
+      "short": "The MONTECH TG3 White ATX Gaming Case uses panoramic glass and a tiered interior and measures 465 × 239 × 523 mm (L × W × H). It supports ATX, Micro-ATX, and Mini-ITX, including back-connect support, provides seven expansion slots, and accommodates up to one 3.5-inch HDD and two 2.5-inch SSDs. The I/O includes USB-C, two USB 3.0 ports, and headset connectivity.\n\nOut of the box, it includes a GF360 U REV 360 mm side fan assembly and a GF120 U 120 mm rear fan. Fan support covers three 120/140 mm top fans, three 120 mm side fans, two 120 mm shroud fans, and a 120/140 mm rear fan. Maximum radiator sizes are 360 mm top, 240 mm side, and 120 mm rear; component clearances are up to 430 mm for the GPU, 180 mm for the CPU cooler, and 250 mm for an ATX PSU."
+    },
+    {
+      "id": "case-deepcool-r-cg580-whada4-g-2",
+      "name": "CG580 4F V2 WHITE",
+      "brand": "DEEPCOOL",
+      "category": "case",
+      "price": 77,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_DEEPCOOL_CG580_4F_V2_White.webp"
+      ],
+      "short": "The DeepCool CG580 4F V2 WH is a white single-chamber ATX case with panoramic tempered-glass panels. Its 437 × 235 × 501 mm chassis supports Mini-ITX, Micro-ATX and ATX boards, including rear-connector Micro-ATX and ATX models. It has seven expansion slots, two 3.5-inch bays, two 2.5-inch bays, two USB-A 3.0 ports, a Gen 2 USB-C port and a headset jack.\n\nOut of the box, it includes three reverse-blade 120 mm PWM ARGB side fans and one standard 120 mm PWM ARGB rear fan. It takes radiators up to 360 mm at the top or side and 140 mm at the rear. GPU clearance is 410 mm, reduced to 262 mm with a side-mounted 360 mm radiator and fans. Air coolers up to 176 mm and ATX PSUs up to 210 mm fit. The bottom position can hold a 120 mm fan or a 3.5-inch drive, not both."
+    },
+    {
+      "id": "case-montech-air-903-max-white",
+      "name": "AIR 903 MAX WHITE",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 78,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_AIR_903_MAX_White.webp"
+      ],
+      "short": "The MONTECH AIR 903 MAX White ATX Gaming Case uses a mesh front and tempered-glass side panel and measures 478 × 230 × 493 mm (L × W × H). It supports E-ATX, ATX, Micro-ATX, and Mini-ITX, provides seven expansion slots, and accommodates up to two 3.5-inch HDDs and five 2.5-inch SSDs. The I/O includes USB-C, two USB 3.0 ports, and headset connectivity.\n\nOut of the box, it includes three 140 mm front HP140 ARGB PWM fans and one 140 mm non-ARGB PWM rear fan. Fan support covers three 120 or 140 mm front fans, three 120 mm or two 140 mm top fans, two 120 mm shroud fans, and a 120/140 mm rear fan. Maximum radiator sizes are 360 mm front and top; component clearances are up to 400 mm for the GPU, 180 mm for the CPU cooler, and 240 mm for an ATX PSU."
+    },
+    {
+      "id": "case-xigmatek-en49651",
+      "name": "MOON DGT BLACK",
+      "brand": "XIGMATEK",
+      "category": "case",
+      "price": 77,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_XIGMATEK_MOON_DGT_Black.webp"
+      ],
+      "short": "The Xigmatek Moon DGT Black features a steel frame, a curved-glass showcase and an integrated digital display. The chassis measures 495 × 225 × 485 mm (L × W × H), supports E-ATX, ATX, Micro-ATX and Mini-ITX boards, and includes seven expansion slots. With side fans fitted, E-ATX motherboard width is limited to 285 mm. Front I/O provides USB 3.0, USB 2.0 and HD audio. Storage includes a shared 3.5/2.5-inch mount, a dedicated 3.5-inch bay and a 2.5-inch bracket.\n\nOut of the box, EN49651 includes three reverse-blade J22A PWM ARGB fans and one standard J22A PWM ARGB fan. The case supports up to six fans and a top radiator up to 360 mm. GPU length is limited to 420 mm, CPU cooler height to 175 mm and ATX PSU length to 220 mm."
+    },
+    {
+      "id": "case-gamdias-atlas-m4",
+      "name": "ATLAS M4 BLACK",
+      "brand": "GAMDIAS",
+      "category": "case",
+      "price": 77,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_GAMDIAS_ATLAS_M4_Black.webp"
+      ],
+      "short": "The GAMDIAS ATLAS M4 Black mid-tower pairs front and left panoramic tempered glass with a 430 × 235 × 434 mm steel and ABS chassis. It supports ATX, Micro-ATX, Mini-ITX and compatible rear-connector boards, with seven expansion slots and space for two 2.5-inch drives or one 3.5-inch and one 2.5-inch drive. The I/O includes 10 Gbps USB-C, two USB 3.0 ports, HD audio and lighting control.\n\nOut of the box, it includes three bottom and one rear 120 mm PWM ARGB fans and an eight-port hub. It supports three top and three bottom 120 mm fans, one rear 120/140 mm fan, a 360 mm top radiator or a 120 mm rear radiator. GPU clearance is 425 mm, CPU cooler clearance is 175 mm, and maximum PSU length is 160 mm; check AC inlet orientation for PSU fit."
+    },
+    {
+      "id": "case-montech-sky-two-blk",
+      "name": "SKY TWO BLACK",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 88,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_SKY_TWO_Black.webp"
+      ],
+      "short": "The MONTECH SKY TWO Black ATX Gaming Case uses panoramic front and side glass with mesh ventilation and measures 430 × 215 × 490 mm (L × W × H). It supports ATX, Micro-ATX, and Mini-ITX, provides seven expansion slots, and accommodates up to two 3.5-inch HDDs and three 2.5-inch SSDs. The I/O includes USB-C, two USB 3.0 ports, and headset connectivity.\n\nOut of the box, it includes two 120 mm RX120 ARGB PWM side fans, one RX120 on the PSU shroud, and one AX120 ARGB PWM rear fan. Fan support covers three 120 mm or two 140 mm top fans, two 120 mm side fans, two 120 mm shroud fans, and one 120 mm rear fan. Maximum radiator sizes are 360 mm top and 120 mm rear; component clearances are up to 400 mm for the GPU, 168 mm for the CPU cooler, and 210 mm for an ATX PSU."
+    },
+    {
+      "id": "case-phanteks-ph-xt523vm1-dbk01-bl",
+      "name": "XT VIEW MATRIX BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 88,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_XT_VIEW_MATRIX_Black.webp"
+      ],
+      "short": "The Phanteks XT View Matrix Black pairs near-seamless glass with a 600-LED Matrix display tucked behind woven fabric and supports E-ATX boards up to 280 mm wide alongside ATX, Micro-ATX, and Mini-ITX. It has seven expansion slots, two USB-A 3.0 ports, USB-C 3.2 Gen 2×2, and a headset jack. The drive bracket fits two 3.5-inch drives or one 3.5-inch and two 2.5-inch drives.\n\nOut of the box, the Matrix display and three M25-120 D-RGB fans are included. The case offers nine 120 mm fan positions, a 360 mm top radiator mount, and a 240 mm side mount when using the optional vertical GPU bracket. It fits GPUs up to 415 mm long, CPU coolers up to 184 mm tall, and a PSU up to 270 mm long."
+    },
+    {
+      "id": "case-montech-sky-two-white",
+      "name": "SKY TWO WHITE",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 91,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_SKY_TWO_White.webp"
+      ],
+      "short": "The MONTECH SKY TWO White ATX Gaming Case uses panoramic front and side glass with mesh ventilation and measures 430 × 215 × 490 mm (L × W × H). It supports ATX, Micro-ATX, and Mini-ITX, provides seven expansion slots, and accommodates up to two 3.5-inch HDDs and three 2.5-inch SSDs. The I/O includes USB-C, two USB 3.0 ports, and headset connectivity.\n\nOut of the box, it includes two 120 mm RX120 ARGB PWM side fans, one RX120 on the PSU shroud, and one AX120 ARGB PWM rear fan. Fan support covers three 120 mm or two 140 mm top fans, two 120 mm side fans, two 120 mm shroud fans, and one 120 mm rear fan. Maximum radiator sizes are 360 mm top and 120 mm rear; component clearances are up to 400 mm for the GPU, 168 mm for the CPU cooler, and 210 mm for an ATX PSU."
+    },
+    {
+      "id": "case-phanteks-ph-xt523vm1-dwt01",
+      "name": "XT VIEW MATRIX WHITE",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 92,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_XT_VIEW_MATRIX_White.webp"
+      ],
+      "short": "The Phanteks XT View Matrix White pairs near-seamless glass with a 600-LED Matrix display tucked behind woven fabric and supports E-ATX boards up to 280 mm wide alongside ATX, Micro-ATX, and Mini-ITX. It has seven expansion slots, two USB-A 3.0 ports, USB-C 3.2 Gen 2×2, and a headset jack. The drive bracket fits two 3.5-inch drives or one 3.5-inch and two 2.5-inch drives.\n\nOut of the box, the Matrix display and three M25-120 D-RGB fans are included. The case offers nine 120 mm fan positions, a 360 mm top radiator mount, and a 240 mm side mount when using the optional vertical GPU bracket. It fits GPUs up to 415 mm long, CPU coolers up to 184 mm tall, and a PSU up to 270 mm long."
+    },
+    {
+      "id": "case-gamdias-gamdias-p3-bk",
+      "name": "ATHENA P3 BLACK",
+      "brand": "GAMDIAS",
+      "category": "case",
+      "price": 97,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_GAMDIAS_ATHENA_P3_Black.webp"
+      ],
+      "short": "The GAMDIAS ATHENA P3 Black mid-tower has a two-tone vertical-bar mesh front, a tempered-glass left panel, and a 500 × 238 × 500 mm steel and ABS chassis. It supports E-ATX, ATX, Micro-ATX, Mini-ITX and compatible rear-connector boards, has seven expansion slots, and fits two 3.5-inch plus one 2.5-inch drive or one 3.5-inch plus three 2.5-inch drives. The I/O includes USB-C, two USB 3.0 ports, HD audio and lighting control.\n\nOut of the box, it includes three front and one rear 140 mm PWM fans plus an eight-port hub. It supports up to three 120/140 mm fans each at the front and top, two at the bottom and one at the rear; radiator limits are 420 mm front, 360 mm top and 140 mm rear. It fits GPUs up to 430 mm, CPU coolers up to 180 mm and PSUs up to 220 mm."
+    },
+    {
+      "id": "case-deepcool-r-cg590u-bkaga5-g",
+      "name": "CG590U 5F BLACK",
+      "brand": "DEEPCOOL",
+      "category": "case",
+      "price": 98,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_DEEPCOOL_CG590U_5F_Black.webp"
+      ],
+      "short": "The DeepCool CG590U 5F is a black dual-chamber ATX case with a curved panoramic glass panel. The 460 × 285 × 460 mm chassis fits Mini-ITX, Micro-ATX and ATX boards, including rear-connector Micro-ATX and ATX designs. It has seven expansion slots and top I/O with two USB-A 3.0 ports, one Gen 2 USB-C port and a combo audio jack.\n\nOut of the box, it includes three 120 mm reverse-blade PWM ARGB side fans and two standard 120 mm PWM ARGB rear fans. It supports up to eleven fans and radiator mounting up to 360 mm at the top, side or bottom, plus 120 mm at the rear. It fits GPUs up to 410 mm, air coolers up to 160 mm and ATX PSUs up to 210 mm."
+    },
+    {
+      "id": "case-phanteks-ph-nv523tg-dbk02-blk",
+      "name": "NV5 MKII BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 100,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_NV5_MKII_Black.webp"
+      ],
+      "short": "The Phanteks NV5 MKII Black uses a steel chassis and near-seamless glass panels, with mesh ventilation and support for rear-connector motherboards. It fits Mini-ITX through E-ATX (up to 280 mm wide without the GPU support bracket), offers seven expansion slots, and has USB-C, two USB-A 3.0 ports and audio I/O.\n\nOut of the box, the integrated D-RGB controller and GPU bracket come with the chassis; cooling fans are separate. Eight 120 mm fan positions cover the top, side, rear and bottom. It accepts 360 mm top and side radiators and a 120 mm rear radiator, with clearance for a 440 mm GPU, 180 mm CPU cooler and 230 mm power supply."
+    },
+    {
+      "id": "case-montech-king-45-pro-blk",
+      "name": "KING 45 PRO BLACK",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 105,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_KING_45_PRO_Black.webp"
+      ],
+      "short": "The MONTECH KING 45 PRO Black ATX Gaming Case uses a curved glass front and dual-chamber layout and measures 450 × 245 × 462 mm (L × W × H). It supports ATX, Micro-ATX, and Mini-ITX, provides seven expansion slots, and accommodates up to two 3.5-inch HDDs and two 2.5-inch SSDs. The I/O includes USB-C, two USB 3.0 ports, and headset connectivity.\n\nOut of the box, it includes three 120 mm RX120 PRO bottom fans and one 120 mm AX120 PRO rear fan. Fan support covers three 120 mm or two 140 mm fans each at the top and bottom, and one 120/140 mm rear fan. Maximum radiator sizes are 360 mm top and 120 mm rear; component clearances are up to 435 mm for the GPU, 187 mm for the CPU cooler, and 180 mm for an ATX PSU."
+    },
+    {
+      "id": "case-phanteks-ph-nv523tg-dmw02",
+      "name": "NV5 MKII WHITE",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 108,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_NV5_MKII_White.webp"
+      ],
+      "short": "The Phanteks NV5 MKII White uses a steel chassis and near-seamless glass panels, with mesh ventilation and support for rear-connector motherboards. It fits Mini-ITX through E-ATX (up to 280 mm wide without the GPU support bracket), offers seven expansion slots, and has USB-C, two USB-A 3.0 ports and audio I/O.\n\nOut of the box, the integrated D-RGB controller and GPU bracket come with the chassis; cooling fans are separate. Eight 120 mm fan positions cover the top, side, rear and bottom. It accepts 360 mm top and side radiators and a 120 mm rear radiator, with clearance for a 440 mm GPU, 180 mm CPU cooler and 230 mm power supply."
+    },
+    {
+      "id": "case-montech-hs01-pro-blk",
+      "name": "HS01 PRO BLACK",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 107,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_HS01_PRO_Black.webp"
+      ],
+      "short": "MONTECH HS01 PRO Black is a 480 × 240 × 480 mm ATX mid-tower with a mesh front and reversible tempered-glass side panel. It supports ATX, Micro-ATX and Mini-ITX motherboards, including compatible back-connect models, and has seven expansion slots, room for up to two 3.5-inch drives or four 2.5-inch drives, two USB 3.0 Type-A ports, a USB-C port, and separate audio and mic jacks.\n\nOut of the box, it includes five GF120 V2 ARGB fans: three bottom and two rear. It supports three 120 mm top fans, three 120 mm bottom fans, two 120 mm rear fans, three 120 mm or two 140 mm front fans, and radiators up to 360 mm on top (123 mm maximum width) or 240 mm on the bottom. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and the case supports ATX or SFX power supplies, with a listed maximum PSU length of 200 mm."
+    },
+    {
+      "id": "case-montech-hs01-pro-white",
+      "name": "HS01 PRO WHITE",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 109,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_HS01_PRO_White.webp"
+      ],
+      "short": "MONTECH HS01 PRO White is a 480 × 240 × 480 mm ATX mid-tower with a mesh front and reversible tempered-glass side panel. It supports ATX, Micro-ATX and Mini-ITX motherboards, including compatible back-connect models, and has seven expansion slots, room for up to two 3.5-inch drives or four 2.5-inch drives, two USB 3.0 Type-A ports, a USB-C port, and separate audio and mic jacks.\n\nOut of the box, it includes five GF120 V2 ARGB fans: three bottom and two rear. It supports three 120 mm top fans, three 120 mm bottom fans, two 120 mm rear fans, three 120 mm or two 140 mm front fans, and radiators up to 360 mm on top (123 mm maximum width) or 240 mm on the bottom. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and the case supports ATX or SFX power supplies, with a listed maximum PSU length of 200 mm."
+    },
+    {
+      "id": "case-montech-hs02-pro-blk",
+      "name": "HS02 PRO BLACK",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 116,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_HS02_PRO_Black.webp"
+      ],
+      "short": "MONTECH HS02 PRO Black is a 480 × 240 × 480 mm ATX mid-tower with a 8° curved glass front and reversible tempered-glass side panel. It supports ATX, Micro-ATX and Mini-ITX motherboards, including compatible back-connect models, and has seven expansion slots, room for up to two 3.5-inch drives or four 2.5-inch drives, two USB 3.0 Type-A ports, a USB-C port, and separate audio and mic jacks.\n\nOut of the box, it includes five GF120 V2 ARGB fans: three bottom and two rear. It supports three 120 mm top fans, three 120 mm bottom fans, two 120 mm rear fans, and radiators up to 360 mm on top (123 mm maximum width) or 240 mm on the bottom. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and the case supports ATX or SFX power supplies, with a listed maximum PSU length of 200 mm."
+    },
+    {
+      "id": "case-montech-hs02-pro-white",
+      "name": "HS02 PRO WHITE",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 117,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_HS02_PRO_White.webp"
+      ],
+      "short": "MONTECH HS02 PRO White is a 480 × 240 × 480 mm ATX mid-tower with a 8° curved glass front and reversible tempered-glass side panel. It supports ATX, Micro-ATX and Mini-ITX motherboards, including compatible back-connect models, and has seven expansion slots, room for up to two 3.5-inch drives or four 2.5-inch drives, two USB 3.0 Type-A ports, a USB-C port, and separate audio and mic jacks.\n\nOut of the box, it includes five GF120 V2 ARGB fans: three bottom and two rear. It supports three 120 mm top fans, three 120 mm bottom fans, two 120 mm rear fans, and radiators up to 360 mm on top (123 mm maximum width) or 240 mm on the bottom. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and the case supports ATX or SFX power supplies, with a listed maximum PSU length of 200 mm."
+    },
+    {
+      "id": "case-cougar-mx660-t",
+      "name": "MX660-T RGB BLACK",
+      "brand": "COUGAR",
+      "category": "case",
+      "price": 119,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_COUGAR_MX660_T_RGB_Black.webp"
+      ],
+      "short": "The Cougar MX660-T RGB Black pairs a transparent acrylic front with a tempered-glass side panel. This mid-tower measures 213 × 495 × 474 mm (W × H × D) and supports Mini-ITX through E-ATX, including CEB. It has seven horizontal and two vertical expansion slots, two 3.5-inch bays and five dedicated 2.5-inch positions, with two more available by converting the HDD bays. Front I/O includes USB-C, two USB 3.0 ports, separate audio and microphone jacks and an RGB control button.\n\nOut of the box, it includes three front 120 mm VK120 ARGB fans. The case supports up to eight fans, either a front or top 360 mm radiator, and a rear 120 mm radiator. A top 360 mm radiator is limited to 30 mm thickness and cannot be used with three front 120 mm fans. GPU, CPU cooler and PSU limits are 410 mm, 165 mm and 200 mm respectively."
+    },
+    {
+      "id": "case-gamdias-atlas-p2-cg-digit-bk",
+      "name": "ATLAS P2 CG BLACK",
+      "brand": "GAMDIAS",
+      "category": "case",
+      "price": 127,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_GAMDIAS_ATLAS_P2_CG_Black.webp"
+      ],
+      "short": "The GAMDIAS ATLAS P2 CG Black mid-tower uses a one-piece curved tempered-glass panel for a 270° view and a built-in monitor for system information or ambient temperature. The 475 × 238 × 500 mm steel and ABS chassis supports ATX, Micro-ATX, Mini-ITX and compatible rear-connector boards, with seven expansion slots and room for two 3.5-inch plus one 2.5-inch drive or one 3.5-inch plus three 2.5-inch drives. I/O includes USB-C, USB 3.0, HD audio, lighting and monitor-mode controls.\n\nOut of the box, it includes three side and one rear 120 mm ARGB PWM fans and an eight-port hub. It accepts up to three fans each at the top, side and bottom plus one at the rear, with radiator limits of 360 mm top, 280 mm side and 140 mm rear. GPU clearance is 430 mm, CPU cooler clearance is 180 mm and maximum PSU length is 220 mm."
+    },
+    {
+      "id": "case-gamdias-atlas-p6-cg",
+      "name": "ATLAS P6 CG BLACK",
+      "brand": "GAMDIAS",
+      "category": "case",
+      "price": 140,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_GAMDIAS_ATLAS_P6_CG_Black.webp"
+      ],
+      "short": "The GAMDIAS ATLAS P6 CG Black mid-tower features three-sided curved tempered glass, a dual-chamber layout and an integrated showcase stage with a spotlight. Its 432 × 285 × 465 mm steel and ABS chassis supports ATX, Micro-ATX, Mini-ITX and compatible rear-connector boards, with seven expansion slots and room for two 3.5-inch plus one 2.5-inch drive or one 3.5-inch plus two 2.5-inch drives. I/O includes 20 Gbps USB-C, two USB 3.0 ports, HD audio, lighting control and a spotlight switch.\n\nOut of the box, it includes three bottom and one rear 120 mm NOTUS M1 PWM ARGB fans, dual ARGB strips and an eight-port hub. It supports up to three 120 mm or two 140 mm top fans, three bottom 120 mm fans and one rear 120 mm fan, and accepts up to a 360 mm top or 120 mm rear radiator. It fits GPUs up to 425 mm, CPU coolers up to 165 mm and PSUs up to 200 mm."
+    },
+    {
+      "id": "case-montech-king-95-pro-blk",
+      "name": "KING 95 PRO GENTLEMAN BLACK",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 141,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_KING_95_PRO_Gentleman_Black.webp"
+      ],
+      "short": "MONTECH KING 95 PRO Gentleman Black is a 475 × 300 × 442 mm dual-chamber ATX mid-tower with 4 mm curved tempered glass and an included alternative mesh front. It supports ATX, Micro-ATX and Mini-ITX motherboards, has seven expansion slots, offers space for up to five 3.5-inch drives or eight 2.5-inch drives, and has two USB 3.0 Type-A ports, USB-C, and separate audio and mic jacks.\n\nOut of the box, it includes two 140 mm side and three 120 mm bottom reverse-blade ARGB PWM fans, one 120 mm rear ARGB PWM fan, and a 10-port controller. Radiators fit up to 360 mm on top, 240 mm on the side (60 mm maximum thickness) or 120 mm at the rear. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and ATX PSUs can be up to 185 mm long."
+    },
+    {
+      "id": "case-montech-king-95-pro-white",
+      "name": "KING 95 PRO PURE WHITE",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 144,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_KING_95_PRO_Pure_White.webp"
+      ],
+      "short": "MONTECH KING 95 PRO Pure White is a 475 × 300 × 442 mm dual-chamber ATX mid-tower with 4 mm curved tempered glass and an included alternative mesh front. It supports ATX, Micro-ATX and Mini-ITX motherboards, has seven expansion slots, offers space for up to five 3.5-inch drives or eight 2.5-inch drives, and has two USB 3.0 Type-A ports, USB-C, and separate audio and mic jacks.\n\nOut of the box, it includes two 140 mm side and three 120 mm bottom reverse-blade ARGB PWM fans, one 120 mm rear ARGB PWM fan, and a 10-port controller. Radiators fit up to 360 mm on top, 240 mm on the side (60 mm maximum thickness) or 120 mm at the rear. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and ATX PSUs can be up to 185 mm long."
+    },
+    {
+      "id": "case-montech-king-95-pro-pb",
+      "name": "KING 95 PRO PRUSSIAN BLUE",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 152,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_KING_95_PRO_Prussian_Blue.webp"
+      ],
+      "short": "MONTECH KING 95 PRO Prussian Blue is a 475 × 300 × 442 mm dual-chamber ATX mid-tower with 4 mm curved tempered glass and an included alternative mesh front. It supports ATX, Micro-ATX and Mini-ITX motherboards, has seven expansion slots, offers space for up to five 3.5-inch drives or eight 2.5-inch drives, and has two USB 3.0 Type-A ports, USB-C, and separate audio and mic jacks.\n\nOut of the box, it includes two 140 mm side and three 120 mm bottom reverse-blade ARGB PWM fans, one 120 mm rear ARGB PWM fan, and a 10-port controller. Radiators fit up to 360 mm on top, 240 mm on the side (60 mm maximum thickness) or 120 mm at the rear. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and ATX PSUs can be up to 185 mm long."
+    },
+    {
+      "id": "case-montech-king-95-pro-red",
+      "name": "KING 95 PRO VIBRANT RED",
+      "brand": "MONTECH",
+      "category": "case",
+      "price": 157,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MONTECH_KING_95_PRO_Vibrant_Red.webp"
+      ],
+      "short": "MONTECH KING 95 PRO Vibrant Red is a 475 × 300 × 442 mm dual-chamber ATX mid-tower with 4 mm curved tempered glass and an included alternative mesh front. It supports ATX, Micro-ATX and Mini-ITX motherboards, has seven expansion slots, offers space for up to five 3.5-inch drives or eight 2.5-inch drives, and has two USB 3.0 Type-A ports, USB-C, and separate audio and mic jacks.\n\nOut of the box, it includes two 140 mm side and three 120 mm bottom reverse-blade ARGB PWM fans, one 120 mm rear ARGB PWM fan, and a 10-port controller. Radiators fit up to 360 mm on top, 240 mm on the side (60 mm maximum thickness) or 120 mm at the rear. GPU clearance is 420 mm, CPU cooler clearance is 175 mm, and ATX PSUs can be up to 185 mm long."
+    },
+    {
+      "id": "case-tryx-c-f500f-fm1e-g0k",
+      "name": "FLOVA F50 BLACK",
+      "brand": "TRYX",
+      "category": "case",
+      "price": 166,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_TRYX_FLOVA_F50_Black.webp"
+      ],
+      "short": "The TRYX FLOVA F50 Black is an ATX mid-tower with a fabric front and tempered-glass side. It measures 481 × 240 × 501 mm (D × W × H) and takes ATX, Micro-ATX and Mini-ITX boards, with manufacturer-listed back-connect support for ATX. It has seven expansion slots, 40 mm of cable-management space, two USB-A 3.2 Gen 1 ports, USB-C 3.2 Gen 2×2 and a combo audio jack.\n\nOut of the box, the F50 includes a cross-flow fan and one TRYX ROTA 120 fan. GPU clearance is 360 mm with the cross-flow fan fitted, or 420 mm with it removed. It supports up to 360 mm radiators at the top or front, up to 280 mm at the side and 120 mm at the rear, plus CPU coolers up to 170 mm and ATX PSUs up to 200 mm."
+    },
+    {
+      "id": "case-deepcool-r-cl6600-whnna0-g",
+      "name": "CL6600 WHITE / WOOD",
+      "brand": "DEEPCOOL",
+      "category": "case",
+      "price": 174,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_DEEPCOOL_CL6600_White_Wood.webp"
+      ],
+      "short": "The DeepCool CL6600 WH is a white split-chamber ATX case with tempered glass, a raised cooling compartment and real wood trim. It measures 457.5 × 235 × 533.5 mm and fits Mini-ITX, Micro-ATX and ATX boards, including rear-connector Micro-ATX and ATX designs. It has seven expansion slots, two USB-A 3.0 ports, a Gen 2 USB-C port and a combo audio jack.\n\nOut of the box, it includes a top-mounted 360 mm liquid cooler with three 120 mm FDB fans and two 120 mm reverse-blade ARGB bottom fans. The rear accepts a 120 mm radiator. GPU clearance is 413 mm without front fans or 388 mm with a front fan installed. The case fits CPU air coolers up to 175 mm and ATX PSUs up to 160 mm, or SFX and SFX-L units."
+    },
+    {
+      "id": "case-phanteks-ph-es524xtg-dbk01-b",
+      "name": "EVOLV X2 BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 181,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_EVOLV_X2_Black.webp"
+      ],
+      "short": "The Phanteks Evolv X2 Black uses a floating steel-and-aluminum chassis and three-sided tempered glass. It supports Mini-ITX through E-ATX (up to 280 mm wide) and rear-connector ATX boards. The I/O includes two USB-A 3.0 ports, USB-C 3.2 Gen 2×2 and a combo audio jack.\n\nOut of the box, integrated D-RGB lighting comes with the chassis; cooling fans are separate. It supports up to seven 120 mm fans (three top, one rear, three bottom) and a top 360 mm radiator, with clearance for a 380 mm GPU, 170 mm CPU cooler and 250 mm power supply."
+    },
+    {
+      "id": "case-deepcool-r-cl6600-bknna0-g-1",
+      "name": "CL6600 BLACK / WOOD",
+      "brand": "DEEPCOOL",
+      "category": "case",
+      "price": 183,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_DEEPCOOL_CL6600_Black_Wood.webp"
+      ],
+      "short": "The DeepCool CL6600 is a black split-chamber ATX case with tempered glass, a raised cooling compartment and real wood trim. It measures 457.5 × 235 × 533.5 mm and fits Mini-ITX, Micro-ATX and ATX boards, including rear-connector Micro-ATX and ATX designs. It has seven expansion slots, two USB-A 3.0 ports, a Gen 2 USB-C port and a combo audio jack.\n\nOut of the box, it includes a top-mounted 360 mm liquid cooler with three 120 mm FDB fans and two 120 mm reverse-blade ARGB bottom fans. The rear accepts a 120 mm radiator. GPU clearance is 413 mm without front fans or 388 mm with a front fan installed. The case fits CPU air coolers up to 175 mm and ATX PSUs up to 160 mm, or SFX and SFX-L units."
+    },
+    {
+      "id": "case-phanteks-ph-es524xm-dbk01-blk",
+      "name": "EVOLV X2 MATRIX BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 188,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_EVOLV_X2_MATRIX_Black.webp"
+      ],
+      "short": "The Phanteks Evolv X2 Matrix Black uses a floating steel-and-aluminum chassis, three-sided tempered glass and a 900-LED Matrix display behind a fabric panel. It supports Mini-ITX through E-ATX (up to 280 mm wide) and rear-connector ATX boards. The I/O includes two USB-A 3.0 ports, USB-C 3.2 Gen 2×2 and a combo audio jack.\n\nOut of the box, the Matrix display and integrated D-RGB lighting are included; cooling fans are separate. Seven 120 mm fan positions cover the top, rear and bottom, and the top fits a 360 mm radiator. It fits a GPU up to 380 mm long, a CPU cooler up to 170 mm tall, and a PSU up to 250 mm long."
+    },
+    {
+      "id": "case-phanteks-ph-nv723tg-dmw01",
+      "name": "NV7 WHITE",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 208,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_NV7_White.webp"
+      ],
+      "short": "The Phanteks NV7 White has a steel chassis and panoramic tempered glass with eight expansion slots. It fits Mini-ITX through E-ATX (up to 277 mm wide with the LED cover) and provides two USB-A 3.0 ports, USB-C Gen 2 and a combo audio jack.\n\nOut of the box, integrated D-RGB lighting is included; cooling fans are separate. There are 12 positions for 120 mm fans, with room for 360 mm radiators at the top, side and bottom. Bottom cooling also supports 140 mm fans or a 280 mm radiator. Clearances are 450 mm for GPUs, 185 mm for CPU coolers and 255 mm for a PSU."
+    },
+    {
+      "id": "case-phanteks-ph-nv723tg-dbk01-blk",
+      "name": "NV7 BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 207,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_NV7_Black.webp"
+      ],
+      "short": "The Phanteks NV7 Black has a steel chassis and panoramic tempered glass with eight expansion slots. It fits Mini-ITX through E-ATX (up to 277 mm wide with the LED cover) and provides two USB-A 3.0 ports, USB-C Gen 2 and a combo audio jack.\n\nOut of the box, integrated D-RGB lighting is included; cooling fans are separate. There are 12 positions for 120 mm fans, with room for 360 mm radiators at the top, side and bottom. Bottom cooling also supports 140 mm fans or a 280 mm radiator. Clearances are 450 mm for GPUs, 185 mm for CPU coolers and 255 mm for a PSU."
+    },
+    {
+      "id": "case-tryx-c-l700n-nn0h-g0k",
+      "name": "LUCA L70 BLACK",
+      "brand": "TRYX",
+      "category": "case",
+      "price": 252,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_TRYX_LUCA_L70_Black.webp"
+      ],
+      "short": "The TRYX LUCA L70 Black is a 540 × 262 × 572 mm (L × W × H) steel and aluminum mid-tower with 4 mm tempered glass and a raised base. It supports E-ATX up to 280 mm wide, as well as ATX, Micro-ATX and Mini-ITX boards. It has seven expansion slots, up to two 3.5-inch or nine 2.5-inch drive positions, four USB-A 3.2 Gen 1 ports, USB-C 3.2 Gen 2×2 and an audio jack.\n\nOut of the box, the LUCA L70 is a bare chassis without a preinstalled cooling system. The side accepts up to a 420 mm radiator; a top 420 mm radiator requires the PSU at the bottom. Bottom radiator capacity is up to 360 mm, or 120 mm with the PSU at the top. GPU, CPU cooler and ATX PSU clearances are 460 mm, 170 mm and 190 mm respectively."
+    },
+    {
+      "id": "case-phanteks-ph-nv923tg-dmw02-wh",
+      "name": "NV9 MKII WHITE",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 289,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_NV9_MKII_White.webp"
+      ],
+      "short": "The Phanteks NV9 MKII White pairs panoramic tempered glass with a steel and aluminum chassis and eight expansion slots. It fits Mini-ITX through E-ATX (up to 280 mm wide) and has USB-C 3.2 Gen 2×2, two USB-A 3.0 ports and a combo audio jack.\n\nOut of the box, integrated D-RGB lighting is included; cooling fans are separate. It supports up to 12 × 120 mm or 11 × 140 mm fans. The top and bottom accept up to 420 mm radiators and the side accepts up to 480 mm. Clearances are 490 mm for GPUs, 205 mm for CPU coolers and 210 mm for PSUs."
+    },
+    {
+      "id": "case-phanteks-ph-nv923tg-dbk02-blk",
+      "name": "NV9 MKII BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 288,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PHANTEKS_NV9_MKII_Black.webp"
+      ],
+      "short": "The Phanteks NV9 MKII Black pairs panoramic tempered glass with a steel and aluminum chassis and eight expansion slots. It fits Mini-ITX through E-ATX (up to 280 mm wide) and has USB-C 3.2 Gen 2×2, two USB-A 3.0 ports and a combo audio jack.\n\nOut of the box, integrated D-RGB lighting is included; cooling fans are separate. It supports up to 12 × 120 mm or 11 × 140 mm fans. The top and bottom accept up to 420 mm radiators and the side accepts up to 480 mm. Clearances are 490 mm for GPUs, 205 mm for CPU coolers and 210 mm for PSUs."
     }
   ]
 }
