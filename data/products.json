@@ -4930,6 +4930,2034 @@
         "/assets/img/products/UnknownTech_Mouse_M01_157.webp"
       ],
       "short": "The PRO X3 SUPERSTRIKE is listed with adjustable HITS triggering and a HERO 2 sensor. Its 59 g body supports LIGHTSPEED and USB-C, with up to 8,000 Hz polling claimed by the supplier."
+    },
+    {
+      "id": "keyboard-ncts-kb10b-black",
+      "name": "KB10B (Black)",
+      "brand": "NCTS",
+      "category": "keyboard",
+      "price": 10,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_001.webp"
+      ],
+      "short": "The NCTS KB10B is a compact black wired keyboard with quiet keys. The supplier describes anti-ghosting but does not identify supported key combinations or the switch type."
+    },
+    {
+      "id": "keyboard-mouschi-tank-black",
+      "name": "Tank (Black)",
+      "brand": "Mouschi",
+      "category": "keyboard",
+      "price": 11,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_002.webp"
+      ],
+      "short": "The Mouschi Tank is a full-size wired USB keyboard with English and Arabic legends. Its everyday layout suits home and office use without the need for pairing."
+    },
+    {
+      "id": "keyboard-fantech-shikari-k515-black-translucent",
+      "name": "Shikari K515 (Black / Translucent)",
+      "brand": "Fantech",
+      "category": "keyboard",
+      "price": 12,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_003.webp"
+      ],
+      "short": "The Fantech Shikari K515 is a wired 104-key membrane keyboard with multicolor backlighting and translucent keys. It supports six-key anti-ghosting for common gaming combinations."
+    },
+    {
+      "id": "keyboard-meetion-mt-k9320-black",
+      "name": "MT-K9320 (Black)",
+      "brand": "Meetion",
+      "category": "keyboard",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_004.webp"
+      ],
+      "short": "The Meetion MT-K9320 is a wired membrane keyboard with rainbow backlighting and multimedia shortcuts. Its plug-and-play USB connection uses a 1.5 m cable."
+    },
+    {
+      "id": "keyboard-a4tech-fstyler-fk11-black",
+      "name": "Fstyler FK11 (Black)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_005.webp"
+      ],
+      "short": "The A4Tech Fstyler FK11 is a compact wired keyboard with laser-engraved, rounded-square keycaps. It provides multimedia shortcuts and a spill-resistant design for everyday use."
+    },
+    {
+      "id": "keyboard-a4tech-kk-3-black",
+      "name": "KK-3 (Black)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_006.webp"
+      ],
+      "short": "The A4Tech KK-3 is a wired USB keyboard with English and Arabic legends. Its function-key shortcuts give access to common multimedia controls."
+    },
+    {
+      "id": "keyboard-a4tech-kr-85-black",
+      "name": "KR-85 (Black)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_007.webp"
+      ],
+      "short": "The A4Tech KR-85 is a full-size USB keyboard with rounded keycaps and 12 Fn multimedia shortcuts. It has laser-engraved legends, tilt legs and drainage holes for minor spills."
+    },
+    {
+      "id": "keyboard-logitech-k106-graphite",
+      "name": "K106 (Graphite)",
+      "brand": "Logitech",
+      "category": "keyboard",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_008.webp"
+      ],
+      "short": "The Logitech K106 is a compact wired 99-key keyboard that keeps a dedicated number pad. It plugs into USB-A and features a spill-resistant design for everyday typing."
+    },
+    {
+      "id": "keyboard-logitech-k120-carbon-black",
+      "name": "K120 (Carbon Black)",
+      "brand": "Logitech",
+      "category": "keyboard",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_009.webp"
+      ],
+      "short": "The Logitech K120 is a full-size wired USB keyboard with a dedicated number pad and deep-profile keys. Adjustable tilt legs and a spill-resistant design suit daily desk use."
+    },
+    {
+      "id": "keyboard-m15-mini-wireless-keyboard-black",
+      "name": "M15 Mini Wireless Keyboard (Black)",
+      "brand": "",
+      "category": "keyboard",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_010.webp"
+      ],
+      "short": "The M15 compact keyboard has a rotating touchpad and connects by Bluetooth 5.2 or a 2.4 GHz USB receiver. Its seven-color backlight and rechargeable 600 mAh battery are paired with USB-C charging."
+    },
+    {
+      "id": "keyboard-havit-kb487l-black",
+      "name": "KB487L (Black)",
+      "brand": "Havit",
+      "category": "keyboard",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_011.webp"
+      ],
+      "short": "The Havit KB487L is a full-size wired USB keyboard with 114 keys and multicolor backlighting. It includes 10 dedicated multimedia keys for quick access to playback and system functions."
+    },
+    {
+      "id": "keyboard-meetion-kb015-black",
+      "name": "KB015 (Black)",
+      "brand": "Meetion",
+      "category": "keyboard",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_012.webp"
+      ],
+      "short": "The Meetion KB015 is a one-handed 35-key gaming keypad with rainbow backlighting and anti-ghosting. It connects over a wired USB cable and is intended as a compact gaming companion rather than a general typing keyboard."
+    },
+    {
+      "id": "keyboard-a4tech-fstyler-fgk10-graphite",
+      "name": "Fstyler FGK10 (Graphite)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_013.webp"
+      ],
+      "short": "The A4Tech Fstyler FGK10 connects through a 2.4 GHz USB nano receiver and offers 12 multimedia shortcuts. It features laser-engraved legends and a splash-resistant design."
+    },
+    {
+      "id": "keyboard-acer-okb0a0-plus-black-gray-with-yellow-accents",
+      "name": "OKB0A0 Plus (Black / Gray with Yellow Accents)",
+      "brand": "Acer",
+      "category": "keyboard",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_014.webp"
+      ],
+      "short": "The Acer OKB0A0 Plus is a wired 104-key keyboard with black-and-gray keycaps and a dedicated number pad. It connects by USB and uses laser-etched ABS keycaps; the supplier describes a soft, quiet typing feel."
+    },
+    {
+      "id": "keyboard-mouschi-blaster-black",
+      "name": "Blaster (Black)",
+      "brand": "Mouschi",
+      "category": "keyboard",
+      "price": 20,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_015.webp"
+      ],
+      "short": "The Mouschi Blaster is a black wired 60% mechanical keyboard with hot-swappable red switches. Its floating key design includes 17 RGB modes and anti-ghosting."
+    },
+    {
+      "id": "keyboard-a4tech-fstyler-fbk11-dark-gray",
+      "name": "Fstyler FBK11 (Dark Gray)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_016.webp"
+      ],
+      "short": "The A4Tech Fstyler FBK11 is a compact wireless keyboard with Bluetooth and 2.4 GHz connectivity. It can pair with up to four devices and offers multimedia shortcuts and a spill-resistant design."
+    },
+    {
+      "id": "keyboard-b033-gray",
+      "name": "B033 (Gray)",
+      "brand": "",
+      "category": "keyboard",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_017.webp"
+      ],
+      "short": "The B033 is a foldable 64-key Bluetooth keyboard with an integrated touchpad. Its rechargeable three-section gray shell folds down for use on the go."
+    },
+    {
+      "id": "keyboard-bajeal-919-black-red-mechanical-tkl-87-keys",
+      "name": "919 (Black) · Red Mechanical / TKL · 87 keys",
+      "brand": "BAJEAL",
+      "category": "keyboard",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_018.webp"
+      ],
+      "short": "The BAJEAL 919 is a black wired tenkeyless keyboard with 87 keys and hot-swappable red mechanical switches. RGB backlighting and a compact shape suit desks with limited mouse space."
+    },
+    {
+      "id": "keyboard-bajeal-k200-white",
+      "name": "K200 (White)",
+      "brand": "BAJEAL",
+      "category": "keyboard",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_019.webp"
+      ],
+      "short": "The BAJEAL K200 is a white wired tenkeyless keyboard with 87 keys and hot-swappable red mechanical switches. Its RGB backlighting accompanies a compact layout without a number pad."
+    },
+    {
+      "id": "keyboard-e-yooso-k630-black",
+      "name": "K630 (Black)",
+      "brand": "E-YOOSO",
+      "category": "keyboard",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_020.webp"
+      ],
+      "short": "The E-YOOSO K630 is a wired 87-key mechanical keyboard with blue switches. Its tenkeyless layout includes multimedia shortcuts and anti-ghosting for gaming use."
+    },
+    {
+      "id": "keyboard-acer-okw224-glow-blueberry",
+      "name": "OKW224 Glow (Blueberry)",
+      "brand": "Acer",
+      "category": "keyboard",
+      "price": 23,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_021.webp"
+      ],
+      "short": "The Acer OKW224 Glow is a compact 70% RGB keyboard in the Blueberry colorway. It supports Bluetooth, 2.4 GHz wireless and wired operation, with a rechargeable battery."
+    },
+    {
+      "id": "keyboard-bajeal-919-black-blue-mechanical-tkl-87-keys",
+      "name": "919 (Black) · Blue Mechanical / TKL · 87 keys",
+      "brand": "BAJEAL",
+      "category": "keyboard",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_022.webp"
+      ],
+      "short": "The BAJEAL 919 is a black 87-key wired mechanical keyboard with blue switches and RGB backlighting. Its tenkeyless design uses double-shot keycaps over an ABS chassis."
+    },
+    {
+      "id": "keyboard-fantech-fighter-iii-k614l-black",
+      "name": "Fighter III K614L (Black)",
+      "brand": "Fantech",
+      "category": "keyboard",
+      "price": 23,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_023.webp"
+      ],
+      "short": "The Fantech Fighter III K614L is a full-size wired gaming keyboard with 104 membrane keys and an aluminum top panel. It offers five backlight modes and 26-key anti-ghosting."
+    },
+    {
+      "id": "keyboard-lenovo-erazer-mk68-black-with-white-accents",
+      "name": "MK68 (Black with White Accents)",
+      "brand": "Lenovo Erazer",
+      "category": "keyboard",
+      "price": 23,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_024.webp"
+      ],
+      "short": "The Lenovo Erazer MK68 is a black 68-key wired mechanical keyboard with red switches and RGB backlighting. It connects by USB-C and supports 26-key anti-ghosting."
+    },
+    {
+      "id": "keyboard-mouschi-luncher-black",
+      "name": "Luncher (Black)",
+      "brand": "Mouschi",
+      "category": "keyboard",
+      "price": 23,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_025.webp"
+      ],
+      "short": "The Mouschi Luncher is a black wired mechanical keyboard with bilingual English and Arabic keycaps. It includes a rotary volume knob, 17 RGB modes and full-key anti-ghosting."
+    },
+    {
+      "id": "keyboard-logitech-k251-graphite-gray",
+      "name": "K251 (Graphite Gray)",
+      "brand": "Logitech",
+      "category": "keyboard",
+      "price": 26,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_026.webp"
+      ],
+      "short": "The Logitech K251 is a compact graphite-gray keyboard with a US QWERTY layout and number pad. It pairs over Bluetooth Low Energy and has a spill-resistant design."
+    },
+    {
+      "id": "keyboard-a4tech-fstyler-fbk27c-as-black",
+      "name": "Fstyler FBK27C AS (Black)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 26,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_027.webp"
+      ],
+      "short": "The rechargeable A4Tech Fstyler FBK27C AS pairs over Bluetooth or a 2.4 GHz USB receiver. It uses low-profile QuietKey keycaps and can switch between paired devices."
+    },
+    {
+      "id": "keyboard-meetion-hestia-mk005-black",
+      "name": "Hestia MK005 (Black)",
+      "brand": "Meetion",
+      "category": "keyboard",
+      "price": 28,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_028.webp"
+      ],
+      "short": "The black Meetion Hestia MK005 is a compact 60% mechanical keyboard with clicky Outemu Blue switches. It connects by USB-C and combines illuminated double-shot keycaps with full-key anti-ghosting."
+    },
+    {
+      "id": "keyboard-meetion-hestia-mk005-white",
+      "name": "Hestia MK005 (White)",
+      "brand": "Meetion",
+      "category": "keyboard",
+      "price": 29,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_029.webp"
+      ],
+      "short": "The white Meetion Hestia MK005 is a 60% mechanical keyboard with clicky Outemu Blue switches and backlighting. It connects by USB-C and includes double-shot keycaps and full-key anti-ghosting."
+    },
+    {
+      "id": "keyboard-meetion-mk009-pro-black",
+      "name": "MK009 Pro (Black)",
+      "brand": "Meetion",
+      "category": "keyboard",
+      "price": 28,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_030.webp"
+      ],
+      "short": "The Meetion MK009 Pro is a 104-key mechanical keyboard with hot-swappable red switches, RGB lighting and a metal top panel. It connects by USB-C and adds a volume knob plus macro support."
+    },
+    {
+      "id": "keyboard-gamdias-hermes-e7-royal-blue-graphite",
+      "name": "Hermes E7 (Royal Blue & Graphite)",
+      "brand": "Gamdias",
+      "category": "keyboard",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_031.webp"
+      ],
+      "short": "The Gamdias Hermes E7 is a gasket-mounted 75% mechanical keyboard with hot-swappable red switches, PBT keycaps and RGB lighting. It connects by USB and includes a volume knob and full-key rollover."
+    },
+    {
+      "id": "keyboard-attack-shark-x68-he-black-contour-line",
+      "name": "X68 HE (Black Contour Line)",
+      "brand": "Attack Shark",
+      "category": "keyboard",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_032.webp"
+      ],
+      "short": "The Attack Shark X68 HE is a 68-key magnetic-switch keyboard with adjustable actuation and rapid trigger. Its wired USB-C connection supports up to 8,000 Hz polling, and the Black Contour Line edition has patterned PBT keycaps."
+    },
+    {
+      "id": "keyboard-fantech-atom63-mk874v2-mizu-navy-blue",
+      "name": "Atom63 MK874V2 Mizu (Navy Blue)",
+      "brand": "Fantech",
+      "category": "keyboard",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_033.webp"
+      ],
+      "short": "The Fantech Atom63 Mizu is a navy 63-key mechanical keyboard with Blue switches and double-shot keycaps. It connects by USB and supports three-pin hot-swapping and 26-key anti-ghosting."
+    },
+    {
+      "id": "keyboard-madlions-fgg-mad60-he-black",
+      "name": "MAD60 HE (Black)",
+      "brand": "MADLIONS / FGG",
+      "category": "keyboard",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_034.webp"
+      ],
+      "short": "The black FGG MAD60 HE has a compact 60% ANSI layout and Amber Pro magnetic switches with adjustable actuation and rapid trigger. It connects by USB, supports up to 8,000 Hz polling and includes RGB backlighting."
+    },
+    {
+      "id": "keyboard-meetion-mk006-pro-black",
+      "name": "MK006 Pro (Black)",
+      "brand": "Meetion",
+      "category": "keyboard",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_035.webp"
+      ],
+      "short": "The Meetion MK006 Pro is a compact 75% mechanical keyboard with hot-swappable linear switches, RGB lighting and double-shot keycaps. It connects by USB-C and adds a metal top panel and volume knob."
+    },
+    {
+      "id": "keyboard-bloody-b3590r-black",
+      "name": "B3590R (Black)",
+      "brand": "Bloody",
+      "category": "keyboard",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_036.webp"
+      ],
+      "short": "The Bloody B3590R combines eight optical gaming switches with membrane keys elsewhere on the board. It connects via USB and includes RGB backlighting."
+    },
+    {
+      "id": "keyboard-logitech-k400-plus-black",
+      "name": "K400 Plus (Black)",
+      "brand": "Logitech",
+      "category": "keyboard",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_037.webp"
+      ],
+      "short": "The Logitech K400 Plus combines a compact keyboard and built-in touchpad for controlling a PC-connected TV. It uses the 2.4 GHz Unifying USB receiver and includes dedicated media controls."
+    },
+    {
+      "id": "keyboard-monsgeek-fun60-pro-sp-black",
+      "name": "FUN60 Pro SP (Black)",
+      "brand": "MonsGeek",
+      "category": "keyboard",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_038.webp"
+      ],
+      "short": "The MonsGeek FUN60 Pro SP is a black 60% magnetic keyboard with Akko Glare switches and side-printed shine-through PBT keycaps. The wired USB-C version supports adjustable rapid trigger, up to 8,000 Hz polling and ARGB lighting."
+    },
+    {
+      "id": "keyboard-havit-kb874l-black",
+      "name": "KB874L (Black)",
+      "brand": "Havit",
+      "category": "keyboard",
+      "price": 32,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_039.webp"
+      ],
+      "short": "The Havit KB874L is a black 67-key compact mechanical keyboard with red switches and double-shot keycaps. It connects over USB and has mixed-color backlighting with multiple effects and full-key rollover."
+    },
+    {
+      "id": "keyboard-madlions-fgg-mad60-he-white",
+      "name": "MAD60 HE (White)",
+      "brand": "MADLIONS / FGG",
+      "category": "keyboard",
+      "price": 34,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_040.webp"
+      ],
+      "short": "The white FGG MAD60 HE uses a compact 60% ANSI layout with Amber Pro magnetic switches and adjustable rapid trigger. Its wired USB connection supports up to 8,000 Hz polling and RGB backlighting."
+    },
+    {
+      "id": "keyboard-madlions-fgg-mad68-he-black",
+      "name": "MAD68 HE (Black)",
+      "brand": "MADLIONS / FGG",
+      "category": "keyboard",
+      "price": 33,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_041.webp"
+      ],
+      "short": "The black FGG MAD68 HE is a 68-key wired keyboard with Hall-effect switches and adjustable actuation. It supports rapid trigger, up to 8,000 Hz polling and RGB lighting."
+    },
+    {
+      "id": "keyboard-keychron-b33-deep-black",
+      "name": "B33 (Deep Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 33,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_042.webp"
+      ],
+      "short": "The Keychron B33 is a low-profile tenkeyless keyboard with quiet scissor switches in Deep Black. It offers Bluetooth, 2.4 GHz wireless and wired USB-C connections."
+    },
+    {
+      "id": "keyboard-madlions-fgg-mad68-he-white",
+      "name": "MAD68 HE (White)",
+      "brand": "MADLIONS / FGG",
+      "category": "keyboard",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_043.webp"
+      ],
+      "short": "The white FGG MAD68 HE is a compact 68-key keyboard with Amber Pro magnetic switches, PBT keycaps and RGB lighting. It connects by USB and supports adjustable rapid trigger and up to 8,000 Hz polling."
+    },
+    {
+      "id": "keyboard-keychron-b2-pro-ivory-white",
+      "name": "B2 Pro (Ivory White)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_044.webp"
+      ],
+      "short": "The Keychron B2 Pro is an ultra-slim 96% ANSI keyboard in Ivory White, retaining a number pad in a compact footprint. It uses low-profile scissor keys and supports Bluetooth 5.2, 2.4 GHz wireless and USB-C."
+    },
+    {
+      "id": "keyboard-akko-glacier-3108rf-v3",
+      "name": "Glacier 3108RF V3",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_045.webp"
+      ],
+      "short": "The Akko Glacier 3108RF V3 pairs a full-size layout with Frost Pink linear switches and Cherry-profile double-shot PBT keycaps. It supports 2.4 GHz wireless and wired USB-C."
+    },
+    {
+      "id": "keyboard-akko-black-gold-3108rf-v3",
+      "name": "Black & Gold 3108RF V3",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_046.webp"
+      ],
+      "short": "The Akko Black & Gold 3108RF V3 uses Frost Pink linear switches under Cherry-profile double-shot PBT keycaps. The full-size keyboard supports 2.4 GHz wireless and wired USB-C."
+    },
+    {
+      "id": "keyboard-akko-prunus-lannesiana-3108rf-v3-pink-white",
+      "name": "Prunus Lannesiana 3108RF V3 (Pink & White)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_047.webp"
+      ],
+      "short": "The Akko Prunus Lannesiana 3108RF V3 uses full-size keys, Frost Pink linear switches and Cherry-profile double-shot PBT keycaps. It connects via 2.4 GHz wireless or USB-C."
+    },
+    {
+      "id": "keyboard-gamdias-hermes-m7-hybrid-black",
+      "name": "Hermes M7 Hybrid (Black)",
+      "brand": "Gamdias",
+      "category": "keyboard",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_048.webp"
+      ],
+      "short": "The Gamdias Hermes M7 Hybrid pairs a gasket-mounted tenkeyless layout with Red mechanical switches, PBT keycaps and RGB lighting. It offers 2.4 GHz, Bluetooth and wired USB modes, plus a display and volume knob."
+    },
+    {
+      "id": "keyboard-keychron-b1-pro-ivory-white",
+      "name": "B1 Pro (Ivory White)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_049.webp"
+      ],
+      "short": "The Ivory White Keychron B1 Pro is an ultra-slim 75% keyboard with concave scissor keys and multimedia shortcuts. It supports Bluetooth, 2.4 GHz wireless and wired USB-C."
+    },
+    {
+      "id": "keyboard-keychron-b1-pro-space-gray",
+      "name": "B1 Pro (Space Gray)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_050.webp"
+      ],
+      "short": "The Space Gray Keychron B1 Pro gives you a compact 75% layout with concave low-profile scissor keys and media controls. Use it over Bluetooth, 2.4 GHz wireless or USB-C."
+    },
+    {
+      "id": "keyboard-keychron-b2-pro-space-gray",
+      "name": "B2 Pro (Space Gray)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_051.webp"
+      ],
+      "short": "The Space Gray Keychron B2 Pro is a slim 96% ANSI keyboard with a number pad and low-profile scissor keys. It can connect using Bluetooth 5.2, a 2.4 GHz receiver or a USB-C cable."
+    },
+    {
+      "id": "keyboard-keychron-b35-deep-black",
+      "name": "B35 (Deep Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_052.webp"
+      ],
+      "short": "The Keychron B35 is a Deep Black 96% keyboard with quiet scissor switches and a number pad. It supports Bluetooth, 2.4 GHz wireless and USB-C connectivity."
+    },
+    {
+      "id": "keyboard-keychron-b6-pro-ivory-white",
+      "name": "B6 Pro (Ivory White)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_053.webp"
+      ],
+      "short": "The Keychron B6 Pro has a full-size ANSI 109-key layout with scissor switches. Its low-profile design connects over 2.4 GHz, Bluetooth, or USB-C."
+    },
+    {
+      "id": "keyboard-a4tech-fbx50c-gray",
+      "name": "FBX50C (Gray)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_054.webp"
+      ],
+      "short": "The A4Tech FBX50C is a slim full-size keyboard with low-profile scissor keys. It can pair with up to four devices across Bluetooth and 2.4 GHz wireless, and uses USB-C for charging."
+    },
+    {
+      "id": "keyboard-fgg-madlions-mad68-he-flagship-v2-black",
+      "name": "MAD68 HE Flagship V2 (Black)",
+      "brand": "FGG MADLIONS",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_055.webp"
+      ],
+      "short": "The FGG MADLIONS MAD68 HE Flagship V2 has a 68-key ANSI layout with TTC Magneto Hall effect switches. Connect by USB for RGB lighting and adjustable magnetic actuation."
+    },
+    {
+      "id": "keyboard-fgg-madlions-mad68-he-flagship-v2-white",
+      "name": "MAD68 HE Flagship V2 (White)",
+      "brand": "FGG MADLIONS",
+      "category": "keyboard",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_056.webp"
+      ],
+      "short": "The FGG MADLIONS MAD68 HE Flagship V2 has a 68-key ANSI layout with TTC Magneto Hall effect switches. Connect by USB for RGB lighting and adjustable magnetic actuation."
+    },
+    {
+      "id": "keyboard-havit-kb892l-black",
+      "name": "KB892L (Black)",
+      "brand": "HAVIT",
+      "category": "keyboard",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_057.webp"
+      ],
+      "short": "The HAVIT KB892L has an 87-key TKL layout with blue mechanical switches. It connects by USB and fits RGB backlighting into a layout without a number pad."
+    },
+    {
+      "id": "keyboard-keychron-b6-pro-space-gray",
+      "name": "B6 Pro (Space Gray)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_058.webp"
+      ],
+      "short": "The Keychron B6 Pro has a full-size layout with scissor switches. Its low-profile design connects over 2.4 GHz, Bluetooth, or USB-C."
+    },
+    {
+      "id": "keyboard-monsgeek-fun60-pro-sp-wireless-black",
+      "name": "FUN60 Pro SP Wireless (Black)",
+      "brand": "MonsGeek",
+      "category": "keyboard",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_059.webp"
+      ],
+      "short": "The MonsGeek FUN60 Pro SP has a 60% layout with side-printed keycaps and Akko Glare magnetic switches. It connects via Bluetooth, 2.4 GHz, or USB-C and adds Rapid Trigger and ARGB lighting."
+    },
+    {
+      "id": "keyboard-monsgeek-fun60-pro-sp-wireless-white",
+      "name": "FUN60 Pro SP Wireless (White)",
+      "brand": "MonsGeek",
+      "category": "keyboard",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_060.webp"
+      ],
+      "short": "The MonsGeek FUN60 Pro SP has a 60% layout with side-printed keycaps and Akko Glare magnetic switches. It connects via Bluetooth, 2.4 GHz, or USB-C and adds Rapid Trigger and ARGB lighting."
+    },
+    {
+      "id": "keyboard-attack-shark-x68-he-rose-red",
+      "name": "X68 HE (Rose Red)",
+      "brand": "Attack Shark",
+      "category": "keyboard",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_061.webp"
+      ],
+      "short": "The Attack Shark X68 HE has a 65%, 68-key layout with Hall effect magnetic switches. Its wired connection supports adjustable magnetic actuation, Rapid Trigger, and RGB lighting."
+    },
+    {
+      "id": "keyboard-monsgeek-fun68-he-black-akko-astroaim-magnetic-65",
+      "name": "FUN68 HE (Black) · Akko AstroAim magnetic / 65%",
+      "brand": "MonsGeek",
+      "category": "keyboard",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_062.webp"
+      ],
+      "short": "The MonsGeek FUN68 HE has a 65% layout with Akko AstroAim magnetic switches. Its wired connection supports adjustable magnetic actuation, Rapid Trigger, and RGB lighting."
+    },
+    {
+      "id": "keyboard-monsgeek-fun68-he-black-akko-glare-magnetic-65",
+      "name": "FUN68 HE (Black) · Akko Glare magnetic / 65%",
+      "brand": "MonsGeek",
+      "category": "keyboard",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_063.webp"
+      ],
+      "short": "The MonsGeek FUN68 HE has a 65% layout with Akko Glare magnetic switches. Its wired connection supports adjustable magnetic actuation, Rapid Trigger, and RGB lighting."
+    },
+    {
+      "id": "keyboard-monsgeek-fun68-he-white-akko-astroaim-magnetic-65",
+      "name": "FUN68 HE (White) · Akko AstroAim magnetic / 65%",
+      "brand": "MonsGeek",
+      "category": "keyboard",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_064.webp"
+      ],
+      "short": "The MonsGeek FUN68 HE has a 65% layout with Akko AstroAim magnetic switches. Its wired connection supports adjustable magnetic actuation, Rapid Trigger, and RGB lighting."
+    },
+    {
+      "id": "keyboard-monsgeek-fun68-he-white-akko-glare-magnetic-65",
+      "name": "FUN68 HE (White) · Akko Glare magnetic / 65%",
+      "brand": "MonsGeek",
+      "category": "keyboard",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_065.webp"
+      ],
+      "short": "The MonsGeek FUN68 HE has a 65% layout with Akko Glare magnetic switches. Its wired connection supports adjustable magnetic actuation, Rapid Trigger, and RGB lighting."
+    },
+    {
+      "id": "keyboard-akko-5075-v3-gradient-hybrid-pink",
+      "name": "5075 V3 Gradient Hybrid Pink",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_066.webp"
+      ],
+      "short": "The Akko 5075 V3 Gradient Hybrid Pink has a 75% layout with Frost Pink linear switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5075-v3-gradient-pink-white-and-pink",
+      "name": "5075 V3 Gradient Pink (White and Pink)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_067.webp"
+      ],
+      "short": "The Akko 5075 V3 Gradient Pink has a 75% layout with Frost Pink linear switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5075-v3-black-gold-black-and-gold",
+      "name": "5075 V3 Black & Gold (Black and Gold)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_068.webp"
+      ],
+      "short": "The Akko 5075 V3 Black & Gold has a 75% layout with Bittersweet tactile switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5075-v3-glacier-white-and-blue",
+      "name": "5075 V3 Glacier (White and Blue)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_069.webp"
+      ],
+      "short": "The Akko 5075 V3 Glacier has a 75% layout with Bittersweet tactile switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5087-v3-black-gold-black-and-gold",
+      "name": "5087 V3 Black & Gold (Black and Gold)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_070.webp"
+      ],
+      "short": "The Akko 5087 V3 Black & Gold has a TKL layout with Bittersweet tactile switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5087-v3-black-pink-gradient-black-and-pink",
+      "name": "5087 V3 Black & Pink Gradient (Black and Pink)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_071.webp"
+      ],
+      "short": "The Akko 5087 V3 Black & Pink Gradient has a TKL, side-printed legends layout with Botany linear switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5087-v3-black-gradient-black-and-grey",
+      "name": "5087 V3 Black Gradient (Black and Grey)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_072.webp"
+      ],
+      "short": "The Akko 5087 V3 Black Gradient has a TKL layout with Bittersweet tactile switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5087-v3-blue-gradient",
+      "name": "5087 V3 Blue Gradient",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_073.webp"
+      ],
+      "short": "The Akko 5087 V3 Blue Gradient has a TKL, side-printed legends layout with Frost Pink linear switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5087-v3-glacier-white-and-blue",
+      "name": "5087 V3 Glacier (White and Blue)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_074.webp"
+      ],
+      "short": "The Akko 5087 V3 Glacier has an 80% TKL layout with V3 Piano Pro linear switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz, and USB-C."
+    },
+    {
+      "id": "keyboard-akko-5087-v3-prunus-lannesiana",
+      "name": "5087 V3 Prunus Lannesiana",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 41,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_075.webp"
+      ],
+      "short": "The Akko 5087 V3 Prunus Lannesiana has a TKL layout with V3 Piano Pro linear switches. The gasket-mounted design has hot-swappable switches and supports Bluetooth, 2.4 GHz and USB-C."
+    },
+    {
+      "id": "keyboard-akko-veekos-shine60-he-white",
+      "name": "Shine60 HE (White)",
+      "brand": "Akko VEEKOS",
+      "category": "keyboard",
+      "price": 42,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_076.webp"
+      ],
+      "short": "The Akko VEEKOS Shine60 HE has a 60% layout with Flash magnetic switches. Its wired connection supports adjustable magnetic actuation, Rapid Trigger, and RGB lighting."
+    },
+    {
+      "id": "keyboard-havit-kb885l-white",
+      "name": "KB885L (White)",
+      "brand": "HAVIT",
+      "category": "keyboard",
+      "price": 43,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_077.webp"
+      ],
+      "short": "The white Havit KB885L is a 95-key wired mechanical keyboard with RGB and a gasket-mounted structure. It has a detachable cable, hot-swappable sockets, and N-key rollover."
+    },
+    {
+      "id": "keyboard-akko-cinnamoroll-3108rf-off-white",
+      "name": "Cinnamoroll 3108RF (Off-White)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_078.webp"
+      ],
+      "short": "The Akko Cinnamoroll 3108RF is a full-size mechanical keyboard with Frost Pink linear switches and themed dye-sublimated PBT keycaps. It can connect by 2.4 GHz wireless or wired USB-C."
+    },
+    {
+      "id": "keyboard-akko-poco-duck-3108v3-rf-yellow",
+      "name": "POCO Duck 3108v3 RF (Yellow)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_079.webp"
+      ],
+      "short": "The Akko POCO Duck 3108v3 RF is a full-size mechanical keyboard with Frost Pink linear switches and themed dye-sublimated PBT keycaps. It can connect by 2.4 GHz wireless or wired USB-C."
+    },
+    {
+      "id": "keyboard-akko-poco-pig-3108v3-rf-pink-and-red",
+      "name": "POCO Pig 3108v3 RF (Pink and Red)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_080.webp"
+      ],
+      "short": "The Akko POCO Pig 3108v3 RF is a full-size mechanical keyboard with Frost Pink linear switches and themed dye-sublimated PBT keycaps. It can connect by 2.4 GHz wireless or wired USB-C."
+    },
+    {
+      "id": "keyboard-akko-yier-bubu-3108-v3-pink",
+      "name": "Yier & Bubu 3108 V3 (Pink)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_081.webp"
+      ],
+      "short": "The Akko Yier & Bubu 3108 V3 is a full-size mechanical keyboard with Frost Pink linear switches and themed dye-sublimated PBT keycaps. It connects over USB and has white backlighting and hot-swappable switch sleeves."
+    },
+    {
+      "id": "keyboard-attack-shark-x68-pro-he-black-and-red-contour",
+      "name": "X68 Pro HE (Black and Red Contour)",
+      "brand": "Attack Shark",
+      "category": "keyboard",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_082.webp"
+      ],
+      "short": "The X68 Pro HE is a 68-key magnetic keyboard with Rapid Trigger and adjustable actuation. It supports wired and wireless operation; 8,000 Hz polling is a wired-mode feature."
+    },
+    {
+      "id": "keyboard-akko-veekos-shine60-sp-white",
+      "name": "Veekos Shine60 SP (White)",
+      "brand": "Akko",
+      "category": "keyboard",
+      "price": 48,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_083.webp"
+      ],
+      "short": "The white Veekos Shine60 SP is a 60% magnetic keyboard with Rapid Trigger and shine-through PBT keycaps. It supports wired and wireless connections and up to 8,000 Hz in wired mode."
+    },
+    {
+      "id": "keyboard-attack-shark-x68-pro-he-black",
+      "name": "X68 Pro HE (Black)",
+      "brand": "Attack Shark",
+      "category": "keyboard",
+      "price": 47,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_084.webp"
+      ],
+      "short": "The X68 Pro HE is a 68-key magnetic keyboard with Rapid Trigger and adjustable actuation. It supports wired and wireless operation; 8,000 Hz polling is a wired-mode feature."
+    },
+    {
+      "id": "keyboard-keychron-c1-pro-8k-retro",
+      "name": "C1 Pro 8K (Retro)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 48,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_085.webp"
+      ],
+      "short": "The Keychron C1 Pro 8K Retro is a wired tenkeyless mechanical keyboard with hot-swappable red switches and OSA double-shot PBT keycaps. Its gaming features include 8,000 Hz polling, RGB, and QMK-based configuration."
+    },
+    {
+      "id": "keyboard-keychron-c3-pro-8k-black",
+      "name": "C3 Pro 8K (Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 47,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_086.webp"
+      ],
+      "short": "The black Keychron C3 Pro 8K is a wired ANSI tenkeyless keyboard with hot-swappable Super Red switches. It offers RGB through shine-through PBT keycaps, programmable controls, and 8,000 Hz polling."
+    },
+    {
+      "id": "keyboard-bloody-s310n-black-with-grey-and-red-keycaps",
+      "name": "S310N (Black with Grey and Red Keycaps)",
+      "brand": "Bloody",
+      "category": "keyboard",
+      "price": 49,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_087.webp"
+      ],
+      "short": "The Bloody S310N is an 87-key wired mechanical keyboard with BLMS Red Plus switches. It offers hot-swappable sockets, N-key rollover, and RGB backlighting."
+    },
+    {
+      "id": "keyboard-atk-a87-pro-contour-white",
+      "name": "A87 Pro (Contour White)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 51,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_088.webp"
+      ],
+      "short": "The ATK A87 Pro Contour White is a tenkeyless mechanical keyboard with Polar Latte V2 linear switches and hot-swappable sockets. It connects via Bluetooth, 2.4 GHz, or USB, and supports RGB lighting."
+    },
+    {
+      "id": "keyboard-gamdias-hermes-m4-hybrid-black-with-white-and-dark-keycaps",
+      "name": "HERMES M4 HYBRID (Black with White and Dark Keycaps)",
+      "brand": "GAMDIAS",
+      "category": "keyboard",
+      "price": 51,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_089.webp"
+      ],
+      "short": "The HERMES M4 HYBRID is a compact 60% mechanical keyboard with red switches and two-tone keycaps. Its wired and wireless modes support N-key rollover for multi-key inputs."
+    },
+    {
+      "id": "keyboard-atk-a98-pro-shadow-purple",
+      "name": "A98 Pro (Shadow Purple)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 53,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_090.webp"
+      ],
+      "short": "The ATK A98 Pro Shadow Purple packs a numpad into a 98-key gasket-mounted mechanical layout. It has Arctic Latte V2 switches, hot-swappable sockets, and three connection modes."
+    },
+    {
+      "id": "keyboard-a4tech-fs100-black",
+      "name": "FS100 (Black)",
+      "brand": "A4Tech",
+      "category": "keyboard",
+      "price": 53,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_091.webp"
+      ],
+      "short": "The A4Tech FS100 has hot-swappable mechanical sockets that support three-pin and five-pin switches. It includes backlight effects, N-key rollover, and Windows and Mac compatibility."
+    },
+    {
+      "id": "keyboard-atk-a87-pro-starry-night",
+      "name": "A87 Pro (Starry Night)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 54,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_092.webp"
+      ],
+      "short": "The ATK A87 Pro Starry Night is a tenkeyless mechanical keyboard with Polar Latte V2 linear switches and hot-swappable sockets. It connects via Bluetooth, 2.4 GHz, or USB, and supports RGB lighting."
+    },
+    {
+      "id": "keyboard-fgg-titan-68-turbo-red",
+      "name": "TITAN 68 TURBO (Red)",
+      "brand": "FGG",
+      "category": "keyboard",
+      "price": 54,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_093.webp"
+      ],
+      "short": "The FGG TITAN 68 TURBO Red is a compact wired keyboard with Magneto RGB magnetic switches. It supports up to 8,000 Hz polling and RGB backlighting."
+    },
+    {
+      "id": "keyboard-fgg-titan-68-turbo-white",
+      "name": "TITAN 68 TURBO (White)",
+      "brand": "FGG",
+      "category": "keyboard",
+      "price": 54,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_094.webp"
+      ],
+      "short": "The FGG TITAN 68 TURBO White is a compact wired keyboard with Magneto RGB magnetic switches. It supports up to 8,000 Hz polling and RGB backlighting."
+    },
+    {
+      "id": "keyboard-fgg-titan-68-turbo-black",
+      "name": "TITAN 68 TURBO (Black)",
+      "brand": "FGG",
+      "category": "keyboard",
+      "price": 55,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_095.webp"
+      ],
+      "short": "The FGG TITAN 68 TURBO Black is a compact wired keyboard with Magneto RGB magnetic switches. It supports up to 8,000 Hz polling and RGB backlighting."
+    },
+    {
+      "id": "keyboard-bloody-ms68-stellar-black",
+      "name": "MS68 (Stellar Black)",
+      "brand": "Bloody",
+      "category": "keyboard",
+      "price": 56,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_096.webp"
+      ],
+      "short": "The Bloody MS68 Stellar Black is a 68-key wired keyboard with magnetic Hall-effect switches. Its gaming controls include adjustable actuation, Rapid Trigger, and RGB."
+    },
+    {
+      "id": "keyboard-bloody-s87-pixels-pixels-red",
+      "name": "S87 Pixels (Pixels Red)",
+      "brand": "Bloody",
+      "category": "keyboard",
+      "price": 57,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_097.webp"
+      ],
+      "short": "The Bloody S87 Pixels Red is a wired 87-key mechanical keyboard with hot-swappable BLMS Red switches. It has PBT keycaps, onboard memory, and N-key rollover."
+    },
+    {
+      "id": "keyboard-atk-68-rx-black",
+      "name": "68 RX (Black)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 57,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_098.webp"
+      ],
+      "short": "The ATK 68 RX Black is a 68-key wired USB-C gaming keyboard with hot-swappable magnetic switches. It supports programmable key behavior, adjustable actuation, and RGB lighting."
+    },
+    {
+      "id": "keyboard-atk-68-rx-pink",
+      "name": "68 RX (Pink)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 58,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_099.webp"
+      ],
+      "short": "The ATK 68 RX Pink is a 68-key wired USB-C gaming keyboard with hot-swappable magnetic switches. It supports programmable key behavior, adjustable actuation, and RGB lighting."
+    },
+    {
+      "id": "keyboard-atk-68-rx-white",
+      "name": "68 RX (White)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 58,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_100.webp"
+      ],
+      "short": "The white ATK 68 RX is a compact Hall-effect keyboard with Wolf magnetic switches and adjustable rapid trigger. It supports up to 8,000 Hz polling over USB and includes a detachable wrist rest."
+    },
+    {
+      "id": "keyboard-fantech-atom-pro79-mk917-black",
+      "name": "ATOM PRO79 MK917 (Black)",
+      "brand": "Fantech",
+      "category": "keyboard",
+      "price": 57,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_101.webp"
+      ],
+      "short": "The black Fantech ATOM PRO79 uses red switches in a compact 79-key layout with a display and rotary knob. It includes hot-swappable sockets, RGB, and wired or wireless connectivity."
+    },
+    {
+      "id": "keyboard-fgg-mad-68-pro-white",
+      "name": "MAD 68 PRO (White)",
+      "brand": "FGG",
+      "category": "keyboard",
+      "price": 59,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_102.webp"
+      ],
+      "short": "The white FGG MAD 68 PRO is a wired 68-key magnetic keyboard with Gateron Jade switches. It supports rapid actuation adjustment, RGB lighting, and polling up to 8,000 Hz."
+    },
+    {
+      "id": "keyboard-atk-a87-pro-arctic-snow",
+      "name": "A87 Pro (Arctic Snow)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 60,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_103.webp"
+      ],
+      "short": "The ATK A87 Pro Arctic Snow is a tenkeyless mechanical keyboard with Arctic Fox tactile switches and hot-swappable sockets. It connects via Bluetooth, 2.4 GHz, or USB, and supports RGB lighting."
+    },
+    {
+      "id": "keyboard-keychron-j2-black-keychron-super-red-linear-75-ansi",
+      "name": "J2 (Black) · Keychron Super Red linear / 75% ANSI",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 60,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_104.webp"
+      ],
+      "short": "The black Keychron J2 is a 75% mechanical keyboard with hot-swappable Super Red switches. It supports Bluetooth, 2.4 GHz and USB-C, with RGB and QMK configuration."
+    },
+    {
+      "id": "keyboard-atk-vxe-v75x-gunmetal-side-print",
+      "name": "V75X (Gunmetal Side-Print)",
+      "brand": "ATK VXE",
+      "category": "keyboard",
+      "price": 62,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_105.webp"
+      ],
+      "short": "The VXE V75X Gunmetal is a 75% mechanical keyboard with Catharanthus linear switches and side-printed PBT legends. It supports three connection modes, hot-swappable sockets, and south-facing RGB."
+    },
+    {
+      "id": "keyboard-keychron-c4-he-8k-black",
+      "name": "C4 HE 8K (Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 61,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_106.webp"
+      ],
+      "short": "The full-size C4 HE 8K uses magnetic switches with adjustable actuation and RGB lighting. Its wired USB-C connection supports an 8,000 Hz polling mode."
+    },
+    {
+      "id": "keyboard-bloody-s98-bloody-red",
+      "name": "S98 (Bloody Red)",
+      "brand": "Bloody",
+      "category": "keyboard",
+      "price": 64,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_107.webp"
+      ],
+      "short": "The S98 uses BLMS Red Plus switches in a compact 98-key mechanical keyboard. Its wired design includes RGB, onboard memory and three-way routing for the USB cable."
+    },
+    {
+      "id": "keyboard-keychron-j2-black-super-brown-tactile-75",
+      "name": "J2 (Black) · Super Brown tactile / 75%",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 63,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_108.webp"
+      ],
+      "short": "The J2 combines a compact 75% layout with hot-swappable tactile Super Brown switches and RGB lighting. It offers 2.4 GHz wireless, Bluetooth and USB-C, with QMK customization."
+    },
+    {
+      "id": "keyboard-atk-rs6-air-black",
+      "name": "RS6 Air (Black)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 65,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_109.webp"
+      ],
+      "short": "The black RS6 Air uses Ice Blade magnetic switches in a compact 65% layout. Its wired connection supports 8,000 Hz polling and adjustable actuation."
+    },
+    {
+      "id": "keyboard-atk-rs6-air-white",
+      "name": "RS6 Air (White)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 66,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_110.webp"
+      ],
+      "short": "The white RS6 Air has a 65% layout with adjustable magnetic switches and RGB. It connects over USB-C and supports up to 8,000 Hz polling."
+    },
+    {
+      "id": "keyboard-atk-rs7-air-pink",
+      "name": "RS7 Air (Pink)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 66,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_111.webp"
+      ],
+      "short": "The pink RS7 Air combines an 81-key layout with magnetic switches and translucent frosted keycaps. USB-C handles the wired connection, and Rapid Trigger can be adjusted."
+    },
+    {
+      "id": "keyboard-atk-rs7-air-black",
+      "name": "RS7 Air (Black)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 65,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_112.webp"
+      ],
+      "short": "The black RS7 Air uses a gasket mount, magnetic Ice Blade switches and frosted keycaps. It supports an 8,000 Hz wired polling mode and adjustable Rapid Trigger."
+    },
+    {
+      "id": "keyboard-atk-rs7-air-orange",
+      "name": "RS7 Air (Orange)",
+      "brand": "ATK",
+      "category": "keyboard",
+      "price": 66,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_113.webp"
+      ],
+      "short": "The orange RS7 Air pairs magnetic switches with a compact 75% layout and translucent keycaps. It connects by USB-C and supports RGB lighting and 8,000 Hz polling."
+    },
+    {
+      "id": "keyboard-bloody-at98-bloody-red",
+      "name": "AT98 (Bloody Red)",
+      "brand": "Bloody",
+      "category": "keyboard",
+      "price": 66,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_114.webp"
+      ],
+      "short": "The AT98 packs alpha optical linear switches and PBT keycaps into a 98-key layout. It supports wired 1,000 Hz polling, RGB effects and adjustable actuation."
+    },
+    {
+      "id": "keyboard-fgg-titan-68-turbo-carbon-black",
+      "name": "Titan 68 Turbo (Carbon Black)",
+      "brand": "FGG",
+      "category": "keyboard",
+      "price": 65,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_115.webp"
+      ],
+      "short": "The Titan 68 Turbo is a compact wired Hall-effect keyboard with Jade magnetic switches. This Carbon Black variant adds RGB lighting."
+    },
+    {
+      "id": "keyboard-vxe-v75x-arctic-fox-limited-edition",
+      "name": "V75X Arctic Fox Limited Edition",
+      "brand": "VXE",
+      "category": "keyboard",
+      "price": 77,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_116.webp"
+      ],
+      "short": "The V75X Arctic Fox has tactile hot-swappable switches, an aluminum top and south-facing RGB. This 75% edition supports 2.4 GHz wireless, Bluetooth and wired USB-C."
+    },
+    {
+      "id": "keyboard-logitech-g-g316-x-8k-white",
+      "name": "G316 X 8K (White)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 81,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_117.webp"
+      ],
+      "short": "The white G316 X 8K combines a compact numpad layout with hot-swappable linear switches and LIGHTSYNC RGB. Its wired design includes a media knob, a dot-matrix display and up to 8,000 Hz polling."
+    },
+    {
+      "id": "keyboard-hyperx-alloy-origins-65-black-hyperx-red-linear-mechanical-65-us-english",
+      "name": "Alloy Origins 65 (Black) · HyperX Red linear mechanical / 65%, US English",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 81,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_118.webp"
+      ],
+      "short": "The Alloy Origins 65 pairs a compact aluminum body and dedicated arrow keys with HyperX Red linear switches. It features RGB lighting, double-shot PBT keycaps, and a detachable USB cable."
+    },
+    {
+      "id": "keyboard-keychron-k1-ultra-8k-black-milk-pom-red-linear-low-profile-80-tkl",
+      "name": "K1 Ultra 8K (Black) · Milk POM Red linear low-profile / 80% TKL",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 81,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_119.webp"
+      ],
+      "short": "The K1 Ultra 8K is a low-profile tenkeyless keyboard with hot-swappable Red switches, RGB and a control knob. It operates over 2.4 GHz, Bluetooth or USB-C."
+    },
+    {
+      "id": "keyboard-keychron-k3-ultra-8k-black-milk-pom-red-linear-75",
+      "name": "K3 Ultra 8K (Black) · Milk POM Red linear / 75%",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 81,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_120.webp"
+      ],
+      "short": "The black K3 Ultra 8K uses low-profile Milk POM Red switches in a hot-swappable 75% layout. It connects over 2.4 GHz wireless, Bluetooth or USB-C."
+    },
+    {
+      "id": "keyboard-keychron-k3-ultra-8k-black-milk-pom-banana-tactile-75",
+      "name": "K3 Ultra 8K (Black) · Milk POM Banana tactile / 75%",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 81,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_121.webp"
+      ],
+      "short": "The K3 Ultra 8K pairs low-profile Milk POM Banana tactile switches with RGB and a compact 75% layout. This black model supports 2.4 GHz wireless, Bluetooth and USB-C."
+    },
+    {
+      "id": "keyboard-logitech-g-g316-x-8k-black",
+      "name": "G316 X 8K (Black)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 81,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_122.webp"
+      ],
+      "short": "The black G316 X 8K retains a numpad in a compact 98-key layout and uses hot-swappable linear switches. It adds LIGHTSYNC RGB, a media knob and up-to-8,000 Hz wired polling."
+    },
+    {
+      "id": "keyboard-hyperx-alloy-origins-60-black",
+      "name": "Alloy Origins 60 (Black)",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 82,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_123.webp"
+      ],
+      "short": "The Alloy Origins 60 uses HyperX Red linear switches and double-shot PBT keycaps in a compact 60% layout. RGB effects can be customized through HyperX NGENUITY."
+    },
+    {
+      "id": "keyboard-hyperx-alloy-origins-65-black-hyperx-red-linear-65-cyrillic-latin",
+      "name": "Alloy Origins 65 (Black) · HyperX Red linear / 65% • Cyrillic / Latin",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 82,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_124.webp"
+      ],
+      "short": "The Alloy Origins 65 fits dedicated arrow keys into a compact board with HyperX Red linear switches and double-shot PBT keycaps. It connects by USB-C and supports RGB customization through NGENUITY."
+    },
+    {
+      "id": "keyboard-keychron-k1-ultra-8k-black-milk-pom-brown-tactile-low-profile-80-tkl",
+      "name": "K1 Ultra 8K (Black) · Milk POM Brown tactile low-profile / 80% TKL",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 82,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_125.webp"
+      ],
+      "short": "This K1 Ultra 8K variant fits hot-swappable tactile Brown switches into a low-profile tenkeyless layout. It adds RGB and a control knob, and connects over 2.4 GHz, Bluetooth or USB-C."
+    },
+    {
+      "id": "keyboard-keychron-k3-ultra-8k-black-milk-pom-brown-tactile-75",
+      "name": "K3 Ultra 8K (Black) · Milk POM Brown tactile / 75%",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 82,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_126.webp"
+      ],
+      "short": "The black K3 Ultra 8K has a 75% low-profile layout and hot-swappable Milk POM Brown tactile switches. It includes RGB and offers 2.4 GHz, Bluetooth or wired USB-C connectivity."
+    },
+    {
+      "id": "keyboard-keychron-k3-ultra-8k-white-milk-pom-red-linear-low-profile-75",
+      "name": "K3 Ultra 8K (White) · Milk POM Red linear low-profile / 75%",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 83,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_127.webp"
+      ],
+      "short": "The white K3 Ultra 8K features a low-profile 75% layout, hot-swappable linear Red switches and per-key RGB. It can be connected through 2.4 GHz wireless, Bluetooth or USB-C."
+    },
+    {
+      "id": "keyboard-keychron-k3-ultra-8k-white-milk-pom-brown-tactile-low-profile-75",
+      "name": "K3 Ultra 8K (White) · Milk POM Brown tactile low-profile / 75%",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 83,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_128.webp"
+      ],
+      "short": "The white K3 Ultra 8K pairs low-profile tactile Brown switches with a compact 75% layout and RGB. It offers 2.4 GHz wireless, Bluetooth and USB-C."
+    },
+    {
+      "id": "keyboard-logitech-g-g316-x-8k-pink",
+      "name": "G316 X 8K (Pink)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 84,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_129.webp"
+      ],
+      "short": "The pink G316 X 8K pairs hot-swappable linear switches and PBT keycaps with a compact layout that retains a numpad. It adds RGB and an 8,000 Hz polling mode over wired USB-C."
+    },
+    {
+      "id": "keyboard-hyperx-alloy-origins-core-black",
+      "name": "Alloy Origins Core (Black)",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 86,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_130.webp"
+      ],
+      "short": "The Alloy Origins Core is a wired tenkeyless keyboard with HyperX Red linear switches. Its RGB effects and macros can be configured in HyperX NGENUITY."
+    },
+    {
+      "id": "keyboard-keychron-k8-ultra-8k-black-keychron-apex-brown-tactile-80-tkl",
+      "name": "K8 Ultra 8K (Black) · Keychron Apex Brown tactile / 80% TKL",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 90,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_131.webp"
+      ],
+      "short": "The K8 Ultra 8K pairs hot-swappable tactile Brown switches with a black tenkeyless layout. It has RGB, ZMK customization and connectivity over 2.4 GHz, Bluetooth or USB-C."
+    },
+    {
+      "id": "keyboard-keychron-k8-ultra-8k-black-keychron-apex-red-linear-80-tkl",
+      "name": "K8 Ultra 8K (Black) · Keychron Apex Red linear / 80% TKL",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 90,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_132.webp"
+      ],
+      "short": "The black K8 Ultra 8K uses hot-swappable linear Red switches and keeps the function row and arrow keys in a tenkeyless layout. It supports RGB and connects over 2.4 GHz, Bluetooth or USB-C."
+    },
+    {
+      "id": "keyboard-keychron-k8-ultra-8k-black-keychron-apex-banana-tactile-80-tkl",
+      "name": "K8 Ultra 8K (Black) · Keychron Apex Banana tactile / 80% TKL",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 91,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_133.webp"
+      ],
+      "short": "This K8 Ultra 8K variant uses hot-swappable tactile Banana switches in a tenkeyless layout. It includes RGB and offers 2.4 GHz wireless, Bluetooth and wired USB-C."
+    },
+    {
+      "id": "keyboard-keychron-k8-he-standard-edition-black",
+      "name": "K8 HE Standard Edition (Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 95,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_134.webp"
+      ],
+      "short": "The Keychron K8 HE Standard Edition puts adjustable actuation and rapid trigger in a tenkeyless design. Nebula magnetic switches and RGB lighting work over USB-C, 2.4 GHz, or Bluetooth."
+    },
+    {
+      "id": "keyboard-keychron-k10-ultra-8k-black",
+      "name": "K10 Ultra 8K (Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 97,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_135.webp"
+      ],
+      "short": "The K10 Ultra 8K includes a full number pad and hot-swappable Apex Brown tactile switches. It has RGB backlighting and connects over USB-C, 2.4 GHz wireless, or Bluetooth."
+    },
+    {
+      "id": "keyboard-keychron-k2-he-standard-edition-black",
+      "name": "K2 HE Standard Edition (Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 98,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_136.webp"
+      ],
+      "short": "The K2 HE Standard Edition packs magnetic Nebula switches and adjustable actuation into a compact 75% body. It supports rapid trigger and connects over USB-C, 2.4 GHz wireless, or Bluetooth."
+    },
+    {
+      "id": "keyboard-keychron-k2-he-special-edition-black-with-rosewood-accents",
+      "name": "K2 HE Special Edition (Black with rosewood accents)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 98,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_137.webp"
+      ],
+      "short": "This K2 HE Special Edition pairs a compact 75% layout and rosewood accents with magnetic Nebula switches. It supports adjustable actuation and rapid trigger over USB-C, 2.4 GHz wireless, or Bluetooth."
+    },
+    {
+      "id": "keyboard-hyperx-origins-2-65-black",
+      "name": "Origins 2 65 (Black)",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 100,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_138.webp"
+      ],
+      "short": "The Origins 2 65 is a wired 65% keyboard with hot-swappable HyperX Red linear switches. It offers per-key RGB lighting and up to 8,000 Hz polling through its USB connection."
+    },
+    {
+      "id": "keyboard-logitech-g-g713-white-mist",
+      "name": "G713 (White Mist)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 102,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_139.webp"
+      ],
+      "short": "The White Mist G713 is a wired tenkeyless mechanical keyboard from Logitech's Aurora Collection. It has GX Red linear switches, LIGHTSYNC RGB, and a separate palm rest."
+    },
+    {
+      "id": "keyboard-keychron-k2-he-special-edition-white-with-rosewood-accents",
+      "name": "K2 HE Special Edition (White with rosewood accents)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 102,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_140.webp"
+      ],
+      "short": "The white K2 HE Special Edition uses rosewood accents and Nebula magnetic switches in a compact 75% layout. It supports rapid trigger and adjustable actuation, with Bluetooth, 2.4 GHz, and USB-C wired connections."
+    },
+    {
+      "id": "keyboard-keychron-k8-he-special-edition-black-with-rosewood-accents",
+      "name": "K8 HE Special Edition (Black with rosewood accents)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 105,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_141.webp"
+      ],
+      "short": "The black K8 HE Special Edition combines rosewood accents with a tenkeyless layout and magnetic Nebula switches. It has adjustable actuation, rapid trigger, and USB-C, 2.4 GHz, or Bluetooth connectivity."
+    },
+    {
+      "id": "keyboard-keychron-k8-he-special-edition-white-with-rosewood-accents",
+      "name": "K8 HE Special Edition (White with rosewood accents)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 106,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_142.webp"
+      ],
+      "short": "The white K8 HE Special Edition pairs a tenkeyless form with rosewood accents and Nebula magnetic switches. Adjustable actuation and rapid trigger are joined by Bluetooth, 2.4 GHz, and USB-C wired connectivity."
+    },
+    {
+      "id": "keyboard-logitech-g-g715-white-mist",
+      "name": "G715 (White Mist)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 119,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_143.webp"
+      ],
+      "short": "The White Mist G715 pairs a tenkeyless body with GX Brown tactile switches and LIGHTSYNC RGB. It connects over LIGHTSPEED or Bluetooth and comes with a separate palm rest."
+    },
+    {
+      "id": "keyboard-hyperx-origins-2-1800-black",
+      "name": "Origins 2 1800 (Black)",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 127,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_144.webp"
+      ],
+      "short": "The wired Origins 2 1800 fits a dedicated number pad into a compact 1800 layout. It includes hot-swappable HyperX Red linear switches, per-key RGB, and up to 8,000 Hz polling."
+    },
+    {
+      "id": "keyboard-razer-blackwidow-v4-x",
+      "name": "BlackWidow V4 X",
+      "brand": "Razer",
+      "category": "keyboard",
+      "price": 130,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_145.webp"
+      ],
+      "short": "The wired BlackWidow V4 X combines a full-size layout with six dedicated macro keys and clicky Razer Green switches. It includes Chroma RGB backlighting and a media roller."
+    },
+    {
+      "id": "keyboard-hyperx-origins-2-pro-65-black",
+      "name": "Origins 2 Pro 65 (Black)",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 138,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_146.webp"
+      ],
+      "short": "The Origins 2 Pro 65 packs hot-swappable magnetic switches, adjustable actuation, and rapid trigger into a wired 65% body. It offers RGB lighting and up to 8,000 Hz polling over USB."
+    },
+    {
+      "id": "keyboard-hyperx-alloy-rise-75-black",
+      "name": "Alloy Rise 75 (Black)",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 140,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_147.webp"
+      ],
+      "short": "The Alloy Rise 75 pairs a gasket-mounted 75% layout with hot-swappable HyperX Red linear switches. It supports per-key RGB, an ambient-light sensor, and up to 8,000 Hz over its wired USB connection."
+    },
+    {
+      "id": "keyboard-gravastar-mercury-k1-pro-cyberflare",
+      "name": "Mercury K1 Pro (CyberFlare)",
+      "brand": "GravaStar",
+      "category": "keyboard",
+      "price": 144,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_148.webp"
+      ],
+      "short": "The CyberFlare Mercury K1 Pro has a 75% layout, aluminum-alloy construction, and Kailh Speedy Mint linear switches. Dual RGB lighting accompanies Bluetooth, 2.4 GHz, or wired USB-C operation."
+    },
+    {
+      "id": "keyboard-logitech-g-g515-rapid-tkl-black",
+      "name": "G515 RAPID TKL (Black)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 148,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_149.webp"
+      ],
+      "short": "The G515 RAPID TKL uses low-profile magnetic switches beneath a slim tenkeyless body. It supports adjustable actuation, rapid trigger, and LIGHTSYNC RGB through a wired USB connection."
+    },
+    {
+      "id": "keyboard-logitech-g-g915-x-lightspeed-tkl-white",
+      "name": "G915 X LIGHTSPEED TKL (White)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 152,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_150.webp"
+      ],
+      "short": "The white G915 X LIGHTSPEED TKL combines low-profile GL Tactile switches and LIGHTSYNC RGB in a tenkeyless chassis. It connects over LIGHTSPEED, Bluetooth, or USB-C."
+    },
+    {
+      "id": "keyboard-logitech-g-g915-x-lightspeed-tkl-black",
+      "name": "G915 X LIGHTSPEED TKL (Black)",
+      "brand": "Logitech G",
+      "category": "keyboard",
+      "price": 151,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_151.webp"
+      ],
+      "short": "The black G915 X LIGHTSPEED TKL uses low-profile GL Clicky switches and omits the number pad. It supports LIGHTSYNC RGB and connects over LIGHTSPEED, Bluetooth, or USB-C."
+    },
+    {
+      "id": "keyboard-hyperx-alloy-rise-black",
+      "name": "Alloy Rise (Black)",
+      "brand": "HyperX",
+      "category": "keyboard",
+      "price": 153,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_152.webp"
+      ],
+      "short": "The full-size Alloy Rise uses a gasket-mounted chassis and hot-swappable HyperX Red linear switches. It supports an ambient-light sensor for RGB and up to 8,000 Hz polling over USB."
+    },
+    {
+      "id": "keyboard-keychron-q1-max-carbon-black",
+      "name": "Q1 Max (Carbon Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 160,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_153.webp"
+      ],
+      "short": "The Keychron Q1 Max fits a volume knob and hot-swappable Gateron Jupiter Red switches into a 75% aluminum keyboard. It supports QMK/VIA and connects over USB-C, Bluetooth, or 2.4 GHz wireless."
+    },
+    {
+      "id": "keyboard-keychron-q5-max-carbon-black",
+      "name": "Q5 Max (Carbon Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 161,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_154.webp"
+      ],
+      "short": "The Q5 Max keeps a number pad in a compact 96% aluminum body, with hot-swappable Gateron Jupiter Red switches and a knob. It supports QMK/VIA programming and Bluetooth, 2.4 GHz, or USB-C operation."
+    },
+    {
+      "id": "keyboard-keychron-q6-max-carbon-black",
+      "name": "Q6 Max (Carbon Black)",
+      "brand": "Keychron",
+      "category": "keyboard",
+      "price": 167,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_155.webp"
+      ],
+      "short": "The Q6 Max pairs a full-size aluminum body and number pad with hot-swappable Gateron Jupiter Red switches. Its double-gasket build supports QMK/VIA and USB-C, Bluetooth, or 2.4 GHz operation."
+    },
+    {
+      "id": "keyboard-razer-blackwidow-v4-75-white",
+      "name": "BlackWidow V4 75% (White)",
+      "brand": "Razer",
+      "category": "keyboard",
+      "price": 203,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_156.webp"
+      ],
+      "short": "The white BlackWidow V4 75% packs hot-swappable Orange tactile switches and Chroma RGB into a compact wired board. It has a media roller and separate wrist rest."
     }
   ]
 }
