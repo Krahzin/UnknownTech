@@ -1809,6 +1809,58 @@
         "/assets/img/products/Phanteks_XT_V3_White_Final.webp"
       ],
       "short": "Phanteks XT V3 White Compact Micro-ATX Gaming Case features panoramic front and side tempered-glass panels over a clean all-white steel and ABS chassis (460 × 235 × 370 mm) supporting Micro-ATX, Mini-ITX, and rear-connect Micro-ATX motherboards with 4 expansion slots, 2× 2.5\" SSD and 1× 3.5\" HDD mounts, and a front I/O panel with USB-C 3.2 Gen 2×2 (20Gbps), USB 3.0, and a 3.5mm audio combo jack. Engineered for high-airflow compact builds, it accommodates up to seven 120mm fans (3 top, 3 bottom, 1 rear), a dedicated top 360mm radiator, graphics cards up to 430mm long (175mm wide) with an integrated anti-sag bracket, CPU air coolers up to 175mm tall, and ATX power supplies up to 150mm long"
+    },
+    {
+      "id": "gam-aura-gc9m-black",
+      "name": "AURA GC9M ELITE MICRO-TOWER BLACK",
+      "brand": "GAMDIAS",
+      "category": "case",
+      "price": 38,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/AURA_GC9M_ELITE_BLACK_IO.webp"
+      ],
+      "short": "GAMDIAS AURA GC9M ELITE ARGB Black Micro-Tower Gaming Case features panoramic front and left tempered-glass panels over a compact SPCC steel and ABS chassis (280 × 195 × 380 mm) supporting Micro-ATX and Mini-ITX motherboards with 4 expansion slots, 1× 3.5\" or 1× 2.5\" drive cage, and a top I/O panel with USB Type-C, two USB 2.0 ports, HD audio, and an LED switch button. Out of the box, it includes three pre-installed 120mm ARGB fans (two bottom intake and one rear exhaust) with 5V 3-pin motherboard sync, while supporting up to five 120mm fans total, top 240mm (<278mm radiator length, <31mm RAM height) or rear 120mm radiators, graphics cards up to 280mm long, CPU coolers up to 155mm tall, and ATX power supplies up to 150mm long."
+    },
+    {
+      "id": "aur-whute-gc9m",
+      "name": "AURA GC9M ELITE MICRO-TOWER WHITE",
+      "brand": "GAMDIAS",
+      "category": "case",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/AURA_GC9M_ELITE_WHITE_IO.webp"
+      ],
+      "short": "GAMDIAS AURA GC9M ELITE ARGB White Micro-Tower Gaming Case features panoramic front and left tempered-glass panels over a clean all-white SPCC steel and ABS chassis (280 × 195 × 380 mm) supporting Micro-ATX and Mini-ITX motherboards with 4 expansion slots, 1× 3.5\" or 1× 2.5\" drive cage, and a top I/O panel with USB Type-C, two USB 2.0 ports, HD audio, and an LED switch button. Out of the box, it includes three pre-installed white 120mm ARGB fans (two bottom intake and one rear exhaust) with 5V 3-pin motherboard sync, while supporting up to five 120mm fans total, top 240mm (<278mm radiator length, <31mm RAM height) or rear 120mm radiators, graphics cards up to 280mm long, CPU coolers up to 155mm tall, and ATX power supplies up to 150mm long."
+    },
+    {
+      "id": "ph-xt-view",
+      "name": "XT VIEW MID-TOWER E-ATX BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 54,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Phanteks_XT_View_Black_Straight.webp"
+      ],
+      "short": "Phanteks XT View Mid-Tower Black Gaming Case features near-seamless front and side tempered-glass panels over a steel and ABS chassis (440 × 230 × 500 mm) supporting E-ATX (up to 280mm wide), ATX, Micro-ATX, Mini-ITX, and rear-connect ATX motherboards with 7 expansion slots, up to 2× 3.5\" HDD and 3× 2.5\" SSD mounts (or 5× 2.5\" SSDs with 1× 3.5\" HDD), and a front I/O panel with USB-C 3.2 Gen 2, USB 3.0, audio combo jack, and D-RGB control buttons. Out of the box, it includes three pre-installed M25-120 D-RGB fans alongside a PSU-shroud D-RGB light strip, while supporting up to nine 120mm fans total, top 360mm, side 240mm (with optional vertical GPU bracket), or rear 120mm radiators, graphics cards up to 415mm long (184mm wide), CPU air coolers up to 184mm tall, and ATX power supplies up to 270mm long"
+    },
+    {
+      "id": "phn-blck-view",
+      "name": "XT VIEW MID-TOWER E-ATX WHITE",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 54,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/Phanteks_XT_View_White.webp"
+      ],
+      "short": "Phanteks XT View Mid-Tower White Gaming Case features near-seamless front and side tempered-glass panels over a clean all-white steel and ABS chassis (440 × 230 × 500 mm) supporting E-ATX (up to 280mm wide), ATX, Micro-ATX, Mini-ITX, and rear-connect ATX motherboards with 7 expansion slots, up to 2× 3.5\" HDD and 3× 2.5\" SSD mounts (or 5× 2.5\" SSDs with 1× 3.5\" HDD), and a front I/O panel with USB-C 3.2 Gen 2, USB 3.0, audio combo jack, and D-RGB control buttons. Out of the box, it includes three pre-installed white M25-120 D-RGB fans alongside a PSU-shroud D-RGB light strip, while supporting up to nine 120mm fans total, top 360mm, side 240mm (with optional vertical GPU bracket), or rear 120mm radiators, graphics cards up to 415mm long (184mm wide), CPU air coolers up to 184mm tall, and ATX power supplies up to 270mm long."
     }
   ]
 }
