@@ -1854,13 +1854,26 @@
       "name": "XT VIEW MID-TOWER E-ATX WHITE",
       "brand": "PHANTEKS",
       "category": "case",
-      "price": 54,
+      "price": 56,
       "availability": "in_stock",
       "featured": false,
       "images": [
         "/assets/img/products/Phanteks_XT_View_White.webp"
       ],
       "short": "Phanteks XT View Mid-Tower White Gaming Case features near-seamless front and side tempered-glass panels over a clean all-white steel and ABS chassis (440 × 230 × 500 mm) supporting E-ATX (up to 280mm wide), ATX, Micro-ATX, Mini-ITX, and rear-connect ATX motherboards with 7 expansion slots, up to 2× 3.5\" HDD and 3× 2.5\" SSD mounts (or 5× 2.5\" SSDs with 1× 3.5\" HDD), and a front I/O panel with USB-C 3.2 Gen 2, USB 3.0, audio combo jack, and D-RGB control buttons. Out of the box, it includes three pre-installed white M25-120 D-RGB fans alongside a PSU-shroud D-RGB light strip, while supporting up to nine 120mm fans total, top 360mm, side 240mm (with optional vertical GPU bracket), or rear 120mm radiators, graphics cards up to 415mm long (184mm wide), CPU air coolers up to 184mm tall, and ATX power supplies up to 270mm long."
+    },
+    {
+      "id": "xr-wood-white",
+      "name": "XR WOOD WHITE",
+      "brand": "MONTECH ",
+      "category": "case",
+      "price": 64,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/MONTECH_XR_WOOD_WHITE_corrected.webp"
+      ],
+      "short": "MONTECH XR Wood White ATX Mid-Tower Gaming Case features a high-airflow front mesh panel accented with genuine American walnut wood plates alongside a full tempered-glass side panel over a white steel chassis (475 × 230 × 456 mm) supporting ATX, Micro-ATX, and Mini-ITX motherboards with 7 expansion slots, 2× 3.5\" HDD and 2× 2.5\" SSD mounts, 360° four-sided dust filters, and a top I/O panel with USB Type-C, two USB 3.0 ports, and separate mic/audio jacks. Out of the box, it includes four pre-installed white 120mm GF120 ARGB PWM fans (three front intake and one rear exhaust), while supporting up to twelve 120mm fans total, top 360mm, front 280mm, or rear 140mm radiators, graphics cards up to 420mm long, CPU air coolers up to 175mm tall, and ATX power supplies up to 230mm long"
     }
   ]
 }
