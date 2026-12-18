@@ -155,7 +155,7 @@
       "category": "gpu",
       "price": 1015,
       "old_price": 1024,
-      "availability": "in_stock",
+      "availability": "preorder",
       "featured": false,
       "images": [
         "/assets/img/products/msi-rtx-5070-shadow-2x-oc-12gb.webp"
@@ -169,7 +169,7 @@
       "category": "gpu",
       "price": 1015,
       "old_price": 1045,
-      "availability": "in_stock",
+      "availability": "preorder",
       "featured": false,
       "images": [
         "/assets/img/products/inno3d-rtx-5070-twin-x2-oc-white-12gb.webp"
@@ -182,7 +182,7 @@
       "brand": "ASUS",
       "category": "gpu",
       "price": 1035,
-      "availability": "in_stock",
+      "availability": "preorder",
       "featured": false,
       "images": [
         "/assets/img/products/asus-prime-rtx-5070-oc-12gb.webp"
@@ -195,7 +195,7 @@
       "brand": "PNY",
       "category": "gpu",
       "price": 1460,
-      "availability": "in_stock",
+      "availability": "preorder",
       "featured": false,
       "images": [
         "/assets/img/products/pny-rtx-5070-ti-oc-triple-fan-16gb.webp"
@@ -208,7 +208,7 @@
       "brand": "ZOTAC GAMING",
       "category": "gpu",
       "price": 7519,
-      "availability": "in_stock",
+      "availability": "preorder",
       "featured": false,
       "images": [
         "/assets/img/products/zotac-rtx-5090-solid-oc-32gb.webp"
@@ -221,7 +221,7 @@
       "brand": "ASUS",
       "category": "gpu",
       "price": 7529,
-      "availability": "in_stock",
+      "availability": "preorder",
       "featured": false,
       "images": [
         "/assets/img/products/asus-tuf-rtx-5090-oc-32gb.webp"
@@ -235,7 +235,7 @@
       "category": "gpu",
       "price": 7680,
       "old_price": 7700,
-      "availability": "in_stock",
+      "availability": "preorder",
       "featured": false,
       "images": [
         "/assets/img/products/asus-proart-rtx-5090-oc-32gb.webp"
@@ -437,19 +437,6 @@
         "/assets/img/products/intel-core-ultra-7-265kf-graphite.webp"
       ],
       "short": "Intel Core Ultra 7 265KF Desktop Processor features 20 cores (8 Performance-cores and 12 Efficient-cores, 20 threads), a 3.9 GHz P-core base clock, up to a 5.5 GHz Max Turbo frequency, and 30MB of Intel Smart Cache. Built unlocked for LGA1851 motherboards with a 125W base power rating (250W max turbo), it requires a discrete graphics card, includes a built-in AI NPU, and supports DDR5 memory alongside PCIe 5.0"
-    },
-    {
-      "id": "core-i9-14900k-boxed",
-      "name": "CORE i9-14900K`1 YEAR WARRANTY",
-      "brand": "INTEL",
-      "category": "cpu",
-      "price": 449,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/intel-core-i9-14900k-graphite (2).webp"
-      ],
-      "short": "Intel Core i9-14900K 14th Gen Desktop Processor features 24 cores (8 Performance-cores and 16 Efficient-cores, 32 threads), a 3.2 GHz P-core base clock, up to a 6.0 GHz Max Turbo frequency, and 36MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it includes integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
     },
     {
       "id": "core-ultra-7-270k",
@@ -1505,7 +1492,55 @@
       "images": [
         "/assets/img/products/UnknownTech_FROST_V1_SubZero.webp"
       ],
-      "short": "- CPU: Intel Core i5-14400F\n- GPU: ASUS TUF Gaming RTX 3060 Ti 8GB – Triple Fan\n- Motherboard: H610M-E DDR4\n- RAM: Kingston FURY Beast 16GB DDR4 3200MHz CL16 – Dual Channel\n- Storage: Kingston PCIe Gen 4 NVMe SSD\n- Cooling: GAMDIAS AURA 360mm AIO Liquid Cooler\n- PSU: Segotep AN750W\n- Case: Phanteks XT V3 Black\n- Extras: Custom internal LCD display and sleeved cables"
+      "short": "An Intel Core i5 and RTX 3060 Ti gaming PC with 360 mm liquid cooling and 1 TB of NVMe storage.",
+      "short_ar": "كمبيوتر ألعاب بمعالج Intel Core i5 وبطاقة RTX 3060 Ti، مع تبريد سائل 360 مم وتخزين NVMe بسعة 1 تيرابايت.",
+      "specs": [
+        {
+          "label": "CPU",
+          "label_ar": "المعالج",
+          "value": "Intel Core i5-14400F"
+        },
+        {
+          "label": "GPU",
+          "label_ar": "بطاقة الرسوميات",
+          "value": "ASUS TUF Gaming RTX 3060 Ti 8GB – Triple Fan"
+        },
+        {
+          "label": "Motherboard",
+          "label_ar": "اللوحة الأم",
+          "value": "H610M-E DDR4"
+        },
+        {
+          "label": "RAM",
+          "label_ar": "الذاكرة",
+          "value": "Kingston FURY Beast 16GB DDR4 3200MHz CL16 – Dual Channel"
+        },
+        {
+          "label": "Storage",
+          "label_ar": "التخزين",
+          "value": "1 TB Kingston PCIe Gen 4 NVMe SSD"
+        },
+        {
+          "label": "Cooling",
+          "label_ar": "التبريد",
+          "value": "GAMDIAS AURA 360mm AIO Liquid Cooler"
+        },
+        {
+          "label": "PSU",
+          "label_ar": "مزود الطاقة",
+          "value": "Segotep AN750W"
+        },
+        {
+          "label": "Case",
+          "label_ar": "الصندوق",
+          "value": "Phanteks XT V3 Black"
+        },
+        {
+          "label": "Extras",
+          "label_ar": "الإضافات",
+          "value": "Custom internal LCD display and sleeved cables"
+        }
+      ]
     },
     {
       "id": "austen-gt120-blck",
