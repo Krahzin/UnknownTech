@@ -52,6 +52,7 @@ content:
                 - { value: mouse, label: Mice }
                 - { value: headset, label: Headsets }
                 - { value: prebuilt, label: Prebuilt PCs }
+                - { value: accessories, label: Accessories }
                 - { value: openbox-used, label: OpenBox / Used }
           - name: price
             label: Price (USD)
@@ -161,6 +162,7 @@ content:
                 - { value: mouse, label: Mouse }
                 - { value: headset, label: Headset }
                 - { value: prebuilt, label: Prebuilt PC }
+                - { value: box, label: Accessories box }
           - name: home
             label: Show on homepage
             type: boolean
