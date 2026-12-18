@@ -960,7 +960,7 @@
       "short": "KINGBANK KJXB 16GB (1x16GB) DDR4 3200MHz Black Desktop Memory features a single 288-pin UDIMM module running at 3200MHz with CL16 latency (16-18-18-38) at 1.35V and Intel XMP 2.0 support for compatible DDR4 desktop systems. Built with a sleek black anodized aluminum heatsink for efficient thermal dissipation, it delivers reliable, low-profile performance for gaming, multitasking, and productivity upgrades."
     },
     {
-      "id": "kingbank-16gb-ddr4-3200cl16",
+      "id": "kingbank-dark-soarblade-rgb-16gb-ddr4-3200cl16",
       "name": "DARK SOARBLADE RGB 16GB DDR4 3200MHZ CL16 BLACK",
       "brand": "KINGBANK",
       "category": "ram",
@@ -1275,7 +1275,7 @@
     },
     {
       "id": "sego-white-plat-750w",
-      "name": "PM750W 80+ PLATINUM FULLY MODULAR BLACK",
+      "name": "PM750W 80+ PLATINUM FULLY MODULAR WHITE",
       "brand": "SEGOTEP",
       "category": "psu",
       "price": 87,
@@ -1655,7 +1655,7 @@
     },
     {
       "id": "aura-white-360",
-      "name": "AURA GL360 LITE 360MM ARGB AIO BLACK",
+      "name": "AURA GL360 LITE 360MM ARGB AIO WHITE",
       "brand": "GAMDIAS",
       "category": "cooling",
       "price": 73,
