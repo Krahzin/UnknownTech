@@ -8102,6 +8102,513 @@
         "/assets/img/products/UnknownTech_Headset_H01_088.webp"
       ],
       "short": "The PRO X3 uses 50 mm graphene drivers, a detachable 48 kHz boom mic and a 10-band EQ in G HUB. It offers up to 70 hours of wireless use."
+    },
+    {
+      "id": "accessory-arabic-keyboard-legend-stickers-color-options",
+      "brand": "",
+      "name": "Arabic Keyboard Legend Stickers (Color options)",
+      "category": "accessories",
+      "price": 2,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_001.webp"
+      ],
+      "short": "One sheet of PVC Arabic keyboard stickers adds Arabic legends to existing desktop or laptop keys. Select white letters on black, black letters on silver, or white letters on transparent; the picture shows the three options, not a three-sheet pack."
+    },
+    {
+      "id": "accessory-mouschi-pop-mouse-pad-black",
+      "brand": "Mouschi",
+      "name": "POP Mouse Pad (Black)",
+      "category": "accessories",
+      "price": 4,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_002.webp"
+      ],
+      "short": "The black Mouschi POP mouse pad measures 280 × 220 × 3 mm and uses stitched edges with a nonslip rubberized underside. The supplier describes its surface as washable and water-resistant."
+    },
+    {
+      "id": "accessory-mouse-skates-for-logitech-g-pro-x-superlight-light-beige",
+      "brand": "",
+      "name": "Mouse Skates for Logitech G PRO X SUPERLIGHT (Light Beige)",
+      "category": "accessories",
+      "price": 7,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_003.webp"
+      ],
+      "short": "Replacement mouse feet for the Logitech G PRO X SUPERLIGHT fit its original underside layout. This listing is for the skates only, not the mouse; compatibility with other PRO X revisions is not confirmed."
+    },
+    {
+      "id": "accessory-akko-flash-magnetic-switch-10-pack-yellow-black",
+      "brand": "Akko",
+      "name": "Flash Magnetic Switch (10-Pack) (Yellow / Black)",
+      "category": "accessories",
+      "price": 7,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_004.webp"
+      ],
+      "short": "This ten-pack of Akko Flash linear magnetic switches has 25 gf initial force and 3.5 mm nominal travel. Choose it only for a Hall-effect keyboard that supports the switch’s downward-facing N-pole orientation; it is not a standard mechanical switch replacement."
+    },
+    {
+      "id": "accessory-a4tech-fstyler-fk13p-black",
+      "brand": "A4Tech",
+      "name": "Fstyler FK13P (Black)",
+      "category": "accessories",
+      "price": 10,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_005.webp"
+      ],
+      "short": "The black A4Tech FK13P is a compact USB numeric keypad with 18 low-profile keys for data entry. It features laser-engraved legends, splash resistance and a 1.5 m cable."
+    },
+    {
+      "id": "accessory-akko-astrolink-magnetic-switch-6-pack-blue-smoke",
+      "brand": "Akko",
+      "name": "Astrolink Magnetic Switch (6-Pack) (Blue / Smoke)",
+      "category": "accessories",
+      "price": 9,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_006.webp"
+      ],
+      "short": "This six-pack of Akko Astrolink linear magnetic switches has 36 ± 5 gf initial force and 3.4 mm travel. It requires a compatible downward-facing N-pole Hall-effect keyboard and does not fit the S-pole MOD007B HE or MOD007 HE YOTD v1."
+    },
+    {
+      "id": "accessory-mini-wireless-backlit-multimedia-keyboard-black",
+      "brand": "",
+      "name": "Mini Wireless Backlit Multimedia Keyboard (Black)",
+      "category": "accessories",
+      "price": 10,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_007.webp"
+      ],
+      "short": "This rechargeable mini keyboard combines backlit keys, a touchpad and multimedia controls. Its included 2.4 GHz USB receiver connects to supported devices without Bluetooth pairing."
+    },
+    {
+      "id": "accessory-jeqang-jw-7100-keyboard-and-mouse-set-black",
+      "brand": "JEQANG",
+      "name": "JW-7100 Keyboard and Mouse Set (Black)",
+      "category": "accessories",
+      "price": 11,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_008.webp"
+      ],
+      "short": "The JEQANG JW-7100 pairs an English/Arabic keyboard with a wireless mouse. Both devices share one plug-and-play 2.4 GHz USB receiver."
+    },
+    {
+      "id": "accessory-logitech-unifying-usb-receiver-black",
+      "brand": "Logitech",
+      "name": "Unifying USB Receiver (Black)",
+      "category": "accessories",
+      "price": 11,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_009.webp"
+      ],
+      "short": "Pair up to six compatible Logitech Unifying mice and keyboards with one USB-A receiver. Look for the orange Unifying symbol on your device; this receiver does not pair with Logi Bolt devices."
+    },
+    {
+      "id": "accessory-akko-v3-creamy-blue-pro-45-pack-light-blue",
+      "brand": "Akko",
+      "name": "V3 Creamy Blue Pro (45-Pack) (Light Blue)",
+      "category": "accessories",
+      "price": 11,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_010.webp"
+      ],
+      "short": "This 45-piece Akko V3 Creamy Blue Pro set uses tactile 5-pin switches with 3.3 mm nominal travel and a 45 ± 10 gf operating force. Dust-resistant stems and lubricated rails distinguish the Pro revision."
+    },
+    {
+      "id": "accessory-akko-v3-creamy-yellow-pro-45-pack",
+      "brand": "Akko",
+      "name": "V3 Creamy Yellow Pro (45-Pack)",
+      "category": "accessories",
+      "price": 11,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_011.webp"
+      ],
+      "short": "This 45-piece Akko V3 Creamy Yellow Pro pack uses linear 5-pin switches rated for 50 ± 10 gf and 3.3 mm total travel. The Pro revision adds dust-resistant stems and lubricated rails."
+    },
+    {
+      "id": "accessory-akko-v5-creamy-blue-pro-45-pack-aqua-blue",
+      "brand": "Akko",
+      "name": "V5 Creamy Blue Pro (45-Pack) (Aqua Blue)",
+      "category": "accessories",
+      "price": 13,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_012.webp"
+      ],
+      "short": "This 45-piece Akko V5 Creamy Blue Pro set uses tactile 5-pin switches rated for 45 ± 5 gf operating force and 3.3 ± 0.2 mm travel. The updated switch includes an LED diffuser for compatible illuminated keyboards."
+    },
+    {
+      "id": "accessory-keychron-custom-coiled-aviator-cable-orange-pink",
+      "brand": "Keychron",
+      "name": "Custom Coiled Aviator Cable (Orange / Pink)",
+      "category": "accessories",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_013.webp"
+      ],
+      "short": "This orange-and-pink Keychron coiled cable uses a straight USB-C keyboard connector and a detachable 5-pin GX12 aviator joint. It measures 136 cm and is designed for a keyboard with a rear-facing USB-C port."
+    },
+    {
+      "id": "accessory-keychron-custom-coiled-aviator-cable-yellow",
+      "brand": "Keychron",
+      "name": "Custom Coiled Aviator Cable (Yellow)",
+      "category": "accessories",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_014.webp"
+      ],
+      "short": "This yellow Keychron coiled cable has a straight USB-C keyboard connector and a detachable 5-pin GX12 joint. Its 46 cm coil and 90 cm straight section measure 136 cm together."
+    },
+    {
+      "id": "accessory-logitech-logi-bolt-usb-receiver-graphite",
+      "brand": "Logitech",
+      "name": "Logi Bolt USB Receiver (Graphite)",
+      "category": "accessories",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_015.webp"
+      ],
+      "short": "The Logitech Logi Bolt USB-A receiver pairs with up to six compatible Logi Bolt mice or keyboards. It is not interchangeable with a Logitech Unifying receiver."
+    },
+    {
+      "id": "accessory-marvo-kp-01-dark-blue-black-cyan",
+      "brand": "Marvo",
+      "name": "KP-01 (Dark Blue / Black / Cyan)",
+      "category": "accessories",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_016.webp"
+      ],
+      "short": "The KP-01 set contains 104 double-shot PBT keycaps plus 20 alternate keys in a stepped OEM profile. Check the included key sizes against your keyboard before ordering."
+    },
+    {
+      "id": "accessory-mouschi-edge-black",
+      "brand": "Mouschi",
+      "name": "EDGE (Black)",
+      "category": "accessories",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_017.webp"
+      ],
+      "short": "The EDGE desktop set includes a full-size 104-key keyboard with English and Arabic legends and a wireless mouse with 800, 1,200 and 1,600 DPI settings. Both connect via the included USB receiver."
+    },
+    {
+      "id": "accessory-akko-flash-magnetic-switch-45-pack-yellow-black",
+      "brand": "Akko",
+      "name": "Flash Magnetic Switch (45-Pack) (Yellow / Black)",
+      "category": "accessories",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_018.webp"
+      ],
+      "short": "This 45-pack includes factory-lubed linear Hall-effect switches with 25 gf initial force and 3.5 mm total travel. Check that your keyboard supports the switches’ north-pole-down orientation; they do not replace standard mechanical switches."
+    },
+    {
+      "id": "accessory-a4tech-fstyler-fgk21c-wireless-numeric-keypad-grey",
+      "brand": "A4Tech",
+      "name": "Fstyler FGK21C Wireless Numeric Keypad (Grey)",
+      "category": "accessories",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_019.webp"
+      ],
+      "short": "The FGK21C adds 18 low-profile number-pad keys to a laptop or compact keyboard. It connects through a 2.4 GHz USB receiver and recharges over USB-C."
+    },
+    {
+      "id": "accessory-meetion-mini4000-black",
+      "brand": "Meetion",
+      "name": "MINI4000 (Black)",
+      "category": "accessories",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_020.webp"
+      ],
+      "short": "The black MINI4000 pairs a compact keyboard with multimedia shortcuts and a quiet-click mouse. Both run from a single USB nano receiver; the mouse switches between 800, 1,200 and 1,600 DPI."
+    },
+    {
+      "id": "accessory-razer-mouse-bungee-v3-black",
+      "brand": "Razer",
+      "name": "Mouse Bungee V3 (Black)",
+      "category": "accessories",
+      "price": 20,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_021.webp"
+      ],
+      "short": "The Mouse Bungee V3 lifts a wired mouse cable away from the desk with a spring arm and clip-on cable catch. Its weighted base helps keep the bungee in place."
+    },
+    {
+      "id": "accessory-gravastar-mercury-m1-pro-4k-wireless-dongle-black",
+      "brand": "GravaStar",
+      "name": "Mercury M1 Pro 4K Wireless Dongle (Black)",
+      "category": "accessories",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_022.webp"
+      ],
+      "short": "This USB-C receiver enables up to a 4,000 Hz wireless polling rate on the compatible Mercury M1 Pro mouse. It has a battery-status light; the mouse is sold separately."
+    },
+    {
+      "id": "accessory-logitech-mk275-black",
+      "brand": "Logitech",
+      "name": "MK275 (Black)",
+      "category": "accessories",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_023.webp"
+      ],
+      "short": "The MK275 pairs a full-size US English keyboard with eight dedicated media shortcuts and a compact ambidextrous mouse. Both devices use the same 2.4 GHz USB receiver."
+    },
+    {
+      "id": "accessory-a4tech-3330n-black",
+      "brand": "A4Tech",
+      "name": "3330N (Black)",
+      "category": "accessories",
+      "price": 24,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_024.webp"
+      ],
+      "short": "The black 3330N desktop set includes a wireless keyboard with 12 multimedia shortcuts and a 1,200 DPI wireless mouse. Both devices connect through the included 2.4 GHz USB receiver."
+    },
+    {
+      "id": "accessory-a4tech-fstyler-fgs1035q-dark-grey",
+      "brand": "A4Tech",
+      "name": "Fstyler FGS1035Q (Dark Grey)",
+      "category": "accessories",
+      "price": 27,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_025.webp"
+      ],
+      "short": "The FGS1035Q pairs a quiet-key keyboard with a right-handed silent-click mouse. The two devices share a 2.4 GHz USB receiver, and the mouse offers 1,200, 1,600 and 2,000 DPI settings."
+    },
+    {
+      "id": "accessory-belkin-bbz010-wireless-keyboard-and-mouse-combo-black",
+      "brand": "Belkin",
+      "name": "BBZ010 Wireless Keyboard and Mouse Combo (Black)",
+      "category": "accessories",
+      "price": 27,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_026.webp"
+      ],
+      "short": "A full-size keyboard with a number pad and a three-button ambidextrous mouse share a single 2.4 GHz USB-A receiver."
+    },
+    {
+      "id": "accessory-fantech-p31-gaming-gear-combo-black",
+      "brand": "Fantech",
+      "name": "P31 Gaming Gear Combo (Black)",
+      "category": "accessories",
+      "price": 27,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_027.webp"
+      ],
+      "short": "This three-piece gaming bundle includes a backlit wired keyboard, a wired gaming mouse and a mouse pad."
+    },
+    {
+      "id": "accessory-meetion-c505-4-in-1-gaming-kit-black",
+      "brand": "Meetion",
+      "name": "C505 4-in-1 Gaming Kit (Black)",
+      "category": "accessories",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_028.webp"
+      ],
+      "short": "This four-piece kit includes a full-size backlit keyboard, a gaming mouse with sensitivity up to 3,200 DPI, a stereo headset with microphone, and a mouse pad."
+    },
+    {
+      "id": "accessory-micropack-ifree-lite-2-km-237w-green",
+      "brand": "Micropack",
+      "name": "iFREE LITE 2 KM-237W (Green)",
+      "category": "accessories",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_029.webp"
+      ],
+      "short": "This green wireless combo pairs a full-size 104-key membrane keyboard with a 1,200 CPI mouse. Both connect through a single 2.4 GHz USB receiver."
+    },
+    {
+      "id": "accessory-fantech-p51-5-in-1-power-bundle-black",
+      "brand": "Fantech",
+      "name": "P51 5-in-1 Power Bundle (Black)",
+      "category": "accessories",
+      "price": 47,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_030.webp"
+      ],
+      "short": "This five-piece gaming bundle includes the Shikari K515 keyboard, Crypto VX7 mouse, Flash HQ53 headset, Tower II AC304 headset stand and Vigil MP356 mouse pad."
+    },
+    {
+      "id": "accessory-fantech-p51-5-in-1-power-bundle-white",
+      "brand": "Fantech",
+      "name": "P51 5-in-1 Power Bundle (White)",
+      "category": "accessories",
+      "price": 47,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_031.webp"
+      ],
+      "short": "The white P51 bundle includes the Shikari K515 keyboard, Crypto VX7 mouse, Flash HQ53 headset, Tower II AC304 headset stand and Vigil MP356 mouse pad."
+    },
+    {
+      "id": "accessory-fantech-p51-5-in-1-power-bundle-pink",
+      "brand": "Fantech",
+      "name": "P51 5-in-1 Power Bundle (Pink)",
+      "category": "accessories",
+      "price": 47,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_032.webp"
+      ],
+      "short": "The pink P51 bundle includes a wired gaming keyboard and mouse, a headset, a headset stand and a mouse pad."
+    },
+    {
+      "id": "accessory-logitech-mk470-slim-wireless-combo-graphite",
+      "brand": "Logitech",
+      "name": "MK470 Slim Wireless Combo (Graphite)",
+      "category": "accessories",
+      "price": 47,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_033.webp"
+      ],
+      "short": "A slim, low-profile keyboard with a number pad pairs with a compact mouse designed for quiet clicks. Both connect through one USB receiver."
+    },
+    {
+      "id": "accessory-arzopa-d10-digital-photo-frame-brown",
+      "brand": "ARZOPA",
+      "name": "D10 Digital Photo Frame (Brown)",
+      "category": "accessories",
+      "price": 59,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_034.webp"
+      ],
+      "short": "This brown digital photo frame has a 10.1-inch 1280 × 800 touchscreen and 32 GB of storage. Send photos and videos over Wi-Fi or copy files via USB-C."
+    },
+    {
+      "id": "accessory-arzopa-d10-digital-photo-frame-champagne-gold",
+      "brand": "ARZOPA",
+      "name": "D10 Digital Photo Frame (Champagne Gold)",
+      "category": "accessories",
+      "price": 67,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_035.webp"
+      ],
+      "short": "This champagne-gold digital photo frame has a 10.1-inch 1280 × 800 touchscreen and 32 GB of storage. Send photos and videos over Wi-Fi or copy files via USB-C."
+    },
+    {
+      "id": "accessory-xigmatek-9-18-inch-magnetic-lcd-screen-kit-black",
+      "brand": "Xigmatek",
+      "name": "9.18-inch Magnetic LCD Screen Kit (Black)",
+      "category": "accessories",
+      "price": 71,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_036.webp"
+      ],
+      "short": "Mount this 9.18-inch, 1920 × 462 LCD inside a Pano II or Pano II Air case. It can mirror or extend a Windows 10/11 desktop, and the kit includes HDMI-to-Mini-HDMI and USB-A-to-USB-C cables."
+    },
+    {
+      "id": "accessory-logitech-mk850-performance-wireless-combo-black",
+      "brand": "Logitech",
+      "name": "MK850 Performance Wireless Combo (Black)",
+      "category": "accessories",
+      "price": 90,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_037.webp"
+      ],
+      "short": "This wireless set pairs a full-size keyboard with a cushioned palm rest and a contoured eight-button mouse. Connect using Bluetooth or the included Unifying receiver and switch between paired devices."
+    },
+    {
+      "id": "accessory-arzopa-d14-digital-photo-frame-mocha-brown",
+      "brand": "ARZOPA",
+      "name": "D14 Digital Photo Frame (Mocha Brown)",
+      "category": "accessories",
+      "price": 100,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_038.webp"
+      ],
+      "short": "This mocha-brown digital photo frame displays photos and videos on a 14-inch 1920 × 1200 touchscreen. It has 32 GB of storage, Wi-Fi sharing and a card slot for SD cards up to 128 GB."
+    },
+    {
+      "id": "accessory-arzopa-d14-digital-photo-frame-champagne-gold",
+      "brand": "ARZOPA",
+      "name": "D14 Digital Photo Frame (Champagne Gold)",
+      "category": "accessories",
+      "price": 106,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Accessory_A01_039.webp"
+      ],
+      "short": "This champagne-gold digital photo frame displays photos and videos on a 14-inch 1920 × 1200 touchscreen. It has 32 GB of storage, Wi-Fi sharing and a card slot for SD cards up to 128 GB."
     }
   ]
 }

@@ -105,12 +105,20 @@
       "order": 13
     },
     {
+      "id": "accessories",
+      "label": "Accessories",
+      "label_ar": "الملحقات",
+      "icon": "box",
+      "home": true,
+      "order": 14
+    },
+    {
       "id": "openbox-used",
       "label": "OpenBox / Used",
       "label_ar": "علبة مفتوحة / مستخدم",
       "icon": "psu",
       "home": true,
-      "order": 14
+      "order": 15
     }
   ]
 }
