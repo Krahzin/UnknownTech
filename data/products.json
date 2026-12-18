@@ -6958,6 +6958,1150 @@
         "/assets/img/products/UnknownTech_Keyboard_K01_156.webp"
       ],
       "short": "The white BlackWidow V4 75% packs hot-swappable Orange tactile switches and Chroma RGB into a compact wired board. It has a media roller and separate wrist rest."
+    },
+    {
+      "id": "headset-logitech-h110-dark-grey",
+      "brand": "Logitech",
+      "name": "H110 (Dark Grey)",
+      "category": "headset",
+      "price": 14,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_001.webp"
+      ],
+      "short": "The Logitech H110 uses separate 3.5 mm headphone and microphone plugs for a compatible computer. The lightweight adjustable headband and rotatable noise-reducing boom work for everyday calls and stereo listening."
+    },
+    {
+      "id": "headset-logitech-h111-black",
+      "brand": "Logitech",
+      "name": "H111 (Black)",
+      "category": "headset",
+      "price": 13,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_002.webp"
+      ],
+      "short": "The Logitech H111 provides stereo sound and a rotating boom microphone through one 3.5 mm headset jack. Its adjustable headband and foam cushions suit calls and everyday listening."
+    },
+    {
+      "id": "headset-a4tech-hs-30-comfortfit-black",
+      "brand": "A4Tech",
+      "name": "HS-30 ComfortFit (Black)",
+      "category": "headset",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_003.webp"
+      ],
+      "short": "The A4Tech HS-30 uses 40 mm stereo drivers and separate 3.5 mm headphone and microphone plugs. The adjustable headband, omnidirectional mic and on-headset volume knob suit everyday desktop use."
+    },
+    {
+      "id": "headset-attack-shark-g300-anc-black",
+      "brand": "ATTACK SHARK",
+      "name": "G300 ANC (Black)",
+      "category": "headset",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_004.webp"
+      ],
+      "short": "The foldable ATTACK SHARK G300 ANC uses 40 mm drivers and supports Bluetooth 5.3 or wired 3.5 mm audio. Active noise cancellation helps reduce surrounding noise for travel and daily listening."
+    },
+    {
+      "id": "headset-fantech-tone-ii-hq56-black-red",
+      "brand": "Fantech",
+      "name": "Tone II HQ56 (Black / Red)",
+      "category": "headset",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_005.webp"
+      ],
+      "short": "The Fantech Tone II HQ56 is an on-ear gaming headset with 40 mm drivers, a foldable microphone and 3.5 mm TRRS connectivity. It has a 1.5 m cable and works with compatible computers, controllers and mobile devices."
+    },
+    {
+      "id": "headset-fantech-mars-ii-hq54-black-red",
+      "brand": "Fantech",
+      "name": "Mars II HQ54 (Black / Red)",
+      "category": "headset",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_006.webp"
+      ],
+      "short": "The Fantech Mars II HQ54 is a wired gaming headset with 40 mm drivers, an omnidirectional boom mic and simple volume adjustment. Its 1.8 m cable terminates in a 3.5 mm plug."
+    },
+    {
+      "id": "headset-hoco-w118-extreme-black",
+      "brand": "HOCO",
+      "name": "W118 Extreme (Black)",
+      "category": "headset",
+      "price": 15,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_007.webp"
+      ],
+      "short": "The HOCO W118 Extreme uses 40 mm drivers, an omnidirectional microphone and a 3.5 mm audio connection. Its USB connection powers the RGB lighting and the cable measures 2 m."
+    },
+    {
+      "id": "headset-a4tech-hs-8i-black",
+      "brand": "A4Tech",
+      "name": "HS-8i (Black)",
+      "category": "headset",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_008.webp"
+      ],
+      "short": "The A4Tech HS-8i uses 40 mm stereo drivers and a single four-pole 3.5 mm plug. Soft leather ear pads, a rotatable omnidirectional mic and an on-cup volume knob support everyday use."
+    },
+    {
+      "id": "headset-a4tech-hu-8-black",
+      "brand": "A4Tech",
+      "name": "HU-8 (Black)",
+      "category": "headset",
+      "price": 16,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_009.webp"
+      ],
+      "short": "The A4Tech HU-8 is a wired USB stereo headset with a boom microphone. Its adjustable headband is suitable for everyday computer audio and voice calls."
+    },
+    {
+      "id": "headset-a4tech-hs-30i-comfortfit-black",
+      "brand": "A4Tech",
+      "name": "HS-30i ComfortFit (Black)",
+      "category": "headset",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_010.webp"
+      ],
+      "short": "The A4Tech HS-30i uses 40 mm drivers and a single 3.5 mm headset plug for compatible audio and mic ports. Its 2 m cable, adjustable headband and earcup volume control suit everyday use."
+    },
+    {
+      "id": "headset-bloody-g300-combat-black-red",
+      "brand": "Bloody",
+      "name": "G300 Combat (Black / Red)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_011.webp"
+      ],
+      "short": "The Bloody G300 pairs 40 mm drivers with a suspended headband and soft padded earcups. Dual 3.5 mm plugs carry sound and microphone signals, and USB powers the lighting."
+    },
+    {
+      "id": "headset-hoco-w117-extreme-black",
+      "brand": "HOCO",
+      "name": "W117 Extreme (Black)",
+      "category": "headset",
+      "price": 17,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_012.webp"
+      ],
+      "short": "The HOCO W117 Extreme is a wired headset with 50 mm drivers and a flexible omnidirectional boom microphone. It uses 3.5 mm for audio and USB for RGB lighting, with a 2 m cable."
+    },
+    {
+      "id": "headset-hyperx-cloudx-chat-black-green",
+      "brand": "HyperX",
+      "name": "CloudX Chat (Black / Green)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_013.webp"
+      ],
+      "short": "The HyperX CloudX Chat is a lightweight, reversible single-ear chat headset with a 40 mm driver and noise-reducing boom mic. It connects to a compatible Xbox controller by 3.5 mm and includes in-line volume and mute controls."
+    },
+    {
+      "id": "headset-kisonli-a6-brown-black",
+      "brand": "Kisonli",
+      "name": "A6 (Brown / Black)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_014.webp"
+      ],
+      "short": "The brown Kisonli A6 supports Bluetooth and wired AUX listening, with RGB lighting and an integrated mic. It charges by USB-C and can also play from a TF card or FM radio."
+    },
+    {
+      "id": "headset-a4tech-hu10-black",
+      "brand": "A4Tech",
+      "name": "HU10 (Black)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_015.webp"
+      ],
+      "short": "The A4Tech HU10 is a black wired USB stereo headset with a boom microphone. Its adjustable headband and padded earcups are designed for computer calls and listening."
+    },
+    {
+      "id": "headset-a4tech-hu-11-black",
+      "brand": "A4Tech",
+      "name": "HU-11 (Black)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_016.webp"
+      ],
+      "short": "The HU-11 is a USB mono headset with a single earcup and an adjustable headband. Its rotating boom microphone keeps the opposite ear free."
+    },
+    {
+      "id": "headset-acefast-h10-black",
+      "brand": "ACEFAST",
+      "name": "H10 (Black)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_017.webp"
+      ],
+      "short": "The H10 pairs over Bluetooth 5.4 and has dedicated gaming and bass-boost modes. Its foldable on-ear design offers up to 60 hours of music playback at 50% volume."
+    },
+    {
+      "id": "headset-acefast-h16-black-red",
+      "brand": "ACEFAST",
+      "name": "H16 (Black/Red)",
+      "category": "headset",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_018.webp"
+      ],
+      "short": "The H16 pairs 50 mm drivers with an omnidirectional boom microphone and RGB lighting. Its two-meter cable uses a 3.5 mm plug for audio and USB-A to power the lighting."
+    },
+    {
+      "id": "headset-attack-shark-g500-black",
+      "brand": "Attack Shark",
+      "name": "G500 (Black)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_019.webp"
+      ],
+      "short": "The black G500 is a lightweight gaming headset with 40 mm drivers and both Bluetooth and wired 3.5 mm audio. Its padded earcups are designed for longer sessions."
+    },
+    {
+      "id": "headset-attack-shark-g500-off-white",
+      "brand": "Attack Shark",
+      "name": "G500 (Off White)",
+      "category": "headset",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_020.webp"
+      ],
+      "short": "The off-white G500 is a lightweight gaming headset with 40 mm drivers and both Bluetooth and wired 3.5 mm audio. Its padded earcups are designed for longer sessions."
+    },
+    {
+      "id": "headset-hoco-w55-black",
+      "brand": "HOCO",
+      "name": "W55 (Black)",
+      "category": "headset",
+      "price": 18,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_021.webp"
+      ],
+      "short": "The black W55 offers Bluetooth 5.4, a wired AUX input and TF card playback. It has a built-in microphone and is rated for up to 90 hours of use."
+    },
+    {
+      "id": "headset-hoco-w67-rhyme-black-red",
+      "brand": "HOCO",
+      "name": "W67 Rhyme (Black/Red)",
+      "category": "headset",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_022.webp"
+      ],
+      "short": "The W67 Rhyme is an open-ear Bluetooth 5.4 headset that leaves the ears uncovered. It charges over USB-C and is rated for up to 32 hours of playback."
+    },
+    {
+      "id": "headset-hyperx-cloud-chat-for-playstation-black-blue",
+      "brand": "HyperX",
+      "name": "Cloud Chat for PlayStation (Black/Blue)",
+      "category": "headset",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_023.webp"
+      ],
+      "short": "The Cloud Chat is a wired single-ear PlayStation headset with a 40 mm driver and a noise-cancelling boom microphone. Its reversible design and in-line controls make it easy to use on either side."
+    },
+    {
+      "id": "headset-promate-simba-emerald",
+      "brand": "Promate",
+      "name": "Simba (Emerald)",
+      "category": "headset",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_024.webp"
+      ],
+      "short": "The Emerald Simba is a foldable wired headset for kids with 40 mm drivers and an 85 dB volume limit. Its adjustable headband and audio-sharing port let two listeners share a compatible device."
+    },
+    {
+      "id": "headset-a4tech-fstyler-fh100u-grey",
+      "brand": "A4Tech",
+      "name": "Fstyler FH100U (Grey)",
+      "category": "headset",
+      "price": 20,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_025.webp"
+      ],
+      "short": "The FH100U USB headset has 40 mm drivers and a rotating directional boom microphone. The in-line remote handles volume and microphone mute."
+    },
+    {
+      "id": "headset-a4tech-hu-30-black",
+      "brand": "A4Tech",
+      "name": "HU-30 (Black)",
+      "category": "headset",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_026.webp"
+      ],
+      "short": "The HU-30 is a wired USB stereo headset with an adjustable headband and a boom microphone, designed for everyday calls and listening."
+    },
+    {
+      "id": "headset-hoco-w113-black",
+      "brand": "HOCO",
+      "name": "W113 (Black)",
+      "category": "headset",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_027.webp"
+      ],
+      "short": "The black W113 is a wired USB gaming headset with virtual 7.1 surround sound and over-ear cushions. It has an adjustable boom microphone and an in-line controller."
+    },
+    {
+      "id": "headset-a4tech-fh300u-black",
+      "brand": "A4Tech",
+      "name": "FH300U (Black)",
+      "category": "headset",
+      "price": 20,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_028.webp"
+      ],
+      "short": "The FH300U USB stereo headset has cycling seven-color LED lighting and a two-meter cable. Its boom microphone and in-line controls keep calls and volume adjustments within reach."
+    },
+    {
+      "id": "headset-a4tech-fstyler-fh200i-black",
+      "brand": "A4Tech",
+      "name": "Fstyler FH200i (Black)",
+      "category": "headset",
+      "price": 20,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_029.webp"
+      ],
+      "short": "The black FH200i is an over-ear conference headset with a wired 3.5 mm plug. Its padded earcups and built-in microphone suit calls and everyday listening."
+    },
+    {
+      "id": "headset-hoco-w65-aqua-blue",
+      "brand": "HOCO",
+      "name": "W65 (Aqua Blue)",
+      "category": "headset",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_030.webp"
+      ],
+      "short": "The aqua-blue W65 pairs over Bluetooth 5.4 and also supports wired AUX or TF card playback. It charges over USB-C, offers up to 45 hours of playback, and has interchangeable fabric ear cushions."
+    },
+    {
+      "id": "headset-a4tech-fh150u-black",
+      "brand": "A4Tech",
+      "name": "FH150U (Black)",
+      "category": "headset",
+      "price": 21,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_031.webp"
+      ],
+      "short": "The FH150U conference headset has 40 mm drivers with DSP stereo audio and a flexible rotating boom microphone. A padded headband and in-line controls are designed for long calls."
+    },
+    {
+      "id": "headset-a4tech-fh320u-black",
+      "brand": "A4Tech",
+      "name": "FH320U (Black)",
+      "category": "headset",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_032.webp"
+      ],
+      "short": "The black FH320U combines 50 mm drivers and DSP stereo audio with LED earcup lighting. It uses an omnidirectional microphone and a two-meter braided USB cable."
+    },
+    {
+      "id": "headset-acefast-h19-black",
+      "brand": "ACEFAST",
+      "name": "H19 (Black)",
+      "category": "headset",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_033.webp"
+      ],
+      "short": "The black H19 has switchable open and closed listening modes, dual-device Bluetooth 6.0, and 50 mm drivers. It charges over USB-C and offers up to 55 hours of playback."
+    },
+    {
+      "id": "headset-logitech-h151-black",
+      "brand": "Logitech",
+      "name": "H151 (Black)",
+      "category": "headset",
+      "price": 22,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_034.webp"
+      ],
+      "short": "The black H151 is an analog stereo headset with a rotating noise-cancelling boom microphone. Its 3.5 mm plug carries both playback and microphone audio, and the cable includes volume and mute controls."
+    },
+    {
+      "id": "headset-a4tech-fstyler-fh200u-grey",
+      "brand": "A4Tech",
+      "name": "Fstyler FH200U (Grey)",
+      "category": "headset",
+      "price": 24,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_035.webp"
+      ],
+      "short": "The grey FH200U is an over-ear USB conference headset with 50 mm drivers and DSP stereo audio. It has a flexible directional boom microphone and an earcup volume dial."
+    },
+    {
+      "id": "headset-logitech-h340-black",
+      "brand": "Logitech",
+      "name": "H340 (Black)",
+      "category": "headset",
+      "price": 24,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_036.webp"
+      ],
+      "short": "A lightweight USB headset for calls with stereo sound, an adjustable headband, and a noise-reducing boom microphone."
+    },
+    {
+      "id": "headset-a4tech-fh280u-black",
+      "brand": "A4Tech",
+      "name": "FH280U (Black)",
+      "category": "headset",
+      "price": 25,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_037.webp"
+      ],
+      "short": "This wired conference headset pairs 40 mm drivers and digital stereo processing with a noise-reducing boom mic. Its braided cable has inline controls."
+    },
+    {
+      "id": "headset-bloody-g521s-silver-black",
+      "brand": "Bloody",
+      "name": "G521S (Silver Black)",
+      "category": "headset",
+      "price": 27,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_038.webp"
+      ],
+      "short": "This wired gaming headset pairs 50 mm drivers with a suspended headband and cycling seven-color earcup lighting. The headset has an omnidirectional boom mic and an earcup volume knob."
+    },
+    {
+      "id": "headset-logitech-h390-black",
+      "brand": "Logitech",
+      "name": "H390 (Black)",
+      "category": "headset",
+      "price": 26,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_039.webp"
+      ],
+      "short": "This wired USB headset pairs 30 mm stereo drivers with a rotating noise-reducing microphone. Inline controls adjust volume or mute the mic."
+    },
+    {
+      "id": "headset-belkin-soundform-mini-black",
+      "brand": "Belkin",
+      "name": "SoundForm Mini (Black)",
+      "category": "headset",
+      "price": 27,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_040.webp"
+      ],
+      "short": "Sized for kids, these on-ear headphones cap volume at 85 dB and last up to 30 hours over Bluetooth. A 3.5 mm cable lets them work with compatible wired devices too."
+    },
+    {
+      "id": "headset-bloody-g260-black",
+      "brand": "Bloody",
+      "name": "G260 (Black)",
+      "category": "headset",
+      "price": 27,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_041.webp"
+      ],
+      "short": "This USB gaming headset features 50 mm drivers, virtual 7.1 surround sound, and RGB earcup lighting. The cable has inline controls and the boom mic helps cut background noise."
+    },
+    {
+      "id": "headset-a4tech-bh230-black",
+      "brand": "A4Tech",
+      "name": "BH230 (Black)",
+      "category": "headset",
+      "price": 29,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_042.webp"
+      ],
+      "short": "This lightweight Bluetooth headset combines 40 mm drivers with a noise-reducing microphone for calls. It offers up to 55 hours of playback and charges over USB-C."
+    },
+    {
+      "id": "headset-promate-laboca-pro-white",
+      "brand": "Promate",
+      "name": "LaBoca-Pro (White)",
+      "category": "headset",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_043.webp"
+      ],
+      "short": "These white over-ear headphones combine 40 mm drivers with up to 24 hours of playback. Connect over Bluetooth 5.3 or switch to 3.5 mm wired audio."
+    },
+    {
+      "id": "headset-soundcore-h30i-white",
+      "brand": "soundcore",
+      "name": "H30i (White)",
+      "category": "headset",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_044.webp"
+      ],
+      "short": "These foldable on-ear headphones use 40 mm drivers and deliver up to 70 hours of wireless playback. Bluetooth multipoint lets them stay connected to two devices."
+    },
+    {
+      "id": "headset-promate-takt-black",
+      "brand": "Promate",
+      "name": "Takt (Black)",
+      "category": "headset",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_045.webp"
+      ],
+      "short": "These foldable over-ear headphones connect by Bluetooth 5.4 or 3.5 mm and have physical controls for playback and calls."
+    },
+    {
+      "id": "headset-fifine-h8-studio-monitor-headphones-black",
+      "brand": "FIFINE",
+      "name": "H8 Studio Monitor Headphones (Black)",
+      "category": "headset",
+      "price": 32,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_046.webp"
+      ],
+      "short": "These closed-back studio headphones pair 50 mm drivers with detachable audio cables for monitoring and recording. They connect to compatible 3.5 mm and 6.35 mm headphone outputs."
+    },
+    {
+      "id": "headset-promate-transtune-gunmetal",
+      "brand": "Promate",
+      "name": "TransTune (Gunmetal)",
+      "category": "headset",
+      "price": 33,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_047.webp"
+      ],
+      "short": "These gunmetal over-ear headphones combine 40 mm drivers, active noise cancellation and RGB earcup lighting. Use Bluetooth or 3.5 mm audio; the battery charges over USB-C."
+    },
+    {
+      "id": "headset-fifine-ampligame-h6-black",
+      "brand": "FIFINE",
+      "name": "AmpliGame H6 (Black)",
+      "category": "headset",
+      "price": 33,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_048.webp"
+      ],
+      "short": "This USB gaming headset combines RGB earcup lighting with a detachable microphone and breathable ear cushions. Its inline controls include a toggle for virtual 7.1 surround sound."
+    },
+    {
+      "id": "headset-fifine-ampligame-h9-black",
+      "brand": "FIFINE",
+      "name": "AmpliGame H9 (Black)",
+      "category": "headset",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_049.webp"
+      ],
+      "short": "This wired gaming headset has 50 mm drivers and a detachable boom microphone. Use the 3.5 mm connection for stereo or the included USB control box for virtual 7.1 on a supported device."
+    },
+    {
+      "id": "headset-fifine-ampligame-h9-white",
+      "brand": "FIFINE",
+      "name": "AmpliGame H9 (White)",
+      "category": "headset",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_050.webp"
+      ],
+      "short": "This white wired gaming headset has 50 mm drivers and a detachable boom microphone. Use the 3.5 mm connection for stereo or the included USB control box for virtual 7.1 on a supported device."
+    },
+    {
+      "id": "headset-fifine-h8-studio-monitor-headphones-white",
+      "brand": "FIFINE",
+      "name": "H8 Studio Monitor Headphones (White)",
+      "category": "headset",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_051.webp"
+      ],
+      "short": "These white closed-back studio headphones use 50 mm drivers and a detachable audio cable. Connect them to a 3.5 mm or 6.35 mm headphone output for monitoring."
+    },
+    {
+      "id": "headset-promate-transtune-silver",
+      "brand": "Promate",
+      "name": "TransTune (Silver)",
+      "category": "headset",
+      "price": 36,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_052.webp"
+      ],
+      "short": "These silver over-ear headphones combine 40 mm drivers, active noise cancellation and RGB earcup lighting. Use Bluetooth or 3.5 mm audio; the battery charges over USB-C."
+    },
+    {
+      "id": "headset-soundcore-q11i-jet-black",
+      "brand": "soundcore",
+      "name": "Q11i (Jet Black)",
+      "category": "headset",
+      "price": 35,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_053.webp"
+      ],
+      "short": "These over-ear headphones pair 40 mm drivers with up to 60 hours of Bluetooth playback and replaceable ear cushions. Use 3.5 mm audio for wired Hi-Res playback or Bluetooth multipoint to switch between two devices."
+    },
+    {
+      "id": "headset-a4tech-br260-white",
+      "brand": "A4Tech",
+      "name": "BR260 (White)",
+      "category": "headset",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_054.webp"
+      ],
+      "short": "The white BR260 offers Bluetooth, 2.4 GHz with a USB-C/USB-A receiver, and 3.5 mm wired listening. It uses 40 mm drivers and a microphone with environmental noise reduction."
+    },
+    {
+      "id": "headset-soundcore-q11i-cream-white",
+      "brand": "soundcore",
+      "name": "Q11i (Cream White)",
+      "category": "headset",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_055.webp"
+      ],
+      "short": "The cream-white soundcore Q11i has 40 mm drivers, detachable cushions, and Bluetooth multipoint. It is rated for up to 60 hours of Bluetooth listening and can also connect by AUX."
+    },
+    {
+      "id": "headset-a4tech-bh350c-black",
+      "brand": "A4Tech",
+      "name": "BH350C (Black)",
+      "category": "headset",
+      "price": 37,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_056.webp"
+      ],
+      "short": "The black BH350C combines Bluetooth 5.3, active noise cancellation for listening, and environmental noise reduction on its microphone. Its foldable over-ear design is rated for up to 50 hours of playback under the maker’s test conditions."
+    },
+    {
+      "id": "headset-bloody-gr370-sports-black",
+      "brand": "Bloody",
+      "name": "GR370 (Sports Black)",
+      "category": "headset",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_057.webp"
+      ],
+      "short": "The Sports Black GR370 is a gaming headset with 2.4 GHz, Bluetooth, and 3.5 mm options. It has a unidirectional noise-reducing microphone and seven-color lighting."
+    },
+    {
+      "id": "headset-fifine-ampligame-h13-black",
+      "brand": "FIFINE",
+      "name": "AmpliGame H13 (Black)",
+      "category": "headset",
+      "price": 39,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_058.webp"
+      ],
+      "short": "The FIFINE H13 is a black wired USB gaming headset with 50 mm drivers and virtual 7.1 surround. An inline controller gives access to headset controls, and its microphone supports voice chat."
+    },
+    {
+      "id": "headset-bloody-mh390-black",
+      "brand": "Bloody",
+      "name": "MH390 (Black)",
+      "category": "headset",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_059.webp"
+      ],
+      "short": "The Bloody MH390 combines Bluetooth 5.3 and 3.5 mm playback with 40 mm drivers. Its foldable shell has an environmental noise-reducing microphone and charges over USB-C."
+    },
+    {
+      "id": "headset-soundcore-q20i-white",
+      "brand": "soundcore",
+      "name": "Q20i (White)",
+      "category": "headset",
+      "price": 43,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_060.webp"
+      ],
+      "short": "The white soundcore Q20i has hybrid active noise cancellation and a transparency mode. It supports Bluetooth multipoint and AUX and is rated for up to 40 hours with ANC enabled."
+    },
+    {
+      "id": "headset-akko-verge-s9-ultra-black-and-red",
+      "brand": "Akko",
+      "name": "Verge S9 Ultra (Black and Red)",
+      "category": "headset",
+      "price": 44,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_061.webp"
+      ],
+      "short": "The Akko Verge S9 Ultra in black and red uses 53 mm drivers and a detachable microphone. It supports Bluetooth, 2.4 GHz wireless and wired USB audio."
+    },
+    {
+      "id": "headset-akko-verge-s9-ultra-white-and-purple",
+      "brand": "Akko",
+      "name": "Verge S9 Ultra (White and Purple)",
+      "category": "headset",
+      "price": 44,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_062.webp"
+      ],
+      "short": "The Akko Verge S9 Ultra in white and purple uses 53 mm drivers and a detachable microphone. It supports Bluetooth, 2.4 GHz wireless and wired USB audio."
+    },
+    {
+      "id": "headset-akko-verge-s9-ultra-black",
+      "brand": "Akko",
+      "name": "Verge S9 Ultra (Black)",
+      "category": "headset",
+      "price": 44,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_063.webp"
+      ],
+      "short": "The Akko Verge S9 Ultra in black uses 53 mm drivers and a detachable microphone. It supports Bluetooth, 2.4 GHz wireless and wired USB audio."
+    },
+    {
+      "id": "headset-akko-ma02w-wasteland-survival-black-and-orange",
+      "brand": "Akko",
+      "name": "MA02W Wasteland Survival (Black and Orange)",
+      "category": "headset",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_064.webp"
+      ],
+      "short": "The Akko MA02W Wasteland Survival has 50 mm stereo drivers, RGB lighting, and a detachable omnidirectional microphone. It supports both 2.4 GHz wireless and Bluetooth."
+    },
+    {
+      "id": "headset-belkin-soundform-surround-navy-blue",
+      "brand": "Belkin",
+      "name": "SoundForm Surround (Navy Blue)",
+      "category": "headset",
+      "price": 46,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_065.webp"
+      ],
+      "short": "The navy SoundForm Surround headphones offer up to 60 hours of listening, with soft over-ear cushions and a wired input. Environmental noise cancellation helps clarify calls; it is not active listening-mode noise cancellation."
+    },
+    {
+      "id": "headset-bloody-gr270-black",
+      "brand": "Bloody",
+      "name": "GR270 (Black)",
+      "category": "headset",
+      "price": 45,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_066.webp"
+      ],
+      "short": "The Bloody GR270 connects over 2.4 GHz with a USB-C receiver or over Bluetooth. Its 50 mm drivers support virtual 7.1 surround on compatible setups."
+    },
+    {
+      "id": "headset-skullcandy-slyr-pro-green-digihype",
+      "brand": "Skullcandy",
+      "name": "SLYR Pro (Green DigiHype)",
+      "category": "headset",
+      "price": 48,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_067.webp"
+      ],
+      "short": "The Skullcandy SLYR Pro is a wired gaming headset with 50 mm drivers, Enhanced Sound Perception, and a detachable Clear Voice microphone. It can connect using USB or 3.5 mm on compatible devices."
+    },
+    {
+      "id": "headset-bloody-mr590-black-and-red",
+      "brand": "Bloody",
+      "name": "MR590 (Black and Red)",
+      "category": "headset",
+      "price": 58,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_068.webp"
+      ],
+      "short": "The Bloody MR590 connects over 2.4 GHz or Bluetooth and uses dual microphones with environmental noise reduction. It has memory-foam cushions and seven-color lighting."
+    },
+    {
+      "id": "headset-hyperx-cloud-ii-black-and-red",
+      "brand": "HyperX",
+      "name": "Cloud II (Black and Red)",
+      "category": "headset",
+      "price": 58,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_069.webp"
+      ],
+      "short": "The red-accented HyperX Cloud II pairs 53 mm drivers with a detachable microphone and memory-foam pads. Its USB control box enables virtual 7.1 on compatible systems, while 3.5 mm provides stereo audio."
+    },
+    {
+      "id": "headset-bloody-naraka-mr720-white",
+      "brand": "Bloody",
+      "name": "NARAKA MR720 (White)",
+      "category": "headset",
+      "price": 62,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_070.webp"
+      ],
+      "short": "The white Bloody NARAKA MR720 provides 2.4 GHz, Bluetooth, and 3.5 mm connections. Its foldable design includes 50 mm drivers, RGB lighting, and a noise-reducing microphone."
+    },
+    {
+      "id": "headset-logitech-g-g435-lightspeed-black-neon-yellow",
+      "brand": "Logitech G",
+      "name": "G435 LIGHTSPEED (Black / Neon Yellow)",
+      "category": "headset",
+      "price": 62,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_071.webp"
+      ],
+      "short": "The G435 weighs 165 g and uses 40 mm drivers with built-in beamforming microphones. Connect by LIGHTSPEED USB or Bluetooth for up to 18 hours of use."
+    },
+    {
+      "id": "headset-logitech-g-g435-lightspeed-off-white-lilac",
+      "brand": "Logitech G",
+      "name": "G435 LIGHTSPEED (Off-White / Lilac)",
+      "category": "headset",
+      "price": 62,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_072.webp"
+      ],
+      "short": "The G435 weighs 165 g and uses 40 mm drivers with built-in beamforming microphones. Connect by LIGHTSPEED USB or Bluetooth for up to 18 hours of use."
+    },
+    {
+      "id": "headset-logitech-g-g435-lightspeed-blue-raspberry",
+      "brand": "Logitech G",
+      "name": "G435 LIGHTSPEED (Blue / Raspberry)",
+      "category": "headset",
+      "price": 64,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_073.webp"
+      ],
+      "short": "The G435 weighs 165 g and uses 40 mm drivers with built-in beamforming microphones. Connect by LIGHTSPEED USB or Bluetooth for up to 18 hours of use."
+    },
+    {
+      "id": "headset-promate-serene-black",
+      "brand": "Promate",
+      "name": "Serene (Black)",
+      "category": "headset",
+      "price": 65,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_074.webp"
+      ],
+      "short": "Serene pairs hybrid active noise cancellation with 360° spatial audio and head tracking. It plays up to 40 hours with ANC off or 28 hours with ANC on."
+    },
+    {
+      "id": "headset-logitech-g-g321-lightspeed-black",
+      "brand": "Logitech G",
+      "name": "G321 LIGHTSPEED (Black)",
+      "category": "headset",
+      "price": 66,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_075.webp"
+      ],
+      "short": "The G321 connects via LIGHTSPEED or Bluetooth and uses a flip-to-mute boom mic. Its lightweight frame and fabric-covered cushioning are designed for long sessions."
+    },
+    {
+      "id": "headset-hyperx-cloud-iii-black-red",
+      "brand": "HyperX",
+      "name": "Cloud III (Black / Red)",
+      "category": "headset",
+      "price": 73,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_076.webp"
+      ],
+      "short": "The wired Cloud III pairs angled 53 mm drivers with a detachable 10 mm boom mic. Connect via 3.5 mm or use the USB adapter on compatible devices."
+    },
+    {
+      "id": "headset-razer-kraken-v3-x-black",
+      "brand": "Razer",
+      "name": "Kraken V3 X (Black)",
+      "category": "headset",
+      "price": 79,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_077.webp"
+      ],
+      "short": "The Kraken V3 X uses 40 mm TriForce drivers, a bendable cardioid boom mic and Chroma RGB. It connects by USB-A and supports virtual 7.1 surround on compatible Windows PCs."
+    },
+    {
+      "id": "headset-logitech-g-pro-x-wired-black",
+      "brand": "Logitech G",
+      "name": "PRO X Wired (Black)",
+      "category": "headset",
+      "price": 83,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_078.webp"
+      ],
+      "short": "The PRO X Wired uses 50 mm PRO-G drivers and a detachable boom mic. The supplied USB DAC enables BLUE VO!CE and DTS Headphone:X 2.0 on PC through G HUB."
+    },
+    {
+      "id": "headset-hyperx-cloud-iii-black-blue",
+      "brand": "HyperX",
+      "name": "Cloud III (Black / Blue)",
+      "category": "headset",
+      "price": 92,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_079.webp"
+      ],
+      "short": "The wired Cloud III pairs angled 53 mm drivers with a detachable 10 mm boom mic. Connect via 3.5 mm or use the USB adapter on compatible devices."
+    },
+    {
+      "id": "headset-razer-kraken-v3-x-fortnite-edition",
+      "brand": "Razer",
+      "name": "Kraken V3 X Fortnite Edition",
+      "category": "headset",
+      "price": 98,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_080.webp"
+      ],
+      "short": "The Kraken V3 X uses 40 mm TriForce drivers, a bendable cardioid boom mic and Chroma RGB. It connects by USB-A and supports virtual 7.1 surround on compatible Windows PCs."
+    },
+    {
+      "id": "headset-hyperx-cloud-iii-s-wireless-white-pink",
+      "brand": "HyperX",
+      "name": "Cloud III S Wireless (White / Pink)",
+      "category": "headset",
+      "price": 128,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_081.webp"
+      ],
+      "short": "The Cloud III S Wireless pairs angled 53 mm drivers with a detachable 10 mm boom and built-in microphones. It provides up to 120 hours over 2.4 GHz or 200 hours over Bluetooth."
+    },
+    {
+      "id": "headset-hyperx-cloud-iii-s-wireless-black",
+      "brand": "HyperX",
+      "name": "Cloud III S Wireless (Black)",
+      "category": "headset",
+      "price": 133,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_082.webp"
+      ],
+      "short": "The Cloud III S Wireless pairs angled 53 mm drivers with a detachable 10 mm boom and built-in microphones. It provides up to 120 hours over 2.4 GHz or 200 hours over Bluetooth."
+    },
+    {
+      "id": "headset-logitech-g-g522-lightspeed-white",
+      "brand": "Logitech G",
+      "name": "G522 LIGHTSPEED (White)",
+      "category": "headset",
+      "price": 149,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_083.webp"
+      ],
+      "short": "The G522 pairs PRO-G audio with a detachable 48 kHz boom mic and LIGHTSYNC RGB. It supports LIGHTSPEED, Bluetooth and wired USB audio, with up to 90 hours of wireless use with lighting off."
+    },
+    {
+      "id": "headset-logitech-g-g522-lightspeed-black",
+      "brand": "Logitech G",
+      "name": "G522 LIGHTSPEED (Black)",
+      "category": "headset",
+      "price": 148,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_084.webp"
+      ],
+      "short": "The G522 pairs PRO-G audio with a detachable 48 kHz boom mic and LIGHTSYNC RGB. It supports LIGHTSPEED, Bluetooth and wired USB audio, with up to 90 hours of wireless use with lighting off."
+    },
+    {
+      "id": "headset-logitech-g-pro-x-2-lightspeed-black",
+      "brand": "Logitech G",
+      "name": "PRO X 2 LIGHTSPEED (Black)",
+      "category": "headset",
+      "price": 169,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_085.webp"
+      ],
+      "short": "The PRO X 2 LIGHTSPEED uses 50 mm graphene drivers and a detachable boom mic. It offers LIGHTSPEED, Bluetooth and 3.5 mm connectivity, with up to 50 hours of wireless use."
+    },
+    {
+      "id": "headset-logitech-g-pro-x-2-lightspeed-magenta",
+      "brand": "Logitech G",
+      "name": "PRO X 2 LIGHTSPEED (Magenta)",
+      "category": "headset",
+      "price": 174,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_086.webp"
+      ],
+      "short": "The PRO X 2 LIGHTSPEED uses 50 mm graphene drivers and a detachable boom mic. It offers LIGHTSPEED, Bluetooth and 3.5 mm connectivity, with up to 50 hours of wireless use."
+    },
+    {
+      "id": "headset-logitech-g-pro-x3-lightspeed-black",
+      "brand": "Logitech G",
+      "name": "PRO X3 LIGHTSPEED (Black)",
+      "category": "headset",
+      "price": 191,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_087.webp"
+      ],
+      "short": "The PRO X3 uses 50 mm graphene drivers, a detachable 48 kHz boom mic and a 10-band EQ in G HUB. It offers up to 70 hours of wireless use."
+    },
+    {
+      "id": "headset-logitech-g-pro-x3-lightspeed-magenta",
+      "brand": "Logitech G",
+      "name": "PRO X3 LIGHTSPEED (Magenta)",
+      "category": "headset",
+      "price": 192,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_088.webp"
+      ],
+      "short": "The PRO X3 uses 50 mm graphene drivers, a detachable 48 kHz boom mic and a 10-band EQ in G HUB. It offers up to 70 hours of wireless use."
     }
   ]
 }
