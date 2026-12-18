@@ -113,12 +113,20 @@
       "order": 14
     },
     {
+      "id": "cables-adapters",
+      "label": "Cables & Adapters",
+      "label_ar": "الكابلات والمحولات",
+      "icon": "box",
+      "home": true,
+      "order": 15
+    },
+    {
       "id": "openbox-used",
       "label": "OpenBox / Used",
       "label_ar": "علبة مفتوحة / مستخدم",
       "icon": "psu",
       "home": true,
-      "order": 15
+      "order": 16
     }
   ]
 }

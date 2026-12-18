@@ -8644,6 +8644,253 @@
         "/assets/img/products/UnknownTech_Accessory_A01_039.webp"
       ],
       "short": "This champagne-gold digital photo frame displays photos and videos on a 14-inch 1920 × 1200 touchscreen. It has 32 GB of storage, Wi-Fi sharing and a card slot for SD cards up to 128 GB."
+    },
+    {
+      "id": "cable-mouschi-hdmi-4k-3m",
+      "name": "4K UHD HDMI Cable, 3 m",
+      "brand": "Mouschi",
+      "category": "cables-adapters",
+      "price": 5.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "This 3 m full-size HDMI cable carries audio and video from an HDMI source to a compatible display.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_mouschi-hdmi-4k-3m.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-hd140-80401",
+      "name": "HD140 HDMI 2.1 Cable, 1 m",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 14.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "A 1 m braided cable with full-size HDMI plugs. Supports up to 8K at 60 Hz or 4K at 120 Hz with compatible devices.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-hd140-80401.webp"
+      ]
+    },
+    {
+      "id": "cable-cab-dp-1-8-iways",
+      "name": "DisplayPort Cable, 1.8 m",
+      "brand": "Generic",
+      "category": "cables-adapters",
+      "price": 7.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "This 1.8 m cable connects a full-size DisplayPort output and display. The supplier lists support up to 4K at 60 Hz.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_cab-dp-1-8-iways.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-80391",
+      "name": "DP114 DisplayPort 1.4 Cable, 1.5 m",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 17.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "A 1.5 m braided cable with two full-size DisplayPort connectors. Supports up to 8K at 60 Hz with compatible equipment.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-80391.webp"
+      ]
+    },
+    {
+      "id": "cable-otn-5118",
+      "name": "OTN-5118 DisplayPort to VGA Adapter",
+      "brand": "ONTEN",
+      "category": "cables-adapters",
+      "price": 7.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Connects a full-size DisplayPort source to a VGA display. Supports up to 1080p at 60 Hz and does not convert in reverse.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_otn-5118.webp"
+      ]
+    },
+    {
+      "id": "cable-cable-hdmi-to-vga",
+      "name": "HDMI to VGA Converter Cable, 1.8 m",
+      "brand": "Generic",
+      "category": "cables-adapters",
+      "price": 9.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Sends video from HDMI to a 15-pin VGA display, up to 1080p at 60 Hz. This 1.8 m cable does not work in reverse.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_cable-hdmi-to-vga.webp"
+      ]
+    },
+    {
+      "id": "cable-vga-to-hdmi-audio",
+      "name": "VGA to HDMI Adapter with Audio",
+      "brand": "Generic",
+      "category": "cables-adapters",
+      "price": 9.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Connects a VGA source to an HDMI display. Audio enters separately through the 3.5 mm input; does not work in reverse.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_vga-to-hdmi-audio.webp"
+      ]
+    },
+    {
+      "id": "cable-h146",
+      "name": "H146 HDMI to DisplayPort Active Adapter, 20 cm",
+      "brand": "Generic",
+      "category": "cables-adapters",
+      "price": 10.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Connects an HDMI output to DisplayPort. The 20 cm adapter uses an attached USB-A power lead and supports up to 4K at 60 Hz with compatible equipment.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_h146.webp"
+      ]
+    },
+    {
+      "id": "cable-cab-int-cat6-5m",
+      "name": "Cat6 Ethernet Patch Cable, 5 m, Blue",
+      "brand": "Generic",
+      "category": "cables-adapters",
+      "price": 4.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "A 5 m blue Cat6 RJ45 patch lead for connecting a network device to a router or switch farther away.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_cab-int-cat6-5m.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-11202",
+      "name": "NW102 Cat6 Ethernet Patch Cable, 2 m, Blue",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 4.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "A 2 m blue Cat6 patch lead with RJ45 plugs at both ends for connecting a PC, console or other wired device to a router or switch.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-11202.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-50737",
+      "name": "USB-C to Gigabit Ethernet Adapter 50737, Grey",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 23.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Add an RJ45 Ethernet port to a compatible USB-C computer or device. The adapter supports links up to 1 Gbps with compatible network equipment.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-50737.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-30701",
+      "name": "UGREEN USB-C to USB-A OTG Adapter",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 8.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "The UGREEN 30701 connects a USB-A flash drive, keyboard or other accessory to a compatible USB-C host. Phones and tablets must support USB OTG.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-30701.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-30472",
+      "name": "UGREEN 30472 USB-A to Mini-USB Cable, 2 m",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 9.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Connect a compatible 5-pin Mini-USB camera or peripheral to a USB-A port for USB 2.0 data transfer.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-30472.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-45067",
+      "name": "UGREEN 45067 USB-C to USB-C Charging Cable, 1 m",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 19.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "This braided USB-C cable supports up to 240 W over USB Power Delivery 3.1 with compatible hardware. It also transfers files at up to 480 Mbps.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-45067.webp"
+      ]
+    },
+    {
+      "id": "cable-cab-ugreen-30127",
+      "name": "UGREEN 30127 USB-A Extension Cable, 3 m",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 12.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Extend a USB-A port three meters with this male-to-female USB 3.0 cable. Compatible devices can transfer data at up to 5 Gbps.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_cab-ugreen-30127.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-10351",
+      "name": "UGREEN 10351 USB-A to USB-B Printer Cable, 3 m",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 9.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "This 3 m USB 2.0 cable connects a USB-A computer port to a compatible printer or scanner with a USB-B port.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-10351.webp"
+      ]
+    },
+    {
+      "id": "cable-c-s25",
+      "name": "C-S25 USB-C to 2.5-inch SATA Adapter Cable",
+      "brand": "Generic",
+      "category": "cables-adapters",
+      "price": 5.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Connect a 2.5-inch SATA SSD or hard drive to a USB-C computer without a separate power adapter. It does not power 3.5-inch drives.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_c-s25.webp"
+      ]
+    },
+    {
+      "id": "cable-ugreen-10648",
+      "name": "UGREEN AV183 3.5 mm TRRS AUX Cable, 1 m",
+      "brand": "UGREEN",
+      "category": "cables-adapters",
+      "price": 10.0,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "Connect compatible devices with this 1 m braided 3.5 mm male-to-male cable. Its four-pole plugs carry stereo audio and support microphone signals when both ports support compatible TRRS wiring.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_ugreen-10648.webp"
+      ]
+    },
+    {
+      "id": "cable-cab-pow-ad-nb-dk",
+      "name": "EU Plug to IEC C5 Cloverleaf Laptop Power Cord, 1.5 m",
+      "brand": "Generic",
+      "category": "cables-adapters",
+      "price": 2.5,
+      "availability": "in_stock",
+      "featured": false,
+      "short": "This 1.5 m AC cord connects a European grounded outlet to a laptop power brick with an IEC C6 cloverleaf inlet. Check the shape of the inlet and the rating printed on the cord before use.",
+      "images": [
+        "/assets/img/products/UnknownTech_Cable_cab-pow-ad-nb-dk.webp"
+      ]
     }
   ]
 }
