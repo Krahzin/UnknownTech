@@ -50,8 +50,8 @@
     });
   }
 
-  function catalog() {
-    if (cache) return Promise.resolve(cache);
+  function catalog(refresh) {
+    if (cache && refresh !== true) return Promise.resolve(cache);
     return Promise.all([
       getJSON("data/products.json"),
       getJSON("data/categories.json"),
@@ -181,11 +181,11 @@
   /* Resolve saved ids against the live catalog. Anything that no longer
      exists is dropped, and the price always comes from the catalog — never
      from localStorage or the DOM. */
-  function resolve(products) {
+  function resolve(products, includeUnavailable) {
     return cart.map(function (line) {
       var p = null;
       for (var i = 0; i < products.length; i++) if (products[i].id === line.id) { p = products[i]; break; }
-      if (!p) return null;
+      if (!p || (!includeUnavailable && p.availability === "sold_out")) return null;
       var color = "";
       if (p.colors && p.colors.length) {
         var chosen = null;
@@ -205,6 +205,8 @@
   /* ---------- WhatsApp ---------- */
 
   function orderText(lines, details, lang) {
+    lines = lines.filter(function (line) { return line.product.availability !== "sold_out"; });
+    if (!lines.length) return "";
     var isAr = lang === "ar";
     var rows = lines.map(function (line) {
       var name = isAr && line.product.name_ar ? line.product.name_ar : line.product.name;
@@ -215,7 +217,8 @@
         }
       }
       var cname = chosen ? (isAr && chosen.name_ar ? chosen.name_ar : chosen.name) : "";
-      return line.qty + "× " + name + (cname ? " · " + cname : "") + " — " + UT.money(line.total);
+      var preorder = line.product.availability === "preorder" ? (isAr ? " (طلب مسبق)" : " (Preorder)") : "";
+      return line.qty + "× " + name + (cname ? " · " + cname : "") + preorder + " — " + UT.money(line.total);
     });
 
     var out = [];

@@ -109,6 +109,11 @@
     "cart.removedToast": "Removed",
     "cart.maxToast": "That's the maximum we can reserve online",
     "cart.emptyToast": "Your cart is empty",
+    "cart.unavailable": "Sold-out items are shown below but won’t be included in your order or subtotal.",
+    "cart.stockChecking": "Checking current stock…",
+    "cart.stockChanged": "Your cart changed. Review it before ordering or copying again.",
+    "cart.stockRetry": "We couldn’t check current stock. Please try again.",
+    "cart.manualCopy": "Copy this order manually:",
 
     "modal.close": "Close",
     "modal.whatsapp": "Order on WhatsApp",
@@ -261,6 +266,11 @@
     "cart.removedToast": "تمت الإزالة",
     "cart.maxToast": "هذا الحد الأقصى للحجز أونلاين",
     "cart.emptyToast": "سلتك فارغة",
+    "cart.unavailable": "المنتجات غير المتوفرة ظاهرة أدناه ولن تُحتسب في طلبك أو المجموع.",
+    "cart.stockChecking": "جارٍ التحقق من توفر المنتجات…",
+    "cart.stockChanged": "تغيّرت سلتك. راجعها قبل إعادة الطلب أو النسخ.",
+    "cart.stockRetry": "تعذّر التحقق من توفر المنتجات. حاول مجددًا.",
+    "cart.manualCopy": "انسخ هذا الطلب يدويًا:",
 
     "modal.close": "إغلاق",
     "modal.whatsapp": "اطلب عبر واتساب",

@@ -11,6 +11,8 @@
   var lastFocus = null;
   var quickColor = "";
   var quickProduct = null;
+  var checkingOrder = false;
+  var orderStatus = "";
 
   /* ---------- icons ---------- */
 
@@ -480,7 +482,7 @@
           '<h2 id="cartTitle">' + esc(t("cart.title")) + '<span class="drawer-count" id="cartCount"></span></h2>' +
           '<button class="icon-btn" type="button" id="cartClose" aria-label="' + esc(t("a11y.close")) + '">' + icon("close") + "</button>" +
         "</div>" +
-        '<div class="drawer-body" id="cartBody"></div>' +
+        '<div class="drawer-body"><p class="cart-line-meta" id="cartStockNotice" role="status"></p><div id="cartBody"></div></div>' +
         '<form class="drawer-foot" id="cartFoot" novalidate>' +
           '<div class="total-row"><span>' + esc(t("cart.subtotal")) + '</span><strong id="cartTotal">$0</strong></div>' +
           '<div class="field-row">' +
@@ -494,6 +496,7 @@
           '<button class="btn btn-wa btn-block btn-sm" type="submit" id="checkoutBtn">' + icon("wa") +
             "<span>" + esc(t("cart.checkout")) + "</span></button>" +
           '<button class="btn btn-ghost btn-block btn-sm" type="button" id="copyBtn">' + esc(t("cart.copy")) + "</button>" +
+          '<div class="field" id="cartManualCopy" hidden style="display:none"><label for="cartManualText">' + esc(t("cart.manualCopy")) + '</label><textarea id="cartManualText" rows="4" readonly></textarea></div>' +
           '<p class="drawer-note">' + esc(t("cart.legal")) + "</p>" +
         "</form>" +
       "</aside>" +
@@ -557,7 +560,10 @@
     if (e.key !== "Tab") return;
     var drawer = document.getElementById("cartDrawer");
     if (!drawer || !drawer.classList.contains("is-open")) return;
-    var f = drawer.querySelectorAll('button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])');
+    var f = Array.prototype.filter.call(
+      drawer.querySelectorAll('button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])'),
+      function (el) { return !el.disabled && el.getClientRects().length; }
+    );
     if (!f.length) return;
     var first = f[0], last = f[f.length - 1];
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -593,15 +599,27 @@
     var checkoutBtn = document.getElementById("checkoutBtn");
     if (!body) return;
 
+    var allLines = d ? UT.cart.resolve(d.products, true) : [];
     var lines = d ? UT.cart.resolve(d.products) : [];
+    var stockNotice = document.getElementById("cartStockNotice");
+    var copyBtn = document.getElementById("copyBtn");
     var qtyTotal = UT.cart.count();
+
+    if (stockNotice) {
+      var notice = allLines.length > lines.length ? t("cart.unavailable") : "";
+      if (orderStatus) notice = (notice ? notice + " " : "") + t(orderStatus);
+      if (stockNotice.textContent !== notice) stockNotice.textContent = notice;
+      stockNotice.hidden = !notice;
+    }
+    hideManualCopy();
 
     if (countEl) countEl.textContent = qtyTotal ? "· " + qtyTotal + " " + t("cart.items") : "";
     if (totalEl) totalEl.textContent = money(UT.cart.subtotal(lines));
     if (foot) foot.style.display = lines.length ? "" : "none";
-    if (checkoutBtn) checkoutBtn.disabled = !lines.length;
+    if (checkoutBtn) checkoutBtn.disabled = checkingOrder || !lines.length;
+    if (copyBtn) copyBtn.disabled = checkingOrder || !lines.length;
 
-    if (!lines.length) {
+    if (!allLines.length) {
       body.innerHTML =
         '<div class="drawer-empty">' + icon("cart") +
           "<h3>" + esc(t("cart.empty")) + "</h3>" +
@@ -611,8 +629,9 @@
       return;
     }
 
-    body.innerHTML = lines.map(function (line) {
+    body.innerHTML = allLines.map(function (line) {
       var p = line.product;
+      var soldOut = p.availability === "sold_out";
       var c = colorOf(p, line.color);
       var cname = colorName(c);
       var key = esc(p.id) + '" data-color="' + esc(line.color);
@@ -622,18 +641,19 @@
           "<div>" +
             '<div class="cart-line-name">' + esc(pName(p)) + "</div>" +
             (cname ? '<div class="cart-line-variant">' + esc(cname) + "</div>" : "") +
-            '<div class="cart-line-meta">' + money(p.price) + " × " + line.qty + "</div>" +
+            '<div class="cart-line-meta">' + (soldOut ? esc(t("availability.sold_out")) : money(p.price) + " × " + line.qty) + "</div>" +
+            (p.availability === "preorder" ? '<div class="cart-line-meta">' + esc(t("availability.preorder")) + "</div>" : "") +
             '<div class="cart-line-actions">' +
-              '<div class="stepper">' +
+              (soldOut ? "" : '<div class="stepper">' +
                 '<button type="button" data-step="' + key + '" data-dir="-1" aria-label="' + esc(t("cart.qty")) + ' −">' + icon("minus") + "</button>" +
                 "<span>" + line.qty + "</span>" +
                 '<button type="button" data-step="' + key + '" data-dir="1" aria-label="' + esc(t("cart.qty")) + ' +" ' +
                   (line.qty >= UT.cart.MAX_QTY ? "disabled" : "") + ">" + icon("plus") + "</button>" +
-              "</div>" +
+              "</div>") +
               '<button type="button" class="cart-remove" data-remove="' + key + '">' + esc(t("cart.remove")) + "</button>" +
             "</div>" +
           "</div>" +
-          '<div class="cart-line-price">' + money(line.total) + "</div>" +
+          '<div class="cart-line-price">' + (soldOut ? "" : money(line.total)) + "</div>" +
         "</div>"
       );
     }).join("");
@@ -669,55 +689,102 @@
     } catch (e) {}
   }
 
-  function currentLines() {
-    return state.data ? UT.cart.resolve(state.data.products) : [];
+  function orderFingerprint(lines) {
+    return JSON.stringify(lines.map(function (line) {
+      return [line.product.id, line.product.price, line.product.availability, line.color, line.qty];
+    }));
+  }
+
+  function prepareOrder(action, keepBusy) {
+    if (checkingOrder) return;
+    var previous = state.data;
+    var orderable = previous ? UT.cart.resolve(previous.products) : [];
+    if (!orderable.length) { toast(t("cart.emptyToast")); return; }
+    var before = orderFingerprint(orderable);
+    var savedCart = JSON.stringify(UT.cart.lines());
+
+    checkingOrder = true;
+    orderStatus = "cart.stockChecking";
+    paintCart();
+
+    UT.catalog(true).then(function (data) {
+      state.data = data;
+      var lines = UT.cart.resolve(data.products);
+      var changed = before !== orderFingerprint(lines) ||
+        JSON.stringify(UT.cart.lines()) !== savedCart;
+
+      // A cart changed during the check gets a chance to review its new subtotal.
+      if (changed || !lines.length || !cartOpen()) {
+        checkingOrder = false;
+        orderStatus = changed ? "cart.stockChanged" : "";
+        paintCart();
+        return;
+      }
+
+      var details = {
+        name: document.getElementById("cartName").value,
+        city: document.getElementById("cartCity").value,
+        note: document.getElementById("cartNote").value
+      };
+      var text = UT.cart.orderText(lines, details, UT.i18n.lang);
+      if (!text) { checkingOrder = false; orderStatus = ""; paintCart(); return; }
+      checkingOrder = !!keepBusy;
+      orderStatus = "";
+      paintCart();
+      action(data, text);
+    }).catch(function () {
+      checkingOrder = false;
+      orderStatus = "cart.stockRetry";
+      paintCart();
+    });
   }
 
   function checkout() {
-    var d = state.data;
-    var lines = currentLines();
-    if (!d || !lines.length) { toast(t("cart.emptyToast")); return; }
-
-    var details = {
-      name: document.getElementById("cartName").value,
-      city: document.getElementById("cartCity").value,
-      note: document.getElementById("cartNote").value
-    };
-    var text = UT.cart.orderText(lines, details, UT.i18n.lang);
-    var url = UT.cart.waLink(d.site.whatsapp, text);
-
-    var win = window.open(url, "_blank", "noopener");
-    if (!win) location.href = url;
+    prepareOrder(function (data, text) {
+      // A noopener popup can open successfully while returning null.
+      // A single same-tab navigation works without guessing if a popup opened.
+      window.location.assign(UT.cart.waLink(data.site.whatsapp, text));
+    }, true);
   }
 
-  function copyOrder() {
-    var lines = currentLines();
-    if (!lines.length) { toast(t("cart.emptyToast")); return; }
-    var details = {
-      name: document.getElementById("cartName").value,
-      city: document.getElementById("cartCity").value,
-      note: document.getElementById("cartNote").value
-    };
-    var text = UT.cart.orderText(lines, details, UT.i18n.lang);
+  window.addEventListener("pageshow", function (e) {
+    if (!e.persisted) return;
+    checkingOrder = false;
+    orderStatus = "";
+    paintCart();
+  });
 
-    function done() { toast(t("cart.copied")); }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
-    } else {
-      fallbackCopy(text, done);
-    }
+  function copyOrder() {
+    prepareOrder(function (_, text) {
+      function done() { toast(t("cart.copied")); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    });
+  }
+
+  function hideManualCopy() {
+    var box = document.getElementById("cartManualCopy");
+    if (!box || box.hidden) return;
+    box.hidden = true;
+    box.style.display = "none";
+    document.getElementById("cartManualText").value = "";
   }
 
   function fallbackCopy(text, done) {
-    var ta = document.createElement("textarea");
-    ta.value = text;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand("copy"); done(); } catch (e) { toast(text); }
-    ta.remove();
+    var box = document.getElementById("cartManualCopy");
+    var field = document.getElementById("cartManualText");
+    if (!box || !field) return;
+    box.hidden = false;
+    box.style.display = "";
+    field.value = text;
+    field.focus();
+    field.select();
+    try {
+      if (document.execCommand("copy")) { hideManualCopy(); done(); }
+    } catch (e) { /* Keep the selected order available for manual copy. */ }
   }
 
   /* ---------- quick view ---------- */
@@ -952,6 +1019,7 @@
 
     UT.catalog().then(function (data) {
       state.data = data;
+      if (cartOpen()) paintCart();
       renderPage();
       syncWa();
       paintHeaderCount();
