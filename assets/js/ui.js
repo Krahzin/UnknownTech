@@ -282,6 +282,15 @@
     });
   }
 
+  // Models are often written with or without spaces: RTX 5060 Ti / RTX5060TI.
+  function searchText(value) {
+    return String(value || "").normalize("NFKC").toLowerCase().trim().replace(/\s+/g, " ");
+  }
+
+  function modelSearchKey(value) {
+    return value.replace(/[\s\-\u2010-\u2015]/g, "");
+  }
+
   function paintShop() {
     var d = state.data;
     if (!d) return;
@@ -289,12 +298,16 @@
     var countEl = document.getElementById("resultCount");
     if (!grid) return;
 
-    var q = state.q.trim().toLowerCase();
+    var q = searchText(state.q);
+    var model = modelSearchKey(q);
+    var modelQuery = model.length >= 4 && /[a-z]/.test(model) && /[0-9]/.test(model);
     var list = d.products.filter(function (p) {
       if (state.cat !== "all" && p.category !== state.cat) return false;
       if (!q) return true;
-      var hay = (p.name + " " + p.name_ar + " " + p.brand + " " + p.short + " " + p.short_ar + " " + (d.catMap[p.category] ? catLabel(d.catMap[p.category]) : "")).toLowerCase();
-      return hay.indexOf(q) !== -1;
+      var fields = [p.name, p.name_ar, p.brand, p.short, p.short_ar,
+        d.catMap[p.category] ? catLabel(d.catMap[p.category]) : ""].map(searchText);
+      return fields.join(" ").indexOf(q) !== -1 ||
+        (modelQuery && fields.some(function (field) { return modelSearchKey(field).indexOf(model) !== -1; }));
     });
 
     if (state.sort === "priceAsc") list.sort(function (a, b) { return a.price - b.price; });
