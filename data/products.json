@@ -8891,6 +8891,58 @@
       "images": [
         "/assets/img/products/UnknownTech_Cable_cab-pow-ad-nb-dk.webp"
       ]
+    },
+    {
+      "id": "pny-rtx-5060-ti-8gb-dual-oc",
+      "name": "GeForce RTX 5060 Ti 8GB Overclocked Dual Fan",
+      "brand": "PNY",
+      "category": "gpu",
+      "price": 598,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_PNY_RTX5060Ti_8GB_Dual_OC.webp"
+      ],
+      "short": "The PNY GeForce RTX 5060 Ti 8GB Overclocked Dual Fan (VCG5060T8DFXPB1-O) features 4,608 CUDA cores, a 2,692 MHz boost clock, and 8 GB of 28 Gbps GDDR7 memory on a 128-bit bus. The 245 × 120 × 39.9 mm, two-slot card uses PCIe 5.0 ×8, draws up to 180 W, and requires one 8-pin power connector. It has three DisplayPort 2.1b outputs and one HDMI 2.1b output."
+    },
+    {
+      "id": "amd-ryzen-5-9600x-tray",
+      "name": "AMD Ryzen 5 9600X (Tray, No Box)",
+      "brand": "AMD",
+      "category": "cpu",
+      "price": 183,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_CPU_AMD_Ryzen_5_9600X_Tray.webp"
+      ],
+      "short": "The AMD Ryzen 5 9600X is an AM5 desktop processor with 6 Zen 5 cores, 12 threads and a boost clock of up to 5.4 GHz. It supports DDR5 memory and PCIe 5.0 and includes integrated AMD Radeon graphics. This tray version comes without a retail box or CPU cooler."
+    },
+    {
+      "id": "msi-pro-b840m-p-wifi6e",
+      "name": "MSI PRO B840M-P WIFI6E AMD AM5 Micro-ATX Motherboard",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 149,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_MSI_PRO_B840M-P_WIFI6E.webp"
+      ],
+      "short": "The MSI PRO B840M-P WIFI6E is an AMD B840 Micro-ATX motherboard for Ryzen 9000, 8000 and 7000 desktop processors on socket AM5. It supports up to 256 GB of DDR5 across four slots, up to 8000+ MT/s (OC; CPU and memory configuration dependent). It has two PCIe 4.0 M.2 slots, four SATA ports, Wi-Fi 6E, Bluetooth 5.3, 2.5 GbE LAN and rear USB-C up to 10 Gbps. PCIe x16 slot link width and secondary M.2 link speed vary by CPU."
+    },
+    {
+      "id": "gskill-flare-x5-32gb-ddr5-6000-cl36",
+      "name": "Flare X5 32GB (2×16GB) DDR5-6000 CL36 Matte Black",
+      "brand": "G.SKILL",
+      "category": "ram",
+      "price": 467,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_GSkill_Flare_X5_32GB_DDR5-6000_CL36_F5-6000J3636F16GX2-FX5.webp"
+      ],
+      "short": "The G.SKILL Flare X5 kit includes two 16GB DDR5 desktop modules with 33 mm matte-black aluminum heatspreaders. It is rated for 6000 MT/s at CL36-36-36-96 and 1.35 V using Intel XMP 3.0 or AMD EXPO on compatible systems. Enable the profile in BIOS to reach the rated speed."
     }
   ]
 }
