@@ -257,7 +257,7 @@
     },
     {
       "id": "amd-radeon-9060xt-sapphire",
-      "name": "AMD RADEON 9060XT 16GB PULSE",
+      "name": "AMD Radeon RX 9060 XT 8GB PULSE OC",
       "brand": "SAPPHIRE",
       "category": "gpu",
       "price": 499,
@@ -270,7 +270,7 @@
     },
     {
       "id": "amd-radeon-9070-pulse",
-      "name": "AMD RADEON 9070 12GB PULSE",
+      "name": "AMD Radeon RX 9070 GRE 12GB PULSE OC",
       "brand": "SAPPHIRE",
       "category": "gpu",
       "price": 744,
@@ -312,7 +312,7 @@
       "name": "CORE i3-12100",
       "brand": "INTEL",
       "category": "cpu",
-      "price": 3,
+      "price": 125,
       "availability": "in_stock",
       "featured": false,
       "images": [
@@ -567,7 +567,7 @@
       "images": [
         "/assets/img/products/msi-pro-h610m-e-ddr4-midnight-blue.webp"
       ],
-      "short": "MSI PRO H610M-E Micro-ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 96GB at 5600 MHz. Built on the Intel H610 chipset, it features one PCIe 4.0 x16 slot, one PCIe 3.0 x1 slot, one M.2 PCIe 3.0 x4 slot, four SATA 6Gb/s ports, Gigabit LAN, and HDMI 1.4 plus VGA display outputs."
+      "short": "The MSI PRO H610M-E DDR4 micro-ATX motherboard supports 12th, 13th and 14th Gen Intel Core processors on LGA1700. It has two DDR4 slots for up to 64 GB of dual-channel memory at up to 3200 MHz, one PCIe 4.0 x16 slot, one PCIe 3.0 x1 slot, one M.2 slot for PCIe 3.0 x4 or SATA SSDs, four SATA 6 Gb/s ports, and Gigabit Ethernet. HDMI 1.4 and VGA outputs require a processor with integrated graphics."
     },
     {
       "id": "msi-pro-h610mg",
