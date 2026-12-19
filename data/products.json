@@ -1492,8 +1492,8 @@
       "images": [
         "/assets/img/products/UnknownTech_FROST_V1_SubZero.webp"
       ],
-      "short": "An Intel Core i5 and RTX 3060 Ti gaming PC with 360 mm liquid cooling and 1 TB of NVMe storage.",
-      "short_ar": "كمبيوتر ألعاب بمعالج Intel Core i5 وبطاقة RTX 3060 Ti، مع تبريد سائل 360 مم وتخزين NVMe بسعة 1 تيرابايت.",
+      "short": "An Intel Core i5 and RTX 3060 Ti gaming PC with 360 mm liquid cooling and 500 GB of NVMe storage.",
+      "short_ar": "كمبيوتر ألعاب بمعالج Intel Core i5 وبطاقة RTX 3060 Ti، مع تبريد سائل 360 مم وتخزين NVMe بسعة 500 جيجابايت.",
       "specs": [
         {
           "label": "CPU",
@@ -1518,7 +1518,7 @@
         {
           "label": "Storage",
           "label_ar": "التخزين",
-          "value": "1 TB Kingston PCIe Gen 4 NVMe SSD"
+          "value": "500 GB Kingston PCIe Gen 4 NVMe SSD"
         },
         {
           "label": "Cooling",
