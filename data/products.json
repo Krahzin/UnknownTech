@@ -8943,6 +8943,32 @@
         "/assets/img/products/UnknownTech_GSkill_Flare_X5_32GB_DDR5-6000_CL36_F5-6000J3636F16GX2-FX5.webp"
       ],
       "short": "The G.SKILL Flare X5 kit includes two 16GB DDR5 desktop modules with 33 mm matte-black aluminum heatspreaders. It is rated for 6000 MT/s at CL36-36-36-96 and 1.35 V using Intel XMP 3.0 or AMD EXPO on compatible systems. Enable the profile in BIOS to reach the rated speed."
+    },
+    {
+      "id": "gravastar-mercury-v75-lite-transparent-black-openbox",
+      "name": "Mercury V75 Lite Hall Effect Gaming Keyboard (Transparent Black) – Open Box",
+      "brand": "GravaStar",
+      "category": "openbox-used",
+      "price": 110,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_GravaStar_V75_Lite_OpenBox.webp"
+      ],
+      "short": "Open box. The Mercury V75 Lite features a compact 75% layout, transparent black chassis, Blackcore Hall Effect magnetic switches, 8,000 Hz USB polling, adjustable actuation and Rapid Trigger. Hot-swappable compatible magnetic switches, customizable RGB lighting and wired USB-C connectivity. Manufacturer reference photo; actual unit condition may differ."
+    },
+    {
+      "id": "gravastar-mercury-m2-stealth-black-openbox",
+      "name": "Mercury M2 Wireless Gaming Mouse (Stealth Black) – Open Box",
+      "brand": "GravaStar",
+      "category": "openbox-used",
+      "price": 50,
+      "availability": "in_stock",
+      "featured": false,
+      "images": [
+        "/assets/img/products/UnknownTech_GravaStar_M2_OpenBox.webp"
+      ],
+      "short": "Open box. The Mercury M2 in Stealth Black features an open-frame shell, a PixArt PAW3395 optical sensor rated up to 26,000 DPI, and up to 1,000 Hz wireless polling with a compatible receiver. Supports 2.4 GHz wireless, Bluetooth 5.1 and wired USB-C, with customizable RGB lighting. Manufacturer reference photo; actual unit condition may differ."
     }
   ]
 }
