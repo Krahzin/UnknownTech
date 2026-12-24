@@ -98,7 +98,9 @@
       "images": [
         "/assets/img/products/UnknownTech_GravaStar_M2_OpenBox.webp"
       ],
-      "short": "Open box. The Mercury M2 in Stealth Black features an open-frame shell, a PixArt PAW3395 optical sensor rated up to 26,000 DPI, and up to 1,000 Hz wireless polling with a compatible receiver. Supports 2.4 GHz wireless, Bluetooth 5.1 and wired USB-C, with customizable RGB lighting. Manufacturer reference photo; actual unit condition may differ."
+      "short": "Open box. The Mercury M2 in Stealth Black features an open-frame shell, a PixArt PAW3395 optical sensor rated up to 26,000 DPI, and up to 1,000 Hz wireless polling with a compatible receiver. Supports 2.4 GHz wireless, Bluetooth 5.1 and wired USB-C, with customizable RGB lighting. Manufacturer reference photo; actual unit condition may differ.",
+      "badge": "Open Box",
+      "badge_ar": "علبة مفتوحة"
     },
     {
       "id": "headset-hyperx-cloud-ii-black-and-red",
@@ -176,7 +178,9 @@
       "images": [
         "/assets/img/products/UnknownTech_GravaStar_V75_Lite_OpenBox.webp"
       ],
-      "short": "Open box. The Mercury V75 Lite features a compact 75% layout, transparent black chassis, Blackcore Hall Effect magnetic switches, 8,000 Hz USB polling, adjustable actuation and Rapid Trigger. Hot-swappable compatible magnetic switches, customizable RGB lighting and wired USB-C connectivity. Manufacturer reference photo; actual unit condition may differ."
+      "short": "Open box. The Mercury V75 Lite features a compact 75% layout, transparent black chassis, Blackcore Hall Effect magnetic switches, 8,000 Hz USB polling, adjustable actuation and Rapid Trigger. Hot-swappable compatible magnetic switches, customizable RGB lighting and wired USB-C connectivity. Manufacturer reference photo; actual unit condition may differ.",
+      "badge": "Open Box",
+      "badge_ar": "علبة مفتوحة"
     },
     {
       "id": "ph-xt-v3blck",
@@ -587,7 +591,9 @@
       "images": [
         "/assets/img/products/intel-core-i5-14400f-graphite.webp"
       ],
-      "short": "Intel Core i5-14400F 14th Gen Desktop Processor features 10 cores (6 Performance-cores and 4 Efficient-cores, 16 threads), a 2.5 GHz base clock, up to a 4.7 GHz Max Turbo frequency, and 20MB of Intel Smart Cache. Designed for LGA1700 motherboards with a 65W base power rating, it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+      "short": "Intel Core i5-14400F 14th Gen Desktop Processor features 10 cores (6 Performance-cores and 4 Efficient-cores, 16 threads), a 2.5 GHz base clock, up to a 4.7 GHz Max Turbo frequency, and 20MB of Intel Smart Cache. Designed for LGA1700 motherboards with a 65W base power rating, it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0.",
+      "badge": "No Box",
+      "badge_ar": "بدون علبة"
     },
     {
       "id": "i5-14600kf-no-box",
@@ -600,7 +606,9 @@
       "images": [
         "/assets/img/products/intel-core-i5-14600kf-graphite.webp"
       ],
-      "short": "Intel Core i5-14600KF 14th Gen Desktop Processor features 14 cores (6 Performance-cores and 8 Efficient-cores, 20 threads), a 3.5 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 24MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (181W max turbo), it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+      "short": "Intel Core i5-14600KF 14th Gen Desktop Processor features 14 cores (6 Performance-cores and 8 Efficient-cores, 20 threads), a 3.5 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 24MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (181W max turbo), it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0.",
+      "badge": "No Box",
+      "badge_ar": "بدون علبة"
     },
     {
       "id": "I5-14600K",
@@ -1018,7 +1026,9 @@
       "images": [
         "/assets/img/products/asus-rog-strix-z790-i-gaming-wifi-mini-itx-ddr5-midnight-blue.webp"
       ],
-      "short": "ASUS ROG STRIX Z790-I GAMING WIFI DDR5 Mini-ITX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 96GB at 7600+ MT/s (OC). Built on the Intel Z790 chipset with 10+1+1 power stages (105A each) and an external ROG Strix Hive control module, it features one PCIe 5.0 x16 SafeSlot, two M.2 slots (one PCIe 5.0 and one PCIe 4.0), two SATA 6Gb/s ports via the ROG FPS-II card, Intel 2.5Gb Ethernet, Wi-Fi 6E with Bluetooth 5.3, dual Thunderbolt 4 ports, and an HDMI 2.1 output"
+      "short": "ASUS ROG STRIX Z790-I GAMING WIFI DDR5 Mini-ITX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with two DDR5 DIMM slots supporting up to 96GB at 7600+ MT/s (OC). Built on the Intel Z790 chipset with 10+1+1 power stages (105A each) and an external ROG Strix Hive control module, it features one PCIe 5.0 x16 SafeSlot, two M.2 slots (one PCIe 5.0 and one PCIe 4.0), two SATA 6Gb/s ports via the ROG FPS-II card, Intel 2.5Gb Ethernet, Wi-Fi 6E with Bluetooth 5.3, dual Thunderbolt 4 ports, and an HDMI 2.1 output",
+      "badge": "Open Box / Used",
+      "badge_ar": "علبة مفتوحة / مستعمل"
     },
     {
       "id": "asus-rog-strix-z790h-ddr5",
@@ -1031,7 +1041,9 @@
       "images": [
         "/assets/img/products/asus-rog-strix-z790-h-gaming-wifi-ddr5-midnight-blue.webp"
       ],
-      "short": "ASUS ROG STRIX Z790-H GAMING WIFI DDR5 ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 192GB at 7800+ MT/s (OC). Built on the Intel Z790 chipset with 16+1 power stages (80A each) and thick VRM heatsinks, it features one PCIe 5.0 x16 SafeSlot, four M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Intel 2.5Gb Ethernet, Wi-Fi 6E with Bluetooth 5.3, rear USB 3.2 Gen 2x2 Type-C (20Gbps), and HDMI 2.1 plus DisplayPort 1.4 outputs."
+      "short": "ASUS ROG STRIX Z790-H GAMING WIFI DDR5 ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 192GB at 7800+ MT/s (OC). Built on the Intel Z790 chipset with 16+1 power stages (80A each) and thick VRM heatsinks, it features one PCIe 5.0 x16 SafeSlot, four M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Intel 2.5Gb Ethernet, Wi-Fi 6E with Bluetooth 5.3, rear USB 3.2 Gen 2x2 Type-C (20Gbps), and HDMI 2.1 plus DisplayPort 1.4 outputs.",
+      "badge": "Open Box / Used",
+      "badge_ar": "علبة مفتوحة / مستعمل"
     },
     {
       "id": "asus-tuf-ganing-a620m-am5",
@@ -1057,7 +1069,9 @@
       "images": [
         "/assets/img/products/asus-b450m-dragon-am4-midnight-blue.webp"
       ],
-      "short": "ASUS B450M-DRAGON DDR4 Micro-ATX Motherboard supports AMD Ryzen 1000 through 5000 Series processors on the AM4 socket with two DDR4 DIMM slots supporting up to 64GB at 4400 MHz (OC). Built on the AMD B450 chipset with LED-illuminated audio shielding and DIGI+ VRM, it features one PCIe 3.0 x16 SafeSlot Core, one M.2 PCIe 3.0 x4 slot, four SATA 6Gb/s ports, Realtek Gigabit LAN, and HDMI 2.0b plus DVI-D display outputs"
+      "short": "ASUS B450M-DRAGON DDR4 Micro-ATX Motherboard supports AMD Ryzen 1000 through 5000 Series processors on the AM4 socket with two DDR4 DIMM slots supporting up to 64GB at 4400 MHz (OC). Built on the AMD B450 chipset with LED-illuminated audio shielding and DIGI+ VRM, it features one PCIe 3.0 x16 SafeSlot Core, one M.2 PCIe 3.0 x4 slot, four SATA 6Gb/s ports, Realtek Gigabit LAN, and HDMI 2.0b plus DVI-D display outputs",
+      "badge": "Open Box / Used",
+      "badge_ar": "علبة مفتوحة / مستعمل"
     },
     {
       "id": "b850m-gw-am5",
