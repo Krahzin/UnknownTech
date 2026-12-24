@@ -66,13 +66,14 @@
       "name": "G502 HERO (Black)",
       "brand": "Logitech G",
       "category": "mouse",
-      "price": 31,
+      "price": 30,
       "availability": "in_stock",
       "featured": true,
       "images": [
         "/assets/img/products/UnknownTech_Mouse_M01_089.webp"
       ],
-      "short": "The wired Logitech G502 HERO uses the HERO 25K sensor and provides 11 programmable buttons. Its adjustable weight system, onboard profiles and dual-mode scroll wheel let users tailor how it feels and works."
+      "short": "The wired Logitech G502 HERO uses the HERO 25K sensor and provides 11 programmable buttons. Its adjustable weight system, onboard profiles and dual-mode scroll wheel let users tailor how it feels and works.",
+      "old_price": 31
     },
     {
       "id": "msi-pro-z790-p-ddr5wifi",
@@ -133,13 +134,14 @@
       "name": "X68 HE (Black Contour Line)",
       "brand": "Attack Shark",
       "category": "keyboard",
-      "price": 30,
+      "price": 29,
       "availability": "in_stock",
       "featured": true,
       "images": [
         "/assets/img/products/UnknownTech_Keyboard_K01_032.webp"
       ],
-      "short": "The Attack Shark X68 HE is a 68-key magnetic-switch keyboard with adjustable actuation and rapid trigger. Its wired USB-C connection supports up to 8,000 Hz polling, and the Black Contour Line edition has patterned PBT keycaps."
+      "short": "The Attack Shark X68 HE is a 68-key magnetic-switch keyboard with adjustable actuation and rapid trigger. Its wired USB-C connection supports up to 8,000 Hz polling, and the Black Contour Line edition has patterned PBT keycaps.",
+      "old_price": 30
     },
     {
       "id": "pny-rtx-5060-ti-8gb-dual-oc",
@@ -213,13 +215,14 @@
       "name": "G102 LIGHTSYNC (Black)",
       "brand": "Logitech G",
       "category": "mouse",
-      "price": 19,
+      "price": 18,
       "availability": "in_stock",
       "featured": true,
       "images": [
         "/assets/img/products/UnknownTech_Mouse_M01_063.webp"
       ],
-      "short": "The G102 LIGHTSYNC is a wired gaming mouse with an optical sensor adjustable up to 8,000 DPI. G HUB lets you configure its six buttons and RGB lighting."
+      "short": "The G102 LIGHTSYNC is a wired gaming mouse with an optical sensor adjustable up to 8,000 DPI. G HUB lets you configure its six buttons and RGB lighting.",
+      "old_price": 19
     },
     {
       "id": "monitor-msi-mag-255xf",
