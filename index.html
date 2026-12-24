@@ -17,6 +17,62 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script>try{var d=document.documentElement,t=localStorage.getItem("ut.theme"),l=localStorage.getItem("ut.lang")||"en";d.dataset.theme=t||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");d.lang=l;d.dir=l==="ar"?"rtl":"ltr";if(l==="ar")d.classList.add("i18n-pending");setTimeout(function(){d.classList.remove("i18n-pending")},1500)}catch(e){}</script>
+  <!-- UnknownTech Christmas 2026: a self-contained, temporary homepage treatment. -->
+  <script>
+    (function () {
+      var now = Date.now();
+      if (now >= Date.parse("2026-12-24T00:00:00+02:00") &&
+          now < Date.parse("2026-12-27T00:00:00+02:00")) {
+        document.documentElement.classList.add("ut-christmas");
+      }
+    }());
+  </script>
+  <style>
+    .ut-christmas-band { display: none; }
+    .ut-christmas .ut-christmas-band {
+      display: flex; position: relative; isolation: isolate; overflow: hidden;
+      min-height: 60px; padding: 11px 18px; align-items: center; justify-content: center;
+      background: linear-gradient(100deg,#14382e,#071d1b 50%,#14382e);
+      border-block: 1px solid rgba(224,193,124,.6);
+      color: #fff3d2; text-align: center;
+    }
+    .ut-christmas-message { display: flex; align-items: center; gap: 10px; position: relative; z-index: 1;
+      font-size: clamp(12px, 1.6vw, 15px); font-weight: 600; letter-spacing: .08em; line-height: 1.3; }
+    .ut-christmas-message svg { flex: none; width: 25px; height: 25px; }
+    .ut-christmas-band .ut-holiday-ar { display: none; }
+    html[lang="ar"] .ut-christmas-band .ut-holiday-en { display: none; }
+    html[lang="ar"] .ut-christmas-band .ut-holiday-ar { display: inline; letter-spacing: 0; }
+    .ut-christmas-garland { position: absolute; inset-block: 0; width: min(31%, 380px);
+      height: 100%; opacity: .95; pointer-events: none; }
+    .ut-christmas-garland.left { left: 0; }
+    .ut-christmas-garland.right { right: 0; transform: scaleX(-1); }
+    .ut-christmas .hero { isolation: isolate; background: linear-gradient(125deg,#edf4f1 0%,#f5f6f8 50%,#ecf1fa 100%); }
+    html.ut-christmas[data-theme="dark"] .hero { background: linear-gradient(125deg,#0a211b 0%,#080e16 56%,#0b1324 100%); }
+    .ut-christmas .hero::before {
+      top: -22%; height: 130%;
+      background: radial-gradient(ellipse at 13% 18%,rgba(197,47,62,.12),transparent 45%),
+                  radial-gradient(ellipse at 87% 10%,rgba(226,189,94,.18),transparent 42%);
+    }
+    .ut-christmas .hero::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='270' height='240' viewBox='0 0 270 240'%3E%3Cg fill='none' stroke='%23638a9b' stroke-width='1.3' stroke-linecap='round' opacity='.19'%3E%3Cpath d='M28 45v24m-10-6 20-12m0 12L18 51m10-2-3 4m3-4 3 4m-3 12-3-4m3 4 3-4M225 179v30m-13-7 26-16m0 16-26-16'/%3E%3C/g%3E%3Cg fill='%23ccad65' opacity='.40'%3E%3Ccircle cx='110' cy='12' r='1.6'/%3E%3Ccircle cx='188' cy='75' r='2.0'/%3E%3Ccircle cx='88' cy='176' r='1.4'/%3E%3Cpath d='M151 111l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 270px 240px;
+    }
+    .ut-christmas .hero-grid { z-index: 1; }
+    .ut-christmas .hero-title em { color: #9b2736; }
+    html.ut-christmas[data-theme="dark"] .hero-title em { color: #f0c979; }
+    .ut-christmas .hero-panel {
+      border-color: rgba(191,147,61,.55);
+      box-shadow: 0 0 0 1px rgba(228,193,119,.10), 0 18px 50px -27px rgba(105,81,28,.48), var(--shadow-lg);
+    }
+    @media (max-width: 640px) {
+      .ut-christmas .ut-christmas-band { min-height: 48px; padding: 8px 12px; }
+      .ut-christmas-message { letter-spacing: .035em; gap: 7px; }
+      .ut-christmas-message svg { width: 21px; height: 21px; }
+      .ut-christmas-garland { width: 22%; opacity: .60; }
+      .ut-christmas .hero { padding-block-start: 37px; }
+    }
+  </style>
 </head>
 <body data-page="home">
 
@@ -71,6 +127,41 @@
   </header>
 
   <main id="main">
+    <div class="ut-christmas-band">
+      <svg class="ut-christmas-garland left" aria-hidden="true" viewBox="0 0 380 60" preserveAspectRatio="xMinYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <path d="M-5 8Q90 42 188 11Q244 -4 312 3" fill="none" stroke="#72998a" stroke-width="2"/>
+        <g fill="none" stroke-linecap="round" stroke-width="2.2">
+        <path d="M9 12 1 36 M20 16 6 43 M32 20 18 48 M44 23 30 49 M55 26 42 52 M67 27 58 53 M80 28 73 54 M93 28 91 52 M107 28 112 51 M121 26 132 49 M136 22 151 45 M151 19 169 42 M167 15 187 35 M182 12 203 27 M201 8 221 23 M218 5 241 19" stroke="#3f765d"/>
+        <path d="M12 11 16 1 M27 17 35 4 M44 22 55 8 M60 26 73 10 M78 28 91 13 M95 28 108 10 M113 26 125 8 M131 22 139 5 M151 19 158 1 M170 14 178 0 M190 9 195 0" stroke="#6aa17c"/>
+        </g>
+        <g fill="#cf3b45"><circle cx="34" cy="24" r="3"/><circle cx="41" cy="28" r="3.3"/><circle cx="145" cy="22" r="3"/><circle cx="153" cy="19" r="3"/></g>
+        <path d="M0 9Q58 51 112 29T230 9" stroke="#d8bc77" stroke-opacity=".7" stroke-width="1" fill="none"/>
+        <g fill="#f7df9d" stroke="#a48136" stroke-width=".5"><circle cx="20" cy="21" r="4"/><circle cx="58" cy="35" r="4.2"/><circle cx="102" cy="34" r="4"/><circle cx="145" cy="23" r="4.2"/><circle cx="190" cy="12" r="4"/></g>
+        <g fill="#fff2cc" opacity=".85"><circle cx="20" cy="21" r="1.6"/><circle cx="58" cy="35" r="1.7"/><circle cx="102" cy="34" r="1.6"/><circle cx="145" cy="23" r="1.7"/><circle cx="190" cy="12" r="1.6"/></g>
+      </svg>
+      <span class="ut-christmas-message">
+        <svg viewBox="0 0 32 32" aria-hidden="true" fill="none">
+          <path d="M16 1.6l1.5 3.4 3.6.3-2.7 2.4.8 3.5-3.2-1.9-3.2 1.9.8-3.5-2.7-2.4 3.6-.3z" fill="#f7d886"/>
+          <path d="M16 9L8 19h4L5 26h22l-7-7h4L16 9Z" fill="#74b594" stroke="#e3c67f" stroke-width="1" stroke-linejoin="round"/>
+          <path d="M16 26v4" stroke="#e3c67f" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="12" cy="19" r="1.4" fill="#ff7581"/><circle cx="20" cy="23" r="1.5" fill="#fff1b5"/>
+        </svg>
+        <span class="ut-holiday-en">Christmas at UnknownTech</span>
+        <span class="ut-holiday-ar">ميلاد مجيد من UnknownTech</span>
+      </span>
+      <svg class="ut-christmas-garland right" aria-hidden="true" viewBox="0 0 380 60" preserveAspectRatio="xMinYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <path d="M-5 8Q90 42 188 11Q244 -4 312 3" fill="none" stroke="#72998a" stroke-width="2"/>
+        <g fill="none" stroke-linecap="round" stroke-width="2.2">
+        <path d="M9 12 1 36 M20 16 6 43 M32 20 18 48 M44 23 30 49 M55 26 42 52 M67 27 58 53 M80 28 73 54 M93 28 91 52 M107 28 112 51 M121 26 132 49 M136 22 151 45 M151 19 169 42 M167 15 187 35 M182 12 203 27 M201 8 221 23 M218 5 241 19" stroke="#3f765d"/>
+        <path d="M12 11 16 1 M27 17 35 4 M44 22 55 8 M60 26 73 10 M78 28 91 13 M95 28 108 10 M113 26 125 8 M131 22 139 5 M151 19 158 1 M170 14 178 0 M190 9 195 0" stroke="#6aa17c"/>
+        </g>
+        <g fill="#cf3b45"><circle cx="34" cy="24" r="3"/><circle cx="41" cy="28" r="3.3"/><circle cx="145" cy="22" r="3"/><circle cx="153" cy="19" r="3"/></g>
+        <path d="M0 9Q58 51 112 29T230 9" stroke="#d8bc77" stroke-opacity=".7" stroke-width="1" fill="none"/>
+        <g fill="#f7df9d" stroke="#a48136" stroke-width=".5"><circle cx="20" cy="21" r="4"/><circle cx="58" cy="35" r="4.2"/><circle cx="102" cy="34" r="4"/><circle cx="145" cy="23" r="4.2"/><circle cx="190" cy="12" r="4"/></g>
+        <g fill="#fff2cc" opacity=".85"><circle cx="20" cy="21" r="1.6"/><circle cx="58" cy="35" r="1.7"/><circle cx="102" cy="34" r="1.6"/><circle cx="145" cy="23" r="1.7"/><circle cx="190" cy="12" r="1.6"/></g>
+      </svg>
+    </div>
+
 
     <section class="hero">
       <div class="container hero-grid">
