@@ -1,6 +1,262 @@
 {
   "items": [
     {
+      "id": "prebuilt-test1",
+      "name": "FROST V1 Gaming PC",
+      "brand": "UnknownTech ",
+      "category": "prebuilt",
+      "price": 890,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_FROST_V1_SubZero.webp"
+      ],
+      "short": "An Intel Core i5 and RTX 3060 Ti gaming PC with 360 mm liquid cooling and 500 GB of NVMe storage.",
+      "short_ar": "كمبيوتر ألعاب بمعالج Intel Core i5 وبطاقة RTX 3060 Ti، مع تبريد سائل 360 مم وتخزين NVMe بسعة 500 جيجابايت.",
+      "specs": [
+        {
+          "label": "CPU",
+          "label_ar": "المعالج",
+          "value": "Intel Core i5-14400F"
+        },
+        {
+          "label": "GPU",
+          "label_ar": "بطاقة الرسوميات",
+          "value": "ASUS TUF Gaming RTX 3060 Ti 8GB – Triple Fan"
+        },
+        {
+          "label": "Motherboard",
+          "label_ar": "اللوحة الأم",
+          "value": "H610M-E DDR4"
+        },
+        {
+          "label": "RAM",
+          "label_ar": "الذاكرة",
+          "value": "Kingston FURY Beast 16GB DDR4 3200MHz CL16 – Dual Channel"
+        },
+        {
+          "label": "Storage",
+          "label_ar": "التخزين",
+          "value": "500 GB Kingston PCIe Gen 4 NVMe SSD"
+        },
+        {
+          "label": "Cooling",
+          "label_ar": "التبريد",
+          "value": "GAMDIAS AURA 360mm AIO Liquid Cooler"
+        },
+        {
+          "label": "PSU",
+          "label_ar": "مزود الطاقة",
+          "value": "Segotep AN750W"
+        },
+        {
+          "label": "Case",
+          "label_ar": "الصندوق",
+          "value": "Phanteks XT V3 Black"
+        },
+        {
+          "label": "Extras",
+          "label_ar": "الإضافات",
+          "value": "Custom internal LCD display and sleeved cables"
+        }
+      ]
+    },
+    {
+      "id": "mouse-logitech-g-g502-hero-black",
+      "name": "G502 HERO (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 31,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_089.webp"
+      ],
+      "short": "The wired Logitech G502 HERO uses the HERO 25K sensor and provides 11 programmable buttons. Its adjustable weight system, onboard profiles and dual-mode scroll wheel let users tailor how it feels and works."
+    },
+    {
+      "id": "msi-pro-z790-p-ddr5wifi",
+      "name": "PRO Z790-P WIFI PRO DDR5",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 185,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/msi-pro-z790-p-wifi-ddr5-midnight-blue.webp"
+      ],
+      "short": "MSI PRO Z790-P WIFI DDR5 ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 256GB at 7000+ MHz (OC). Built on the Intel Z790 chipset with a 14+1+1 Duet Rail Power System and extended heatsinks, it features one PCIe 5.0 x16 slot with Steel Armor, four M.2 PCIe 4.0 x4 slots, six SATA 6Gb/s ports, Intel 2.5Gbps LAN, Wi-Fi 6E with Bluetooth 5.3, USB 3.2 Gen 2x2 Type-C (20Gbps), and HDMI 2.1 plus DisplayPort 1.4 outputs."
+    },
+    {
+      "id": "gravastar-mercury-m2-stealth-black-openbox",
+      "name": "Mercury M2 Wireless Gaming Mouse (Stealth Black) – Open Box",
+      "brand": "GravaStar",
+      "category": "openbox-used",
+      "price": 50,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_GravaStar_M2_OpenBox.webp"
+      ],
+      "short": "Open box. The Mercury M2 in Stealth Black features an open-frame shell, a PixArt PAW3395 optical sensor rated up to 26,000 DPI, and up to 1,000 Hz wireless polling with a compatible receiver. Supports 2.4 GHz wireless, Bluetooth 5.1 and wired USB-C, with customizable RGB lighting. Manufacturer reference photo; actual unit condition may differ."
+    },
+    {
+      "id": "headset-hyperx-cloud-ii-black-and-red",
+      "brand": "HyperX",
+      "name": "Cloud II (Black and Red)",
+      "category": "headset",
+      "price": 58,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_Headset_H01_069.webp"
+      ],
+      "short": "The red-accented HyperX Cloud II pairs 53 mm drivers with a detachable microphone and memory-foam pads. Its USB control box enables virtual 7.1 on compatible systems, while 3.5 mm provides stereo audio."
+    },
+    {
+      "id": "monitor-lenovo-legion-27q-10",
+      "name": "Legion 27Q-10",
+      "brand": "Lenovo",
+      "category": "monitor",
+      "price": 249,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_lenovo_legion_27q_10.webp"
+      ],
+      "short": "Lenovo Legion 27Q-10 has a 27-inch QHD IPS panel with VESA Adaptive-Sync, 300 nits typical brightness, 99% sRGB coverage and a 0.5 ms MPRT motion-blur mode. It reaches 240 Hz at native resolution over DisplayPort 1.4.\n\nTwo HDMI 2.1 TMDS inputs support QHD at up to 144 Hz, and a 3.5 mm audio output is available. The stand provides up to 135 mm of lift, tilt, swivel and pivot, or the panel can be mounted to a 100 × 100 mm VESA arm."
+    },
+    {
+      "id": "keyboard-attack-shark-x68-he-black-contour-line",
+      "name": "X68 HE (Black Contour Line)",
+      "brand": "Attack Shark",
+      "category": "keyboard",
+      "price": 30,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_Keyboard_K01_032.webp"
+      ],
+      "short": "The Attack Shark X68 HE is a 68-key magnetic-switch keyboard with adjustable actuation and rapid trigger. Its wired USB-C connection supports up to 8,000 Hz polling, and the Black Contour Line edition has patterned PBT keycaps."
+    },
+    {
+      "id": "pny-rtx-5060-ti-8gb-dual-oc",
+      "name": "GeForce RTX 5060 Ti 8GB Overclocked Dual Fan",
+      "brand": "PNY",
+      "category": "gpu",
+      "price": 598,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_PNY_RTX5060Ti_8GB_Dual_OC.webp"
+      ],
+      "short": "The PNY GeForce RTX 5060 Ti 8GB Overclocked Dual Fan (VCG5060T8DFXPB1-O) features 4,608 CUDA cores, a 2,692 MHz boost clock, and 8 GB of 28 Gbps GDDR7 memory on a 128-bit bus. The 245 × 120 × 39.9 mm, two-slot card uses PCIe 5.0 ×8, draws up to 180 W, and requires one 8-pin power connector. It has three DisplayPort 2.1b outputs and one HDMI 2.1b output."
+    },
+    {
+      "id": "nv3-m2-kingint",
+      "name": "NVME SSD 1TB M2 ",
+      "brand": "KINGSTON",
+      "category": "storage",
+      "price": 145,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/Kingston_NV3_1TB.webp"
+      ],
+      "short": "Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 SSD features 1TB of 3D NAND Flash storage over a PCIe 4.0 x4 NVMe interface, delivering sequential read speeds up to 6,000MB/s and write speeds up to 4,000MB/s. Built in a compact, single-sided M.2 2280 form factor with a 320TB TBW endurance rating and low power consumption, it offers fast, reliable storage for desktop and laptop upgrades"
+    },
+    {
+      "id": "gravastar-mercury-v75-lite-transparent-black-openbox",
+      "name": "Mercury V75 Lite Hall Effect Gaming Keyboard (Transparent Black) – Open Box",
+      "brand": "GravaStar",
+      "category": "openbox-used",
+      "price": 110,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_GravaStar_V75_Lite_OpenBox.webp"
+      ],
+      "short": "Open box. The Mercury V75 Lite features a compact 75% layout, transparent black chassis, Blackcore Hall Effect magnetic switches, 8,000 Hz USB polling, adjustable actuation and Rapid Trigger. Hot-swappable compatible magnetic switches, customizable RGB lighting and wired USB-C connectivity. Manufacturer reference photo; actual unit condition may differ."
+    },
+    {
+      "id": "ph-xt-v3blck",
+      "name": "XT V3 COMPACT MICRO-ATX BLACK",
+      "brand": "PHANTEKS",
+      "category": "case",
+      "price": 40,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/Phanteks_XT_V3_Black_Final.webp"
+      ],
+      "short": "Phanteks XT V3 Compact Micro-ATX Gaming Case features panoramic front and side tempered-glass panels over a steel and ABS chassis (460 × 235 × 370 mm) supporting Micro-ATX, Mini-ITX, and rear-connect Micro-ATX motherboards with 4 expansion slots, 2× 2.5\" SSD and 1× 3.5\" HDD mounts, and a front I/O panel with USB-C 3.2 Gen 2×2 (20Gbps), USB 3.0, and a 3.5mm audio combo jack. Engineered for high-airflow compact builds, it accommodates up to seven 120mm fans (3 top, 3 bottom, 1 rear), a dedicated top 360mm radiator, graphics cards up to 430mm long (175mm wide) with an integrated anti-sag bracket, CPU air coolers up to 175mm tall, and ATX power supplies up to 150mm long"
+    },
+    {
+      "id": "I7-14700KF-RAPTOR",
+      "name": "CORE i7-14700KF RAPTOR`1 YEAR WARRANTY",
+      "brand": "INTEL",
+      "category": "cpu",
+      "price": 320,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/intel-core-i7-14700kf-graphite.webp"
+      ],
+      "short": "Intel Core i7-14700KF 14th Gen Desktop Processor features 20 cores (8 Performance-cores and 12 Efficient-cores, 28 threads), a 3.4 GHz P-core base clock, up to a 5.6 GHz Max Turbo frequency, and 33MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
+    },
+    {
+      "id": "mouse-logitech-g-g102-lightsync-black",
+      "name": "G102 LIGHTSYNC (Black)",
+      "brand": "Logitech G",
+      "category": "mouse",
+      "price": 19,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_Mouse_M01_063.webp"
+      ],
+      "short": "The G102 LIGHTSYNC is a wired gaming mouse with an optical sensor adjustable up to 8,000 DPI. G HUB lets you configure its six buttons and RGB lighting."
+    },
+    {
+      "id": "monitor-msi-mag-255xf",
+      "name": "MAG 255XF",
+      "brand": "MSI",
+      "category": "monitor",
+      "price": 160,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/UnknownTech_Monitor_msi_mag_255xf.webp"
+      ],
+      "short": "The MSI MAG 255XF combines a flat 24.5-inch Rapid IPS panel and Full HD resolution with up to 300 Hz over DisplayPort. MSI rates its fastest gray-to-gray transition at 0.5 ms and lists AMD FreeSync Premium, HDR Ready support, and 250-nit typical brightness.\n\nOne DisplayPort 1.4a, two HDMI 2.0b ports, and a headphone jack handle connections. HDMI tops out at 240 Hz in Full HD. The original stand tilts from −5° to 20°, and a 100 × 100 mm VESA mount is supported."
+    },
+    {
+      "id": "msi-b840m-ddr5",
+      "name": "B840M GAMING PLUS WIFI6E AM5",
+      "brand": "MSI",
+      "category": "motherboard",
+      "price": 160,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/msi-b840m-gaming-plus-wifi6e-am5-midnight-blue.webp"
+      ],
+      "short": "MSI B840M GAMING PLUS WIFI6E DDR5 Micro-ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 8000+ MT/s (OC). Built on the AMD B840 chipset with a 7+2+1 phase direct power design and extended heatsinks, it features one PCIe 4.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, Wi-Fi 6E with Bluetooth 5.3, and an HDMI 2.1 display output."
+    },
+    {
+      "id": "msi-mag-850-fm",
+      "name": "MAG 850GL FULLY MODULAR 850W BLACK",
+      "brand": "MSI",
+      "category": "psu",
+      "price": 120,
+      "availability": "in_stock",
+      "featured": true,
+      "images": [
+        "/assets/img/products/MSI_MAG_A850GL_PCIE5.webp"
+      ],
+      "short": "MSI MAG A850GL PCIE5 850W 80 PLUS Gold Fully Modular ATX Power Supply delivers 850W of continuous power on a 70.5A single +12V rail with 80 PLUS Gold, Cybenetics Gold, and PPLP Gold efficiency certifications (up to 90% efficiency), ATX 3.1 and PCIe 5.1 compliance (supporting up to 2x total power excursion), LLC Full Bridge + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep black ATX chassis with a quiet 120mm Fluid Dynamic Bearing (FDB) fan and OCP, OVP, OPP, OTP, SCP, and UVP protections, it includes fully modular flat cables featuring one 24-pin ATX, two 4+4-pin EPS, one native dual-color 16-pin PCIe 5.1 (12V-2x6, up to 600W), four 6+2-pin PCIe, eight SATA, four Molex, and one FDD connector"
+    },
+    {
       "id": "rtx-5060-zotac",
       "name": "GeForce RTX 5060 8GB",
       "brand": "ZOTAC GAMING",
@@ -360,19 +616,6 @@
       "short": "Intel Core i5-14600K 14th Gen Desktop Processor features 14 cores (6 Performance-cores and 8 Efficient-cores, 20 threads), a 3.5 GHz P-core base clock, up to a 5.3 GHz Max Turbo frequency, and 24MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (181W max turbo), it includes integrated Intel UHD Graphics 770 and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
     },
     {
-      "id": "I7-14700KF-RAPTOR",
-      "name": "CORE i7-14700KF RAPTOR`1 YEAR WARRANTY",
-      "brand": "INTEL",
-      "category": "cpu",
-      "price": 320,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/intel-core-i7-14700kf-graphite.webp"
-      ],
-      "short": "Intel Core i7-14700KF 14th Gen Desktop Processor features 20 cores (8 Performance-cores and 12 Efficient-cores, 28 threads), a 3.4 GHz P-core base clock, up to a 5.6 GHz Max Turbo frequency, and 33MB of Intel Smart Cache. Built unlocked for LGA1700 motherboards with a 125W base power rating (253W max turbo), it requires a discrete graphics card and supports both DDR5 and DDR4 memory alongside PCIe 5.0."
-    },
-    {
       "id": "I9-14900K",
       "name": "CORE I9-14900K` 1 YEAR WARRANTY",
       "brand": "INTEL",
@@ -726,19 +969,6 @@
       "short": "MSI PRO Z690-P DDR4 ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR4 DIMM slots supporting up to 128GB at 5000+ MHz (OC). Built on the Intel Z690 chipset with an extended heatsink design, it features one PCIe 5.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, USB 3.2 Gen 2x2 Type-C (20Gbps), and HDMI 1.4 plus DisplayPort 1.4 outputs."
     },
     {
-      "id": "msi-pro-z790-p-ddr5wifi",
-      "name": "PRO Z790-P WIFI PRO DDR5",
-      "brand": "MSI",
-      "category": "motherboard",
-      "price": 185,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/msi-pro-z790-p-wifi-ddr5-midnight-blue.webp"
-      ],
-      "short": "MSI PRO Z790-P WIFI DDR5 ATX Motherboard supports 12th, 13th, and 14th Gen Intel Core processors on the LGA1700 socket with four DDR5 DIMM slots supporting up to 256GB at 7000+ MHz (OC). Built on the Intel Z790 chipset with a 14+1+1 Duet Rail Power System and extended heatsinks, it features one PCIe 5.0 x16 slot with Steel Armor, four M.2 PCIe 4.0 x4 slots, six SATA 6Gb/s ports, Intel 2.5Gbps LAN, Wi-Fi 6E with Bluetooth 5.3, USB 3.2 Gen 2x2 Type-C (20Gbps), and HDMI 2.1 plus DisplayPort 1.4 outputs."
-    },
-    {
       "id": "asus-tuf2-b760m-ddr5",
       "name": "TUF GAMING B760-M PLUS WIFI II DDR5",
       "brand": "ASUS",
@@ -841,19 +1071,6 @@
         "/assets/img/products/msi-b850m-gaming-wifi-am5-midnight-blue.webp"
       ],
       "short": "MSI B850M GAMING WIFI DDR5 Micro-ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with two DDR5 DIMM slots supporting up to 128GB at 8200+ MT/s (OC). Built on the AMD B850 chipset with a 7+2+1 phase direct power design, it features one PCIe 5.0 x16 slot with Steel Armor, two M.2 slots (one PCIe 5.0 x4 and one PCIe 4.0 x4), four SATA 6Gb/s ports, Realtek 5Gbps LAN, Wi-Fi 7 with Bluetooth 5.4, and HDMI 2.1 plus DisplayPort 1.4 outputs."
-    },
-    {
-      "id": "msi-b840m-ddr5",
-      "name": "B840M GAMING PLUS WIFI6E AM5",
-      "brand": "MSI",
-      "category": "motherboard",
-      "price": 160,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/msi-b840m-gaming-plus-wifi6e-am5-midnight-blue.webp"
-      ],
-      "short": "MSI B840M GAMING PLUS WIFI6E DDR5 Micro-ATX Motherboard supports AMD Ryzen 7000, 8000, and 9000 Series processors on the AM5 socket with four DDR5 DIMM slots supporting up to 256GB at 8000+ MT/s (OC). Built on the AMD B840 chipset with a 7+2+1 phase direct power design and extended heatsinks, it features one PCIe 4.0 x16 slot with Steel Armor, dual M.2 PCIe 4.0 x4 slots, four SATA 6Gb/s ports, Realtek 2.5Gbps LAN, Wi-Fi 6E with Bluetooth 5.3, and an HDMI 2.1 display output."
     },
     {
       "id": "tuf-x870e-plus",
@@ -1142,19 +1359,6 @@
       "short": "ADATA LEGEND 710 512GB M.2 2280 NVMe PCIe 3.0 SSD features 512GB of 3D NAND Flash storage over a PCIe Gen3 x4 (NVMe 1.4) interface, delivering sequential read speeds up to 2,400MB/s and write speeds up to 1,600MB/s with SLC caching and Host Memory Buffer (HMB) support. Built in a slim M.2 2280 form factor with a 130TB TBW endurance rating, LDPC ECC, and AES 256-bit encryption, it offers reliable, responsive storage for desktop and laptop upgrades."
     },
     {
-      "id": "nv3-m2-kingint",
-      "name": "NVME SSD 1TB M2 ",
-      "brand": "KINGSTON",
-      "category": "storage",
-      "price": 145,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/Kingston_NV3_1TB.webp"
-      ],
-      "short": "Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 SSD features 1TB of 3D NAND Flash storage over a PCIe 4.0 x4 NVMe interface, delivering sequential read speeds up to 6,000MB/s and write speeds up to 4,000MB/s. Built in a compact, single-sided M.2 2280 form factor with a 320TB TBW endurance rating and low power consumption, it offers fast, reliable storage for desktop and laptop upgrades"
-    },
-    {
       "id": "psu-550",
       "name": "AN550W  WHITE 80PLUS NON MODULAR ",
       "brand": "SEGOTEP",
@@ -1326,19 +1530,6 @@
       "short": "MONTECH CENTURY II 850W Fully Modular ATX Power Supply delivers 850W of continuous power with 80 PLUS Gold and Cybenetics Platinum efficiency certifications, ATX 3.1 and PCIe 5.1 compliance, Active PFC + Half-Bridge LLC + DC-to-DC topology, and 100% Japanese capacitors. Built in a compact 140mm-deep metallic silver and black ATX chassis with a quiet 135mm Fluid Dynamic Bearing (FDB) fan featuring Smart Zero Fan mode and OPP, OVP, UVP, SCP, OCP, and OTP protections, it includes fully modular flat cables featuring one 20+4-pin ATX, two 4+4-pin EPS, one native 16-pin 12V-2x6, four 6+2-pin PCIe, eight SATA, and four Molex connectors"
     },
     {
-      "id": "msi-mag-850-fm",
-      "name": "MAG 850GL FULLY MODULAR 850W BLACK",
-      "brand": "MSI",
-      "category": "psu",
-      "price": 120,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/MSI_MAG_A850GL_PCIE5.webp"
-      ],
-      "short": "MSI MAG A850GL PCIE5 850W 80 PLUS Gold Fully Modular ATX Power Supply delivers 850W of continuous power on a 70.5A single +12V rail with 80 PLUS Gold, Cybenetics Gold, and PPLP Gold efficiency certifications (up to 90% efficiency), ATX 3.1 and PCIe 5.1 compliance (supporting up to 2x total power excursion), LLC Full Bridge + DC-to-DC topology, Active PFC, and full-range 100–240V AC input. Built in a compact 140mm-deep black ATX chassis with a quiet 120mm Fluid Dynamic Bearing (FDB) fan and OCP, OVP, OPP, OTP, SCP, and UVP protections, it includes fully modular flat cables featuring one 24-pin ATX, two 4+4-pin EPS, one native dual-color 16-pin PCIe 5.1 (12V-2x6, up to 600W), four 6+2-pin PCIe, eight SATA, four Molex, and one FDD connector"
-    },
-    {
       "id": "f14-segotep-white",
       "name": "F14 DIGITAL AIR COOLER WHITE",
       "brand": "SEGOTEP",
@@ -1480,67 +1671,6 @@
         "/assets/img/products/TRYX_TURRIS_620_Cyan.webp"
       ],
       "short": "TRYX TURRIS 620 Black Dual-Tower CPU Air Cooler delivers up to 280W TDP cooling performance using six 6mm composite copper heat pipes, a nickel-plated micro-convex copper base, a reflow-soldered dual-tower heatsink, and two rail-mounted 120mm ROTA Fluid Dynamic Bearing PWM fans (500–1850 RPM, 66.32 CFM airflow, 2.1 mmAq static pressure, ≤32.5 dBA overall noise). Built with a 165mm tower height (supporting up to 55mm RAM clearance) and a magnetic 5.0-inch 720p (1280×720) 60Hz IPS display for live system stats or custom visuals via TRYX KANALI software, it includes offset mounting brackets for Intel LGA 1700/1851 and AMD AM4/AM5 sockets"
-    },
-    {
-      "id": "prebuilt-test1",
-      "name": "FROST V1 Gaming PC",
-      "brand": "UnknownTech ",
-      "category": "prebuilt",
-      "price": 890,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_FROST_V1_SubZero.webp"
-      ],
-      "short": "An Intel Core i5 and RTX 3060 Ti gaming PC with 360 mm liquid cooling and 500 GB of NVMe storage.",
-      "short_ar": "كمبيوتر ألعاب بمعالج Intel Core i5 وبطاقة RTX 3060 Ti، مع تبريد سائل 360 مم وتخزين NVMe بسعة 500 جيجابايت.",
-      "specs": [
-        {
-          "label": "CPU",
-          "label_ar": "المعالج",
-          "value": "Intel Core i5-14400F"
-        },
-        {
-          "label": "GPU",
-          "label_ar": "بطاقة الرسوميات",
-          "value": "ASUS TUF Gaming RTX 3060 Ti 8GB – Triple Fan"
-        },
-        {
-          "label": "Motherboard",
-          "label_ar": "اللوحة الأم",
-          "value": "H610M-E DDR4"
-        },
-        {
-          "label": "RAM",
-          "label_ar": "الذاكرة",
-          "value": "Kingston FURY Beast 16GB DDR4 3200MHz CL16 – Dual Channel"
-        },
-        {
-          "label": "Storage",
-          "label_ar": "التخزين",
-          "value": "500 GB Kingston PCIe Gen 4 NVMe SSD"
-        },
-        {
-          "label": "Cooling",
-          "label_ar": "التبريد",
-          "value": "GAMDIAS AURA 360mm AIO Liquid Cooler"
-        },
-        {
-          "label": "PSU",
-          "label_ar": "مزود الطاقة",
-          "value": "Segotep AN750W"
-        },
-        {
-          "label": "Case",
-          "label_ar": "الصندوق",
-          "value": "Phanteks XT V3 Black"
-        },
-        {
-          "label": "Extras",
-          "label_ar": "الإضافات",
-          "value": "Custom internal LCD display and sleeved cables"
-        }
-      ]
     },
     {
       "id": "austen-gt120-blck",
@@ -1818,19 +1948,6 @@
         "/assets/img/products/Jungle_Leopard_Chill_Arc_360_White_UnknownTech.webp"
       ],
       "short": "Jungle Leopard Chill Arc 360mm White AIO Liquid CPU Cooler delivers up to 320W TDP cooling performance using a 2700 RPM pump (23 dBA) paired with a copper cold plate, a 394 × 120 × 27mm white aluminum radiator with 400mm tubing, and three 120mm white Hydrodynamic Bearing PWM ARGB infinity-mirror fans (800–2000 RPM, 165 CFM total airflow, 2.04 mmH₂O static pressure, 29 dBA). Built in a clean all-white finish with a magnetic 360°-rotatable 6.67-inch 2K (2400×1080) 60Hz curved AMOLED display supporting 3D anamorphic visuals, custom media (PNG/JPG/GIF/MP4/AVI), and live system telemetry via motherboard 9-pin USB 2.0 alongside 5V 3-pin ARGB sync, it includes universal mounting hardware for Intel LGA 1851/1700/115X and AMD AM5/AM4 sockets"
-    },
-    {
-      "id": "ph-xt-v3blck",
-      "name": "XT V3 COMPACT MICRO-ATX BLACK",
-      "brand": "PHANTEKS",
-      "category": "case",
-      "price": 40,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/Phanteks_XT_V3_Black_Final.webp"
-      ],
-      "short": "Phanteks XT V3 Compact Micro-ATX Gaming Case features panoramic front and side tempered-glass panels over a steel and ABS chassis (460 × 235 × 370 mm) supporting Micro-ATX, Mini-ITX, and rear-connect Micro-ATX motherboards with 4 expansion slots, 2× 2.5\" SSD and 1× 3.5\" HDD mounts, and a front I/O panel with USB-C 3.2 Gen 2×2 (20Gbps), USB 3.0, and a 3.5mm audio combo jack. Engineered for high-airflow compact builds, it accommodates up to seven 120mm fans (3 top, 3 bottom, 1 rear), a dedicated top 360mm radiator, graphics cards up to 430mm long (175mm wide) with an integrated anti-sag bracket, CPU air coolers up to 175mm tall, and ATX power supplies up to 150mm long"
     },
     {
       "id": "ph-xt-v3-white",
@@ -2692,19 +2809,6 @@
       "short": "Lenovo ThinkVision S27-4e pairs a 27-inch Full HD IPS panel with a 100 Hz refresh rate. It provides 300 nits typical brightness, 1500:1 contrast, 99% sRGB coverage and a 4 ms gray-to-gray response in Extreme mode.\n\nIt has HDMI 1.4 for Full HD at 100 Hz and VGA for older equipment. The stand adjusts from −5° to +22° tilt, and the monitor supports a 100 × 100 mm VESA mount."
     },
     {
-      "id": "monitor-msi-mag-255xf",
-      "name": "MAG 255XF",
-      "brand": "MSI",
-      "category": "monitor",
-      "price": 160,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_Monitor_msi_mag_255xf.webp"
-      ],
-      "short": "The MSI MAG 255XF combines a flat 24.5-inch Rapid IPS panel and Full HD resolution with up to 300 Hz over DisplayPort. MSI rates its fastest gray-to-gray transition at 0.5 ms and lists AMD FreeSync Premium, HDR Ready support, and 250-nit typical brightness.\n\nOne DisplayPort 1.4a, two HDMI 2.0b ports, and a headphone jack handle connections. HDMI tops out at 240 Hz in Full HD. The original stand tilts from −5° to 20°, and a 100 × 100 mm VESA mount is supported."
-    },
-    {
       "id": "monitor-asus-tuf-gaming-vg249qm1a",
       "name": "TUF Gaming VG249QM1A",
       "brand": "ASUS",
@@ -2768,19 +2872,6 @@
         "/assets/img/products/UnknownTech_Monitor_lg_ultragear_27gp750_b.webp"
       ],
       "short": "The LG UltraGear 27GP750-B is a 27-inch Full HD IPS monitor with 240 Hz refresh and a 1 ms GtG rating in its Faster mode. It supports HDR10, AMD FreeSync Premium and NVIDIA G-SYNC Compatible operation.\n\nTwo HDMI 2.0 ports, DisplayPort 1.4 and headphone output handle connections. The factory stand offers tilt, 110 mm of height adjustment and pivot, with a 100 × 100 mm VESA alternative."
-    },
-    {
-      "id": "monitor-lenovo-legion-27q-10",
-      "name": "Legion 27Q-10",
-      "brand": "Lenovo",
-      "category": "monitor",
-      "price": 249,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_Monitor_lenovo_legion_27q_10.webp"
-      ],
-      "short": "Lenovo Legion 27Q-10 has a 27-inch QHD IPS panel with VESA Adaptive-Sync, 300 nits typical brightness, 99% sRGB coverage and a 0.5 ms MPRT motion-blur mode. It reaches 240 Hz at native resolution over DisplayPort 1.4.\n\nTwo HDMI 2.1 TMDS inputs support QHD at up to 144 Hz, and a 3.5 mm audio output is available. The stand provides up to 135 mm of lift, tilt, swivel and pivot, or the panel can be mounted to a 100 × 100 mm VESA arm."
     },
     {
       "id": "monitor-gsan-gs-2105",
@@ -3732,19 +3823,6 @@
       "short": "Akko's Fortune Cat mouse has a playful character design and 1,200 DPI default sensitivity. It supports 2.4 GHz wireless as well as Bluetooth 3.0 and 5.0."
     },
     {
-      "id": "mouse-logitech-g-g102-lightsync-black",
-      "name": "G102 LIGHTSYNC (Black)",
-      "brand": "Logitech G",
-      "category": "mouse",
-      "price": 19,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_Mouse_M01_063.webp"
-      ],
-      "short": "The G102 LIGHTSYNC is a wired gaming mouse with an optical sensor adjustable up to 8,000 DPI. G HUB lets you configure its six buttons and RGB lighting."
-    },
-    {
       "id": "mouse-marvo-m360-black",
       "name": "M360 (Black)",
       "brand": "Marvo",
@@ -4068,19 +4146,6 @@
         "/assets/img/products/UnknownTech_Mouse_M01_088.webp"
       ],
       "short": "The UGREEN FUN+ MU102 pairs over Bluetooth or its 2.4 GHz USB receiver and uses quiet-click switches. It offers adjustable tracking up to 4,000 DPI."
-    },
-    {
-      "id": "mouse-logitech-g-g502-hero-black",
-      "name": "G502 HERO (Black)",
-      "brand": "Logitech G",
-      "category": "mouse",
-      "price": 31,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_Mouse_M01_089.webp"
-      ],
-      "short": "The wired Logitech G502 HERO uses the HERO 25K sensor and provides 11 programmable buttons. Its adjustable weight system, onboard profiles and dual-mode scroll wheel let users tailor how it feels and works."
     },
     {
       "id": "mouse-meetion-poseidon-g3360-pro-black",
@@ -5368,19 +5433,6 @@
         "/assets/img/products/UnknownTech_Keyboard_K01_031.webp"
       ],
       "short": "The Gamdias Hermes E7 is a gasket-mounted 75% mechanical keyboard with hot-swappable red switches, PBT keycaps and RGB lighting. It connects by USB and includes a volume knob and full-key rollover."
-    },
-    {
-      "id": "keyboard-attack-shark-x68-he-black-contour-line",
-      "name": "X68 HE (Black Contour Line)",
-      "brand": "Attack Shark",
-      "category": "keyboard",
-      "price": 30,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_Keyboard_K01_032.webp"
-      ],
-      "short": "The Attack Shark X68 HE is a 68-key magnetic-switch keyboard with adjustable actuation and rapid trigger. Its wired USB-C connection supports up to 8,000 Hz polling, and the Black Contour Line edition has patterned PBT keycaps."
     },
     {
       "id": "keyboard-fantech-atom63-mk874v2-mizu-navy-blue",
@@ -7879,19 +7931,6 @@
       "short": "The Bloody MR590 connects over 2.4 GHz or Bluetooth and uses dual microphones with environmental noise reduction. It has memory-foam cushions and seven-color lighting."
     },
     {
-      "id": "headset-hyperx-cloud-ii-black-and-red",
-      "brand": "HyperX",
-      "name": "Cloud II (Black and Red)",
-      "category": "headset",
-      "price": 58,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_Headset_H01_069.webp"
-      ],
-      "short": "The red-accented HyperX Cloud II pairs 53 mm drivers with a detachable microphone and memory-foam pads. Its USB control box enables virtual 7.1 on compatible systems, while 3.5 mm provides stereo audio."
-    },
-    {
       "id": "headset-bloody-naraka-mr720-white",
       "brand": "Bloody",
       "name": "NARAKA MR720 (White)",
@@ -8893,19 +8932,6 @@
       ]
     },
     {
-      "id": "pny-rtx-5060-ti-8gb-dual-oc",
-      "name": "GeForce RTX 5060 Ti 8GB Overclocked Dual Fan",
-      "brand": "PNY",
-      "category": "gpu",
-      "price": 598,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_PNY_RTX5060Ti_8GB_Dual_OC.webp"
-      ],
-      "short": "The PNY GeForce RTX 5060 Ti 8GB Overclocked Dual Fan (VCG5060T8DFXPB1-O) features 4,608 CUDA cores, a 2,692 MHz boost clock, and 8 GB of 28 Gbps GDDR7 memory on a 128-bit bus. The 245 × 120 × 39.9 mm, two-slot card uses PCIe 5.0 ×8, draws up to 180 W, and requires one 8-pin power connector. It has three DisplayPort 2.1b outputs and one HDMI 2.1b output."
-    },
-    {
       "id": "amd-ryzen-5-9600x-tray",
       "name": "AMD Ryzen 5 9600X (Tray, No Box)",
       "brand": "AMD",
@@ -8943,32 +8969,6 @@
         "/assets/img/products/UnknownTech_GSkill_Flare_X5_32GB_DDR5-6000_CL36_F5-6000J3636F16GX2-FX5.webp"
       ],
       "short": "The G.SKILL Flare X5 kit includes two 16GB DDR5 desktop modules with 33 mm matte-black aluminum heatspreaders. It is rated for 6000 MT/s at CL36-36-36-96 and 1.35 V using Intel XMP 3.0 or AMD EXPO on compatible systems. Enable the profile in BIOS to reach the rated speed."
-    },
-    {
-      "id": "gravastar-mercury-v75-lite-transparent-black-openbox",
-      "name": "Mercury V75 Lite Hall Effect Gaming Keyboard (Transparent Black) – Open Box",
-      "brand": "GravaStar",
-      "category": "openbox-used",
-      "price": 110,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_GravaStar_V75_Lite_OpenBox.webp"
-      ],
-      "short": "Open box. The Mercury V75 Lite features a compact 75% layout, transparent black chassis, Blackcore Hall Effect magnetic switches, 8,000 Hz USB polling, adjustable actuation and Rapid Trigger. Hot-swappable compatible magnetic switches, customizable RGB lighting and wired USB-C connectivity. Manufacturer reference photo; actual unit condition may differ."
-    },
-    {
-      "id": "gravastar-mercury-m2-stealth-black-openbox",
-      "name": "Mercury M2 Wireless Gaming Mouse (Stealth Black) – Open Box",
-      "brand": "GravaStar",
-      "category": "openbox-used",
-      "price": 50,
-      "availability": "in_stock",
-      "featured": false,
-      "images": [
-        "/assets/img/products/UnknownTech_GravaStar_M2_OpenBox.webp"
-      ],
-      "short": "Open box. The Mercury M2 in Stealth Black features an open-frame shell, a PixArt PAW3395 optical sensor rated up to 26,000 DPI, and up to 1,000 Hz wireless polling with a compatible receiver. Supports 2.4 GHz wireless, Bluetooth 5.1 and wired USB-C, with customizable RGB lighting. Manufacturer reference photo; actual unit condition may differ."
     }
   ]
 }
