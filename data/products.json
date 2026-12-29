@@ -93,7 +93,7 @@
       "brand": "GravaStar",
       "category": "openbox-used",
       "price": 50,
-      "availability": "in_stock",
+      "availability": "sold_out",
       "featured": true,
       "images": [
         "/assets/img/products/UnknownTech_GravaStar_M2_OpenBox.webp"
@@ -174,7 +174,7 @@
       "brand": "GravaStar",
       "category": "openbox-used",
       "price": 110,
-      "availability": "in_stock",
+      "availability": "sold_out",
       "featured": true,
       "images": [
         "/assets/img/products/UnknownTech_GravaStar_V75_Lite_OpenBox.webp"
